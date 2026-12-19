@@ -1,0 +1,17 @@
+{
+  "dataset": "Offline Handwriting Signature v1",
+  "doi": "10.17632/ghvhwcpkbg.1",
+  "url": "https://data.mendeley.com/datasets/ghvhwcpkbg/1",
+  "license": "CC BY 4.0",
+  "authors": [
+    "jafar majidpour",
+    "Fatih \u00d6zyurt",
+    "mohammed Hussein Abdalla",
+    "Tarik A. Rashid"
+  ],
+  "checked_at": "2026-12-19",
+  "archive": "data/m04_d/401-420.rar",
+  "sha256": "8d2b453d4a9789b172cf4c54ee0f083a3ec4ec0fbcdca61aed229f138a3f0628",
+  "checksum_origin": "local first download pinned for reproducibility; not publisher checksum",
+  "changes": "Deduplication, descriptive morphology extraction, synthetic layouts, automatic candidate crops; labels pending independent review"
+}

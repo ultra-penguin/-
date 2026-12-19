@@ -1,0 +1,112 @@
+{
+  "base": "fc5cf82",
+  "excluded_commit": "68a9c5f",
+  "excluded_commit_is_ancestor": false,
+  "files": [
+    {
+      "path": "configs/sift-lightglue.json",
+      "sha256": "6dee012fd66502a9d9ad275a40f2aaccc9f831874048eec27eb8a22f525c23f7",
+      "unchanged": true
+    },
+    {
+      "path": "configs/sift.json",
+      "sha256": "6dee012fd66502a9d9ad275a40f2aaccc9f831874048eec27eb8a22f525c23f7",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/backends/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/backends/base.py",
+      "sha256": "1776a7cce17398e75c40fe671df90b2238fa4d94bd8e55a0529ee51b6cbab876",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/backends/lightglue.py",
+      "sha256": "dc11a404d35a3f2c0c0b1f7580cccb390b4bb7600753fc43788f19ab5dca2c43",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/backends/sift.py",
+      "sha256": "6097b50ab85812bd8ecdeee088de9d24f15684deb664324f80f68257db9b2367",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/core/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/core/config.py",
+      "sha256": "2378d4bae1f8dff209f88b5985b9855fa5f170b8ff9859d7e2c42952fe8a61d7",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/core/geometry.py",
+      "sha256": "660762b1c268c716e89a8dabd548facb95538176f8753dfc739a6e0b64c9373e",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/core/image.py",
+      "sha256": "b7754928db59853afe546ef07f86862b7b6ffad98921eea22989ee665457a10e",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/core/pipeline.py",
+      "sha256": "e44e8f6e0c790214b0be186a49e744b3ebfd08fbce44c97115200752f0285fd2",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/similarity/__init__.py",
+      "sha256": "adc1c32bdd1a0ca7df55d28a627bbfc6ae5da59512432c13d15e7b339787462e",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/similarity/adapters.py",
+      "sha256": "09e5c1d87d8bea6f6276b92a25314ae3bed89ab3b43147f86489b6a7045c88ba",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/similarity/default.json",
+      "sha256": "f1f3ae14776bbc77b57ded17e8102b85d0497ac6bfc429e76070ff0147eceb85",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/similarity/engine.py",
+      "sha256": "84fd20d7bda7723b9313f1559d32fe36fc11b74496c9aa552f516e3c9b212bc8",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/similarity/preprocess.py",
+      "sha256": "5578dd58d4b060f36401d25e498aba9a56cc5782ce50b8766cf9ddcb9328aed7",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/similarity/signet_model.py",
+      "sha256": "ed078018674b315022c45a42143eb3a6057f4d56a3365605086607effa4fc2c5",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/similarity/web.py",
+      "sha256": "5ebf0e548a56901a3d89f90835a9c3c6cd00e90b282046f212e5bdf1641ac3b4",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/verification/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/verification/policy.py",
+      "sha256": "588ba07ca56ae1fbd5a0657384819314f2670fecff9b986c66964a29ccd35a9e",
+      "unchanged": true
+    },
+    {
+      "path": "src/sigmatch/verification/strokes.py",
+      "sha256": "5b2a664ea06d7ae8003c65c80b86f208a3e3cf563f3cfb66bfa6f364b8a70a56",
+      "unchanged": true
+    }
+  ]
+}

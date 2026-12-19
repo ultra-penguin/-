@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "synthetic_only": true,
+  "checks": [
+    "MATCH",
+    "NO_MATCH",
+    "reference retained",
+    "stale result cleared",
+    "JSON export",
+    "overlay bounds at 1440/980/390",
+    "no horizontal overflow",
+    "reset",
+    "no JS errors"
+  ]
+}

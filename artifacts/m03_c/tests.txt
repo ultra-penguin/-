@@ -1,0 +1,8 @@
+..............................................................           [100%]
+=============================== warnings summary ===============================
+../emdash-m03-b-interactive-signature-matching-demo-dugdd/.venv/lib/python3.11/site-packages/fastapi/testclient.py:1
+  /Users/minjun/emdash/worktrees/국밥먹고치킨먹고피자먹고싶다-4370bfd4/emdash-m03-b-interactive-signature-matching-demo-dugdd/.venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+62 passed, 1 warning in 10.98s

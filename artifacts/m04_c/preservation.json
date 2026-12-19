@@ -1,0 +1,62 @@
+{
+  "configs/sift-lightglue.json": {
+    "unchanged": true,
+    "sha256": "6dee012fd66502a9d9ad275a40f2aaccc9f831874048eec27eb8a22f525c23f7"
+  },
+  "configs/sift.json": {
+    "unchanged": true,
+    "sha256": "6dee012fd66502a9d9ad275a40f2aaccc9f831874048eec27eb8a22f525c23f7"
+  },
+  "src/sigmatch/backends/__init__.py": {
+    "unchanged": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "src/sigmatch/backends/base.py": {
+    "unchanged": true,
+    "sha256": "1776a7cce17398e75c40fe671df90b2238fa4d94bd8e55a0529ee51b6cbab876"
+  },
+  "src/sigmatch/backends/lightglue.py": {
+    "unchanged": true,
+    "sha256": "dc11a404d35a3f2c0c0b1f7580cccb390b4bb7600753fc43788f19ab5dca2c43"
+  },
+  "src/sigmatch/backends/sift.py": {
+    "unchanged": true,
+    "sha256": "6097b50ab85812bd8ecdeee088de9d24f15684deb664324f80f68257db9b2367"
+  },
+  "src/sigmatch/core/__init__.py": {
+    "unchanged": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "src/sigmatch/core/config.py": {
+    "unchanged": true,
+    "sha256": "2378d4bae1f8dff209f88b5985b9855fa5f170b8ff9859d7e2c42952fe8a61d7"
+  },
+  "src/sigmatch/core/geometry.py": {
+    "unchanged": true,
+    "sha256": "660762b1c268c716e89a8dabd548facb95538176f8753dfc739a6e0b64c9373e"
+  },
+  "src/sigmatch/core/image.py": {
+    "unchanged": true,
+    "sha256": "b7754928db59853afe546ef07f86862b7b6ffad98921eea22989ee665457a10e"
+  },
+  "src/sigmatch/core/pipeline.py": {
+    "unchanged": true,
+    "sha256": "e44e8f6e0c790214b0be186a49e744b3ebfd08fbce44c97115200752f0285fd2"
+  },
+  "src/sigmatch/retrieval/candidates.py": {
+    "unchanged": true,
+    "sha256": "e336470e5d9a9bad904a3883ed72d498e3bfb3acaf58154dbd29e22eb8a1897d"
+  },
+  "src/sigmatch/verification/__init__.py": {
+    "unchanged": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "src/sigmatch/verification/policy.py": {
+    "unchanged": true,
+    "sha256": "588ba07ca56ae1fbd5a0657384819314f2670fecff9b986c66964a29ccd35a9e"
+  },
+  "src/sigmatch/verification/strokes.py": {
+    "unchanged": true,
+    "sha256": "5b2a664ea06d7ae8003c65c80b86f208a3e3cf563f3cfb66bfa6f364b8a70a56"
+  }
+}

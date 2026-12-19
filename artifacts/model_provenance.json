@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/cvg/LightGlue",
+  "commit": "5a650c444718caffc2669dc0094cde908f42dd73",
+  "model": "LightGlue(features=sift)",
+  "weights_url": "https://github.com/cvg/LightGlue/releases/download/v0.1_arxiv/sift_lightglue.pth",
+  "cache_filename": "sift_lightglue_v0-1_arxiv.pth",
+  "bytes": 47632573,
+  "sha256": "5b52b8d9982d43532dc042606b346bb9594c9f5a4bd6f64362c63866287b4ac0",
+  "code_license": "Apache-2.0",
+  "weights_license": "Apache-2.0",
+  "device": "cpu",
+  "training_or_finetuning": false,
+  "superpoint": "not implemented or executed in M01"
+}

@@ -1,0 +1,38 @@
+{
+  "cpu_threads": 1,
+  "cache_capacity": 32,
+  "preprocessing": {
+    "max_side": 1600,
+    "min_component_pixels": 4,
+    "min_ink_pixels": 24,
+    "min_contrast": 15
+  },
+  "models": {
+    "signet": {
+      "weights": "/Users/minjun/emdash/worktrees/\uad6d\ubc25\uba39\uace0\uce58\ud0a8\uba39\uace0\ud53c\uc790\uba39\uace0\uc2f6\ub2e4-4370bfd4/m04-a-signature-similarity/models/signet.safetensors",
+      "sha256": "c6d3a7dac86a51f6a03004423ca3e2615f9a2c0fc2c317c8f7fe3816a8d9e859"
+    },
+    "dinov2": {
+      "directory": "/Users/minjun/emdash/worktrees/\uad6d\ubc25\uba39\uace0\uce58\ud0a8\uba39\uace0\ud53c\uc790\uba39\uace0\uc2f6\ub2e4-4370bfd4/m04-a-signature-similarity/models/dinov2-small",
+      "sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+    }
+  },
+  "thresholds": {
+    "classical": {
+      "not_similar_max": 0.3096675186368021,
+      "similar_min": 0.6091063426268518,
+      "calibration": "mendeley-ghvhwcpkbg-v1/seed-20261219/20-writers",
+      "policy": "upper: above max calibration negative; lower: positive score 10th percentile"
+    },
+    "signet": {
+      "not_similar_max": 0.5,
+      "similar_min": 0.9,
+      "calibration": "uncalibrated"
+    },
+    "dinov2": {
+      "not_similar_max": 0.5,
+      "similar_min": 0.9,
+      "calibration": "uncalibrated"
+    }
+  }
+}

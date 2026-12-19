@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-20",
+  "engine_source_commit": "e2922533916fc9b277108f384d78a54d85a5ed74",
+  "repository": "https://github.com/ultra-penguin/-",
+  "repository_private": true,
+  "branch": "handoff/api-qa-v1",
+  "training_runs": 0,
+  "engine_or_policy_changes": 0,
+  "original_environment_full_suite": {
+    "passed": 103,
+    "note": "Original local data and approved model assets available"
+  },
+  "data_independent_suite": {
+    "command": "python -m pytest -q tests/test_core.py tests/test_similarity.py tests/test_hybrid.py",
+    "passed": 30
+  },
+  "live_smoke": {
+    "command": "python scripts/handoff_smoke.py --url http://127.0.0.1:8010",
+    "status": "passed",
+    "generated_pixels_only": true,
+    "checks": [
+      "health and pages",
+      "Exact MATCH/NO_MATCH/UNCERTAIN",
+      "Classical compare and cache",
+      "blank comparison uncertain with null score",
+      "Classical automatic search",
+      "invalid model, ROI, Content-Type, Origin"
+    ]
+  },
+  "snapshot_verification": "See snapshot-qa.json in published handoff branch"
+}

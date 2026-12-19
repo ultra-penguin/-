@@ -1,0 +1,32 @@
+{
+  "real_api": true,
+  "two_roi": true,
+  "cache_reuse": true,
+  "model_switch_clears_result": true,
+  "all_three_cpu_models": true,
+  "mobile_no_overflow": true,
+  "js_errors": [],
+  "results": {
+    "classical": {
+      "decision": "SIMILAR",
+      "similarity": 1.0,
+      "inference_ms": 7.437041000230238,
+      "registration_ms": 4.476125002838671,
+      "initialization_ms": 0.011500000255182385
+    },
+    "dinov2": {
+      "decision": "SIMILAR",
+      "similarity": 1.0,
+      "inference_ms": 35.211375001381384,
+      "registration_ms": 49.859334001666866,
+      "initialization_ms": 4232.277417002479
+    },
+    "signet": {
+      "decision": "SIMILAR",
+      "similarity": 1.0,
+      "inference_ms": 10.840416001883568,
+      "registration_ms": 13.797499999782303,
+      "initialization_ms": 84.75929199994425
+    }
+  }
+}

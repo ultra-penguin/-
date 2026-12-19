@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signature-match-m01"
+version = "0.1.0"
+description = "Local reference signature instance matching PoC"
+requires-python = ">=3.11,<3.14"
+dependencies = ["numpy>=1.26,<3", "opencv-python>=4.10,<5"]
+
+[project.optional-dependencies]
+similarity = ["torch>=2.2,<3", "transformers>=4.45,<6", "safetensors>=0.4,<1"]
+similarity-eval = ["scikit-learn>=1.5,<2", "psutil>=6,<8", "requests>=2.32,<3", "gdown>=5,<8"]
+lightglue = ["torch>=2.2,<3", "torchvision>=0.17,<1", "lightglue @ git+https://github.com/cvg/LightGlue.git@5a650c444718caffc2669dc0094cde908f42dd73"]
+test = ["pytest>=8,<10"]
+web = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "python-multipart>=0.0.18,<1", "pillow>=11,<14"]
+web-test = ["httpx>=0.27,<1"]
+
+[project.scripts]
+sigmatch = "sigmatch.cli:main"
+sigmatch-generate = "sigmatch.evaluation.dataset:main"
+sigmatch-evaluate = "sigmatch.evaluation.evaluate:main"
+sigmatch-real-world = "sigmatch.evaluation.real_world:main"
+sigmatch-web = "sigmatch.web.app:main"
+
+[tool.setuptools.package-data]
+"sigmatch.web" = ["static/*"]
+"sigmatch.similarity" = ["default.json"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,1118 @@
+{
+  "models": {
+    "classical": {
+      "operating_points": {
+        "0.0": {
+          "threshold": {
+            "similar_min": 0.6091063426268518,
+            "not_similar_max": 0.3096675186368021,
+            "validation_fpr_target": 0.0,
+            "negative_budget": 0,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 61,
+            "fp": 0,
+            "fn": 115,
+            "tn": 196,
+            "recall": 0.3465909090909091,
+            "fpr": 0.0,
+            "precision": 1.0,
+            "f1": 0.5147679324894515,
+            "uncertain": 230,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 39,
+            "fp": 3,
+            "fn": 128,
+            "tn": 183,
+            "recall": 0.23353293413173654,
+            "fpr": 0.016129032258064516,
+            "precision": 0.9285714285714286,
+            "f1": 0.37320574162679426,
+            "uncertain": 192,
+            "null_scores": 0
+          }
+        },
+        "0.01": {
+          "threshold": {
+            "similar_min": 0.6091063426268518,
+            "not_similar_max": 0.3096675186368021,
+            "validation_fpr_target": 0.01,
+            "negative_budget": 1,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 61,
+            "fp": 0,
+            "fn": 115,
+            "tn": 196,
+            "recall": 0.3465909090909091,
+            "fpr": 0.0,
+            "precision": 1.0,
+            "f1": 0.5147679324894515,
+            "uncertain": 230,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 39,
+            "fp": 3,
+            "fn": 128,
+            "tn": 183,
+            "recall": 0.23353293413173654,
+            "fpr": 0.016129032258064516,
+            "precision": 0.9285714285714286,
+            "f1": 0.37320574162679426,
+            "uncertain": 192,
+            "null_scores": 0
+          }
+        },
+        "0.05": {
+          "threshold": {
+            "similar_min": 0.5371164685477362,
+            "not_similar_max": 0.3096675186368021,
+            "validation_fpr_target": 0.05,
+            "negative_budget": 9,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 92,
+            "fp": 8,
+            "fn": 84,
+            "tn": 188,
+            "recall": 0.5227272727272727,
+            "fpr": 0.04081632653061224,
+            "precision": 0.92,
+            "f1": 0.6666666666666666,
+            "uncertain": 191,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 67,
+            "fp": 10,
+            "fn": 100,
+            "tn": 176,
+            "recall": 0.40119760479041916,
+            "fpr": 0.053763440860215055,
+            "precision": 0.8701298701298701,
+            "f1": 0.5491803278688525,
+            "uncertain": 157,
+            "null_scores": 0
+          }
+        }
+      },
+      "retrieval": {
+        "images": 19,
+        "tp": 22,
+        "fp": 5,
+        "fn": 16,
+        "precision": 0.8148148148148148,
+        "recall": 0.5789473684210527,
+        "f1": 0.676923076923077,
+        "candidate_recall": 1.0,
+        "mean_best_candidate_iou": 0.9231707963713133,
+        "mean_candidates": 37.73684210526316,
+        "mean_generation_ms": 30.15105257930516,
+        "mean_search_ms": 157.99250221071384,
+        "mean_total_ms": 157.99250221071384,
+        "multi_signature_success_rate": 0.3684210526315789,
+        "incomplete_images": 0,
+        "misses_by_cause": {
+          "similarity_rejected_or_uncertain": 16
+        }
+      },
+      "crops": {
+        "oracle": {
+          "count": 57,
+          "positive": 38,
+          "negative": 19,
+          "tp": 19,
+          "fp": 0,
+          "fn": 19,
+          "tn": 19,
+          "recall": 0.5,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "f1": 0.6666666666666666,
+          "uncertain": 27,
+          "null_scores": 0
+        },
+        "proposal": {
+          "count": 57,
+          "positive": 38,
+          "negative": 19,
+          "tp": 21,
+          "fp": 0,
+          "fn": 17,
+          "tn": 19,
+          "recall": 0.5526315789473685,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "f1": 0.711864406779661,
+          "uncertain": 25,
+          "null_scores": 0
+        }
+      },
+      "score_distribution": {
+        "validation": {
+          "positive": {
+            "count": 176,
+            "quantiles": {
+              "min": 0.042601063657594807,
+              "p10": 0.3096675186368021,
+              "median": 0.5445490020173331,
+              "p90": 0.7019246086945586,
+              "max": 0.814888110081208
+            }
+          },
+          "negative": {
+            "count": 196,
+            "quantiles": {
+              "min": 0.12074171779254914,
+              "p10": 0.23988320245061256,
+              "median": 0.3636774776616399,
+              "p90": 0.48505504928636456,
+              "max": 0.6091063426268517
+            }
+          }
+        },
+        "evaluation": {
+          "positive": {
+            "count": 167,
+            "quantiles": {
+              "min": 0.14579797919477888,
+              "p10": 0.3402330520186187,
+              "median": 0.5107826710055827,
+              "p90": 0.6802711894085047,
+              "max": 0.8161109081033212
+            }
+          },
+          "negative": {
+            "count": 186,
+            "quantiles": {
+              "min": 0.08512695174534403,
+              "p10": 0.18711407674878489,
+              "median": 0.28206096595470587,
+              "p90": 0.48368727274952994,
+              "max": 0.633819945974784
+            }
+          }
+        }
+      },
+      "model_bytes": 0
+    },
+    "signet": {
+      "operating_points": {
+        "0.0": {
+          "threshold": {
+            "similar_min": 0.8305090665817262,
+            "not_similar_max": 0.7515670210123062,
+            "validation_fpr_target": 0.0,
+            "negative_budget": 0,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 106,
+            "fp": 0,
+            "fn": 70,
+            "tn": 196,
+            "recall": 0.6022727272727273,
+            "fpr": 0.0,
+            "precision": 1.0,
+            "f1": 0.75177304964539,
+            "uncertain": 116,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 98,
+            "fp": 2,
+            "fn": 69,
+            "tn": 184,
+            "recall": 0.5868263473053892,
+            "fpr": 0.010752688172043012,
+            "precision": 0.98,
+            "f1": 0.7340823970037453,
+            "uncertain": 111,
+            "null_scores": 0
+          }
+        },
+        "0.01": {
+          "threshold": {
+            "similar_min": 0.8260010182857515,
+            "not_similar_max": 0.7515670210123062,
+            "validation_fpr_target": 0.01,
+            "negative_budget": 1,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 110,
+            "fp": 1,
+            "fn": 66,
+            "tn": 195,
+            "recall": 0.625,
+            "fpr": 0.00510204081632653,
+            "precision": 0.990990990990991,
+            "f1": 0.7665505226480837,
+            "uncertain": 111,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 100,
+            "fp": 4,
+            "fn": 67,
+            "tn": 182,
+            "recall": 0.5988023952095808,
+            "fpr": 0.021505376344086023,
+            "precision": 0.9615384615384616,
+            "f1": 0.7380073800738007,
+            "uncertain": 107,
+            "null_scores": 0
+          }
+        },
+        "0.05": {
+          "threshold": {
+            "similar_min": 0.8039422631263734,
+            "not_similar_max": 0.7515670210123062,
+            "validation_fpr_target": 0.05,
+            "negative_budget": 9,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 129,
+            "fp": 9,
+            "fn": 47,
+            "tn": 187,
+            "recall": 0.7329545454545454,
+            "fpr": 0.04591836734693878,
+            "precision": 0.9347826086956522,
+            "f1": 0.821656050955414,
+            "uncertain": 84,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 120,
+            "fp": 7,
+            "fn": 47,
+            "tn": 179,
+            "recall": 0.718562874251497,
+            "fpr": 0.03763440860215054,
+            "precision": 0.9448818897637795,
+            "f1": 0.8163265306122449,
+            "uncertain": 84,
+            "null_scores": 0
+          }
+        }
+      },
+      "retrieval": {
+        "images": 19,
+        "tp": 13,
+        "fp": 0,
+        "fn": 25,
+        "precision": 1.0,
+        "recall": 0.34210526315789475,
+        "f1": 0.5098039215686274,
+        "candidate_recall": 1.0,
+        "mean_best_candidate_iou": 0.9231707963713133,
+        "mean_candidates": 37.73684210526316,
+        "mean_generation_ms": 33.15010110542828,
+        "mean_search_ms": 267.57829152675663,
+        "mean_total_ms": 267.57829152675663,
+        "multi_signature_success_rate": 0.2631578947368421,
+        "incomplete_images": 0,
+        "misses_by_cause": {
+          "similarity_rejected_or_uncertain": 25
+        }
+      },
+      "crops": {
+        "oracle": {
+          "count": 57,
+          "positive": 38,
+          "negative": 19,
+          "tp": 13,
+          "fp": 0,
+          "fn": 25,
+          "tn": 19,
+          "recall": 0.34210526315789475,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "f1": 0.5098039215686274,
+          "uncertain": 9,
+          "null_scores": 0
+        },
+        "proposal": {
+          "count": 57,
+          "positive": 38,
+          "negative": 19,
+          "tp": 13,
+          "fp": 0,
+          "fn": 25,
+          "tn": 19,
+          "recall": 0.34210526315789475,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "f1": 0.5098039215686274,
+          "uncertain": 9,
+          "null_scores": 0
+        }
+      },
+      "score_distribution": {
+        "validation": {
+          "positive": {
+            "count": 176,
+            "quantiles": {
+              "min": 0.6792610287666321,
+              "p10": 0.7515670210123062,
+              "median": 0.8533883839845657,
+              "p90": 0.9271191358566284,
+              "max": 0.9664245247840881
+            }
+          },
+          "negative": {
+            "count": 196,
+            "quantiles": {
+              "min": 0.627538412809372,
+              "p10": 0.6730656921863556,
+              "median": 0.7274593114852905,
+              "p90": 0.7947646528482437,
+              "max": 0.8305090665817261
+            }
+          }
+        },
+        "evaluation": {
+          "positive": {
+            "count": 167,
+            "quantiles": {
+              "min": 0.7227587699890137,
+              "p10": 0.7646695971488953,
+              "median": 0.8453183174133301,
+              "p90": 0.9077671885490417,
+              "max": 0.9415868520736694
+            }
+          },
+          "negative": {
+            "count": 186,
+            "quantiles": {
+              "min": 0.6239429265260696,
+              "p10": 0.6586556956171989,
+              "median": 0.7187063246965408,
+              "p90": 0.7760404497385025,
+              "max": 0.8481850028038025
+            }
+          }
+        }
+      },
+      "model_bytes": 63168640
+    },
+    "dinov2": {
+      "operating_points": {
+        "0.0": {
+          "threshold": {
+            "similar_min": 0.9754795134067537,
+            "not_similar_max": 0.9070959389209747,
+            "validation_fpr_target": 0.0,
+            "negative_budget": 0,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 35,
+            "fp": 0,
+            "fn": 141,
+            "tn": 196,
+            "recall": 0.19886363636363635,
+            "fpr": 0.0,
+            "precision": 1.0,
+            "f1": 0.33175355450236965,
+            "uncertain": 217,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 20,
+            "fp": 0,
+            "fn": 147,
+            "tn": 186,
+            "recall": 0.11976047904191617,
+            "fpr": 0.0,
+            "precision": 1.0,
+            "f1": 0.21390374331550802,
+            "uncertain": 168,
+            "null_scores": 0
+          }
+        },
+        "0.01": {
+          "threshold": {
+            "similar_min": 0.975217640399933,
+            "not_similar_max": 0.9070959389209747,
+            "validation_fpr_target": 0.01,
+            "negative_budget": 1,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 38,
+            "fp": 1,
+            "fn": 138,
+            "tn": 195,
+            "recall": 0.2159090909090909,
+            "fpr": 0.00510204081632653,
+            "precision": 0.9743589743589743,
+            "f1": 0.35348837209302325,
+            "uncertain": 213,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 22,
+            "fp": 0,
+            "fn": 145,
+            "tn": 186,
+            "recall": 0.1317365269461078,
+            "fpr": 0.0,
+            "precision": 1.0,
+            "f1": 0.2328042328042328,
+            "uncertain": 166,
+            "null_scores": 0
+          }
+        },
+        "0.05": {
+          "threshold": {
+            "similar_min": 0.9528992772102357,
+            "not_similar_max": 0.9070959389209747,
+            "validation_fpr_target": 0.05,
+            "negative_budget": 9,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 87,
+            "fp": 9,
+            "fn": 89,
+            "tn": 187,
+            "recall": 0.4943181818181818,
+            "fpr": 0.04591836734693878,
+            "precision": 0.90625,
+            "f1": 0.6397058823529411,
+            "uncertain": 156,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 72,
+            "fp": 4,
+            "fn": 95,
+            "tn": 182,
+            "recall": 0.4311377245508982,
+            "fpr": 0.021505376344086023,
+            "precision": 0.9473684210526315,
+            "f1": 0.5925925925925926,
+            "uncertain": 112,
+            "null_scores": 0
+          }
+        }
+      },
+      "retrieval": {
+        "images": 19,
+        "tp": 16,
+        "fp": 0,
+        "fn": 22,
+        "precision": 1.0,
+        "recall": 0.42105263157894735,
+        "f1": 0.5925925925925926,
+        "candidate_recall": 1.0,
+        "mean_best_candidate_iou": 0.9231707963713133,
+        "mean_candidates": 37.73684210526316,
+        "mean_generation_ms": 32.47619063117063,
+        "mean_search_ms": 1320.484633631407,
+        "mean_total_ms": 1320.484633631407,
+        "multi_signature_success_rate": 0.3157894736842105,
+        "incomplete_images": 0,
+        "misses_by_cause": {
+          "similarity_rejected_or_uncertain": 22
+        }
+      },
+      "crops": {
+        "oracle": {
+          "count": 57,
+          "positive": 38,
+          "negative": 19,
+          "tp": 16,
+          "fp": 0,
+          "fn": 22,
+          "tn": 19,
+          "recall": 0.42105263157894735,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "f1": 0.5925925925925926,
+          "uncertain": 18,
+          "null_scores": 0
+        },
+        "proposal": {
+          "count": 57,
+          "positive": 38,
+          "negative": 19,
+          "tp": 16,
+          "fp": 0,
+          "fn": 22,
+          "tn": 19,
+          "recall": 0.42105263157894735,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "f1": 0.5925925925925926,
+          "uncertain": 19,
+          "null_scores": 0
+        }
+      },
+      "score_distribution": {
+        "validation": {
+          "positive": {
+            "count": 176,
+            "quantiles": {
+              "min": 0.852301150560379,
+              "p10": 0.9070959389209747,
+              "median": 0.9525389969348907,
+              "p90": 0.9833046346902847,
+              "max": 0.995832085609436
+            }
+          },
+          "negative": {
+            "count": 196,
+            "quantiles": {
+              "min": 0.6511549651622772,
+              "p10": 0.8186119645833969,
+              "median": 0.903436928987503,
+              "p90": 0.9465129673480988,
+              "max": 0.9754795134067535
+            }
+          }
+        },
+        "evaluation": {
+          "positive": {
+            "count": 167,
+            "quantiles": {
+              "min": 0.8340521454811096,
+              "p10": 0.8967299222946167,
+              "median": 0.947443425655365,
+              "p90": 0.9757476568222045,
+              "max": 0.9876075685024261
+            }
+          },
+          "negative": {
+            "count": 186,
+            "quantiles": {
+              "min": 0.7280681133270264,
+              "p10": 0.8086091876029968,
+              "median": 0.8789505660533905,
+              "p90": 0.9292316734790802,
+              "max": 0.9655435085296631
+            }
+          }
+        }
+      },
+      "model_bytes": 88226304
+    },
+    "metric": {
+      "operating_points": {
+        "0.0": {
+          "threshold": {
+            "similar_min": 0.9065500497817994,
+            "not_similar_max": 0.747412659227848,
+            "validation_fpr_target": 0.0,
+            "negative_budget": 0,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 79,
+            "fp": 0,
+            "fn": 97,
+            "tn": 196,
+            "recall": 0.44886363636363635,
+            "fpr": 0.0,
+            "precision": 1.0,
+            "f1": 0.6196078431372549,
+            "uncertain": 148,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 68,
+            "fp": 3,
+            "fn": 99,
+            "tn": 183,
+            "recall": 0.40718562874251496,
+            "fpr": 0.016129032258064516,
+            "precision": 0.9577464788732394,
+            "f1": 0.5714285714285714,
+            "uncertain": 127,
+            "null_scores": 0
+          }
+        },
+        "0.01": {
+          "threshold": {
+            "similar_min": 0.8953890502452851,
+            "not_similar_max": 0.747412659227848,
+            "validation_fpr_target": 0.01,
+            "negative_budget": 1,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 85,
+            "fp": 1,
+            "fn": 91,
+            "tn": 195,
+            "recall": 0.48295454545454547,
+            "fpr": 0.00510204081632653,
+            "precision": 0.9883720930232558,
+            "f1": 0.648854961832061,
+            "uncertain": 141,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 75,
+            "fp": 3,
+            "fn": 92,
+            "tn": 183,
+            "recall": 0.4491017964071856,
+            "fpr": 0.016129032258064516,
+            "precision": 0.9615384615384616,
+            "f1": 0.6122448979591837,
+            "uncertain": 120,
+            "null_scores": 0
+          }
+        },
+        "0.05": {
+          "threshold": {
+            "similar_min": 0.8641969561576844,
+            "not_similar_max": 0.747412659227848,
+            "validation_fpr_target": 0.05,
+            "negative_budget": 9,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 114,
+            "fp": 9,
+            "fn": 62,
+            "tn": 187,
+            "recall": 0.6477272727272727,
+            "fpr": 0.04591836734693878,
+            "precision": 0.926829268292683,
+            "f1": 0.7625418060200669,
+            "uncertain": 104,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 99,
+            "fp": 5,
+            "fn": 68,
+            "tn": 181,
+            "recall": 0.592814371257485,
+            "fpr": 0.026881720430107527,
+            "precision": 0.9519230769230769,
+            "f1": 0.7306273062730627,
+            "uncertain": 94,
+            "null_scores": 0
+          }
+        }
+      },
+      "retrieval": {
+        "images": 19,
+        "tp": 20,
+        "fp": 10,
+        "fn": 18,
+        "precision": 0.6666666666666666,
+        "recall": 0.5263157894736842,
+        "f1": 0.5882352941176471,
+        "candidate_recall": 1.0,
+        "mean_best_candidate_iou": 0.9231707963713133,
+        "mean_candidates": 37.73684210526316,
+        "mean_generation_ms": 25.237418789689208,
+        "mean_search_ms": 126.57924352664084,
+        "mean_total_ms": 126.57924352664084,
+        "multi_signature_success_rate": 0.3157894736842105,
+        "incomplete_images": 0,
+        "misses_by_cause": {
+          "similarity_rejected_or_uncertain": 18
+        }
+      },
+      "crops": {
+        "oracle": {
+          "count": 57,
+          "positive": 38,
+          "negative": 19,
+          "tp": 19,
+          "fp": 0,
+          "fn": 19,
+          "tn": 19,
+          "recall": 0.5,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "f1": 0.6666666666666666,
+          "uncertain": 19,
+          "null_scores": 0
+        },
+        "proposal": {
+          "count": 57,
+          "positive": 38,
+          "negative": 19,
+          "tp": 19,
+          "fp": 0,
+          "fn": 19,
+          "tn": 19,
+          "recall": 0.5,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "f1": 0.6666666666666666,
+          "uncertain": 19,
+          "null_scores": 0
+        }
+      },
+      "score_distribution": {
+        "validation": {
+          "positive": {
+            "count": 176,
+            "quantiles": {
+              "min": 0.6117285788059235,
+              "p10": 0.747412659227848,
+              "median": 0.8928316086530685,
+              "p90": 0.9642563164234161,
+              "max": 0.9909278452396393
+            }
+          },
+          "negative": {
+            "count": 196,
+            "quantiles": {
+              "min": 0.36684198677539825,
+              "p10": 0.513789180200547,
+              "median": 0.7045747190713882,
+              "p90": 0.8255715817213058,
+              "max": 0.9065500497817993
+            }
+          }
+        },
+        "evaluation": {
+          "positive": {
+            "count": 167,
+            "quantiles": {
+              "min": 0.6526952832937241,
+              "p10": 0.7693543434143066,
+              "median": 0.8813633024692535,
+              "p90": 0.9531468152999878,
+              "max": 0.9889247417449951
+            }
+          },
+          "negative": {
+            "count": 186,
+            "quantiles": {
+              "min": 0.33805733919143677,
+              "p10": 0.47094870172441006,
+              "median": 0.6587054431438446,
+              "p90": 0.8227970898151398,
+              "max": 0.9582111239433289
+            }
+          }
+        }
+      },
+      "model_bytes": 1889792
+    },
+    "transfer": {
+      "operating_points": {
+        "0.0": {
+          "threshold": {
+            "similar_min": 0.8624512851238252,
+            "not_similar_max": 0.8111246675252914,
+            "validation_fpr_target": 0.0,
+            "negative_budget": 0,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 125,
+            "fp": 0,
+            "fn": 51,
+            "tn": 196,
+            "recall": 0.7102272727272727,
+            "fpr": 0.0,
+            "precision": 1.0,
+            "f1": 0.8305647840531561,
+            "uncertain": 41,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 107,
+            "fp": 8,
+            "fn": 60,
+            "tn": 178,
+            "recall": 0.6407185628742516,
+            "fpr": 0.043010752688172046,
+            "precision": 0.9304347826086956,
+            "f1": 0.7588652482269503,
+            "uncertain": 53,
+            "null_scores": 0
+          }
+        },
+        "0.01": {
+          "threshold": {
+            "similar_min": 0.8541254401206971,
+            "not_similar_max": 0.8111246675252914,
+            "validation_fpr_target": 0.01,
+            "negative_budget": 1,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 134,
+            "fp": 1,
+            "fn": 42,
+            "tn": 195,
+            "recall": 0.7613636363636364,
+            "fpr": 0.00510204081632653,
+            "precision": 0.9925925925925926,
+            "f1": 0.8617363344051447,
+            "uncertain": 31,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 117,
+            "fp": 9,
+            "fn": 50,
+            "tn": 177,
+            "recall": 0.7005988023952096,
+            "fpr": 0.04838709677419355,
+            "precision": 0.9285714285714286,
+            "f1": 0.7986348122866894,
+            "uncertain": 42,
+            "null_scores": 0
+          }
+        },
+        "0.05": {
+          "threshold": {
+            "similar_min": 0.8051831424236299,
+            "not_similar_max": 0.8051821424236298,
+            "validation_fpr_target": 0.05,
+            "negative_budget": 9,
+            "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+          },
+          "validation": {
+            "count": 372,
+            "positive": 176,
+            "negative": 196,
+            "tp": 159,
+            "fp": 9,
+            "fn": 17,
+            "tn": 187,
+            "recall": 0.9034090909090909,
+            "fpr": 0.04591836734693878,
+            "precision": 0.9464285714285714,
+            "f1": 0.9244186046511628,
+            "uncertain": 1,
+            "null_scores": 0
+          },
+          "evaluation": {
+            "count": 353,
+            "positive": 167,
+            "negative": 186,
+            "tp": 142,
+            "fp": 27,
+            "fn": 25,
+            "tn": 159,
+            "recall": 0.8502994011976048,
+            "fpr": 0.14516129032258066,
+            "precision": 0.8402366863905325,
+            "f1": 0.8452380952380952,
+            "uncertain": 0,
+            "null_scores": 0
+          }
+        }
+      },
+      "retrieval": {
+        "images": 19,
+        "tp": 34,
+        "fp": 10,
+        "fn": 4,
+        "precision": 0.7727272727272727,
+        "recall": 0.8947368421052632,
+        "f1": 0.8292682926829268,
+        "candidate_recall": 1.0,
+        "mean_best_candidate_iou": 0.9231707963713133,
+        "mean_candidates": 37.73684210526316,
+        "mean_generation_ms": 24.942765263595472,
+        "mean_search_ms": 846.2211336847854,
+        "mean_total_ms": 846.2211336847854,
+        "multi_signature_success_rate": 0.8421052631578947,
+        "incomplete_images": 0,
+        "misses_by_cause": {
+          "similarity_rejected_or_uncertain": 4
+        }
+      },
+      "crops": {
+        "oracle": {
+          "count": 57,
+          "positive": 38,
+          "negative": 19,
+          "tp": 33,
+          "fp": 4,
+          "fn": 5,
+          "tn": 15,
+          "recall": 0.868421052631579,
+          "fpr": 0.21052631578947367,
+          "precision": 0.8918918918918919,
+          "f1": 0.88,
+          "uncertain": 0,
+          "null_scores": 0
+        },
+        "proposal": {
+          "count": 57,
+          "positive": 38,
+          "negative": 19,
+          "tp": 34,
+          "fp": 4,
+          "fn": 4,
+          "tn": 15,
+          "recall": 0.8947368421052632,
+          "fpr": 0.21052631578947367,
+          "precision": 0.8947368421052632,
+          "f1": 0.8947368421052632,
+          "uncertain": 0,
+          "null_scores": 0
+        }
+      },
+      "score_distribution": {
+        "validation": {
+          "positive": {
+            "count": 176,
+            "quantiles": {
+              "min": 0.6494608074426651,
+              "p10": 0.8111246675252914,
+              "median": 0.8994899541139603,
+              "p90": 0.9608621150255203,
+              "max": 0.9796445071697235
+            }
+          },
+          "negative": {
+            "count": 196,
+            "quantiles": {
+              "min": 0.2577320784330368,
+              "p10": 0.47569792065769434,
+              "median": 0.6650294363498688,
+              "p90": 0.78514264523983,
+              "max": 0.8624512851238251
+            }
+          }
+        },
+        "evaluation": {
+          "positive": {
+            "count": 167,
+            "quantiles": {
+              "min": 0.5777658894658089,
+              "p10": 0.76731938123703,
+              "median": 0.8866722583770752,
+              "p90": 0.9499482035636901,
+              "max": 0.9688418507575989
+            }
+          },
+          "negative": {
+            "count": 186,
+            "quantiles": {
+              "min": 0.343056857585907,
+              "p10": 0.4738295478746295,
+              "median": 0.6709120273590088,
+              "p90": 0.8223495781421661,
+              "max": 0.9067517518997192
+            }
+          }
+        }
+      },
+      "model_bytes": 91925504
+    }
+  },
+  "integration": {
+    "best_baseline": "signet",
+    "paired_writer_bootstrap": {
+      "delta_f1": 0.028911564625850317,
+      "percentile_95": [
+        -0.08172731646225632,
+        0.15047108007854387
+      ],
+      "samples": 2000,
+      "unit": "reference writer block; negative candidate writers can recur across blocks; exploratory only"
+    },
+    "eligible": false,
+    "policy": "F1 difference bootstrap lower bound > 0, Pair FPR <= 5%, retrieval Recall exceeds all baselines, no incomplete images; PM approval still required"
+  }
+}

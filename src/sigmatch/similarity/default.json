@@ -1,0 +1,54 @@
+{
+  "cpu_threads": 1,
+  "cache_capacity": 32,
+  "preprocessing": {
+    "max_side": 1600,
+    "min_component_pixels": 4,
+    "min_ink_pixels": 24,
+    "min_contrast": 15
+  },
+  "models": {
+    "signet": {
+      "weights": "../../../models/signet.safetensors",
+      "sha256": "c6d3a7dac86a51f6a03004423ca3e2615f9a2c0fc2c317c8f7fe3816a8d9e859"
+    },
+    "dinov2": {
+      "directory": "../../../models/dinov2-small",
+      "sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+    },
+    "metric": {
+      "weights": "../../../artifacts/m04_c/metric.safetensors",
+      "sha256": "a54297c034724ec9895266ceb906c18b4f97d375043257cbcfa1c9718be3cb4d"
+    }
+  },
+  "thresholds": {
+    "classical": {
+      "not_similar_max": 0.3096675186368021,
+      "similar_min": 0.6091063426268518,
+      "calibration": "mendeley-ghvhwcpkbg-v1/seed-20261219/20-writers",
+      "policy": "upper: above max calibration negative; lower: positive score 10th percentile",
+      "manifest_sha256": "38315a8785cdb64de6d067dbb1ef0be4e52232ac1be220e98c8bd342b14e920c"
+    },
+    "signet": {
+      "not_similar_max": 0.7515670210123062,
+      "similar_min": 0.8305090665817262,
+      "calibration": "mendeley-ghvhwcpkbg-v1/seed-20261219/20-writers",
+      "policy": "upper: above max calibration negative; lower: positive score 10th percentile",
+      "manifest_sha256": "38315a8785cdb64de6d067dbb1ef0be4e52232ac1be220e98c8bd342b14e920c"
+    },
+    "dinov2": {
+      "not_similar_max": 0.9070959389209747,
+      "similar_min": 0.9754795134067537,
+      "calibration": "mendeley-ghvhwcpkbg-v1/seed-20261219/20-writers",
+      "policy": "upper: above max calibration negative; lower: positive score 10th percentile",
+      "manifest_sha256": "38315a8785cdb64de6d067dbb1ef0be4e52232ac1be220e98c8bd342b14e920c"
+    },
+    "metric": {
+      "not_similar_max": 0.747412659227848,
+      "similar_min": 0.9065500497817994,
+      "policy": "upper above maximum validation negative; lower positive 10th percentile; frozen before test",
+      "calibration_count": 372,
+      "manifest_sha256": "b9fb2679c8995d3caf3723614b3dab9dbc41d982c3564c699f62cf71435f828a"
+    }
+  }
+}

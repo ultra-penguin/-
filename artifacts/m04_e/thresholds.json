@@ -1,0 +1,178 @@
+{
+  "primary_target": 0.05,
+  "policy": "Weak writer labels; all cutoffs frozen on 372 historical validation pairs before M04-E test scoring.",
+  "evaluation_manifest_sha256": "38315a8785cdb64de6d067dbb1ef0be4e52232ac1be220e98c8bd342b14e920c",
+  "training_sha256": "ea20f33c1dba3b8c7000ec4fed4ddf0d1c6ba18504296d9025f1f16461b1a5d4",
+  "baseline_score_provenance": {
+    "classical": {
+      "evaluation": "artifacts/m04_c_r1/classical-evaluation.json",
+      "evaluation_sha256": "f15ed30df7bf36fa803da4d14cff46640e35a7f7b238a6b0865367f358e13ce1",
+      "calibration": "artifacts/m04_a/classical-results.json",
+      "calibration_sha256": "8778495011af0f4b125830702fbb8d04e7eeb73f7ed3d26f26398f9a3114efcb"
+    },
+    "signet": {
+      "evaluation": "artifacts/m04_c_r1/signet-evaluation.json",
+      "evaluation_sha256": "f667742ffd027b81e6421e441a61422e392d05dfcbda6afad471e24aa56ce16b",
+      "calibration": "artifacts/m04_a/signet-results.json",
+      "calibration_sha256": "f74ebe1600b97e9ef1a8a0a132b43e6a21be533af2c81fd477c0b37b4ca713f0"
+    },
+    "dinov2": {
+      "evaluation": "artifacts/m04_c_r1/dinov2-evaluation.json",
+      "evaluation_sha256": "d0246d94cb4e292397bc0a9fd34323ba198e04f496d7e15300d26f64210f3eb1",
+      "calibration": "artifacts/m04_a/dinov2-results.json",
+      "calibration_sha256": "f55aa0a91f88ed803996bc00d8fd71c2972c20e902b40521b3afe687e0430c46"
+    },
+    "metric": {
+      "evaluation": "artifacts/m04_c_r1/metric-evaluation.json",
+      "evaluation_sha256": "0a9a268a24883e05134aebeadf443b0051f357cef8424604fae5f802b4434c3f",
+      "calibration": "artifacts/m04_c/calibration.json",
+      "calibration_sha256": "232810f27171fd1e4b5601b4a39c9417efc5938679e21990d1b39fd45f35fc2e"
+    },
+    "r1": {
+      "evaluation": "artifacts/m04_c_r1/transfer-evaluation.json",
+      "evaluation_sha256": "a792eb50489d4dc6ce6b56c6a2ab2540416674657ceac63c9770220ae674fb99",
+      "calibration": "artifacts/m04_c_r1/calibration.json",
+      "calibration_sha256": "0ffe17f1b709b45af9df446bd299ab47b16309d61acc4e56bb1d0567a9fd020c"
+    }
+  },
+  "models": {
+    "classical": {
+      "0.0": {
+        "similar_min": 0.6091063426268518,
+        "not_similar_max": 0.3096675186368021,
+        "validation_fpr_target": 0.0,
+        "negative_budget": 0,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.01": {
+        "similar_min": 0.6091063426268518,
+        "not_similar_max": 0.3096675186368021,
+        "validation_fpr_target": 0.01,
+        "negative_budget": 1,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.05": {
+        "similar_min": 0.5371164685477362,
+        "not_similar_max": 0.3096675186368021,
+        "validation_fpr_target": 0.05,
+        "negative_budget": 9,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      }
+    },
+    "signet": {
+      "0.0": {
+        "similar_min": 0.8305090665817262,
+        "not_similar_max": 0.7515670210123062,
+        "validation_fpr_target": 0.0,
+        "negative_budget": 0,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.01": {
+        "similar_min": 0.8260010182857515,
+        "not_similar_max": 0.7515670210123062,
+        "validation_fpr_target": 0.01,
+        "negative_budget": 1,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.05": {
+        "similar_min": 0.8039422631263734,
+        "not_similar_max": 0.7515670210123062,
+        "validation_fpr_target": 0.05,
+        "negative_budget": 9,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      }
+    },
+    "dinov2": {
+      "0.0": {
+        "similar_min": 0.9754795134067537,
+        "not_similar_max": 0.9070959389209747,
+        "validation_fpr_target": 0.0,
+        "negative_budget": 0,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.01": {
+        "similar_min": 0.975217640399933,
+        "not_similar_max": 0.9070959389209747,
+        "validation_fpr_target": 0.01,
+        "negative_budget": 1,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.05": {
+        "similar_min": 0.9528992772102357,
+        "not_similar_max": 0.9070959389209747,
+        "validation_fpr_target": 0.05,
+        "negative_budget": 9,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      }
+    },
+    "metric": {
+      "0.0": {
+        "similar_min": 0.9065500497817994,
+        "not_similar_max": 0.747412659227848,
+        "validation_fpr_target": 0.0,
+        "negative_budget": 0,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.01": {
+        "similar_min": 0.8953890502452851,
+        "not_similar_max": 0.747412659227848,
+        "validation_fpr_target": 0.01,
+        "negative_budget": 1,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.05": {
+        "similar_min": 0.8641969561576844,
+        "not_similar_max": 0.747412659227848,
+        "validation_fpr_target": 0.05,
+        "negative_budget": 9,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      }
+    },
+    "r1": {
+      "0.0": {
+        "similar_min": 0.8624512851238252,
+        "not_similar_max": 0.8111246675252914,
+        "validation_fpr_target": 0.0,
+        "negative_budget": 0,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.01": {
+        "similar_min": 0.8541254401206971,
+        "not_similar_max": 0.8111246675252914,
+        "validation_fpr_target": 0.01,
+        "negative_budget": 1,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.05": {
+        "similar_min": 0.8051831424236299,
+        "not_similar_max": 0.8051821424236298,
+        "validation_fpr_target": 0.05,
+        "negative_budget": 9,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      }
+    },
+    "enhanced": {
+      "0.0": {
+        "similar_min": 0.881057769060135,
+        "not_similar_max": 0.8123510926961899,
+        "validation_fpr_target": 0.0,
+        "negative_budget": 0,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.01": {
+        "similar_min": 0.8593792915344239,
+        "not_similar_max": 0.8123510926961899,
+        "validation_fpr_target": 0.01,
+        "negative_budget": 1,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.05": {
+        "similar_min": 0.8351140916347505,
+        "not_similar_max": 0.8123510926961899,
+        "validation_fpr_target": 0.05,
+        "negative_budget": 9,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      }
+    }
+  }
+}

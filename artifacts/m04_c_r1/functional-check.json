@@ -1,0 +1,12 @@
+{
+  "single_batch_absolute_score_difference": 0.0,
+  "empty_batch": true,
+  "blank_uncertain": true,
+  "encoder_frozen": true,
+  "embedding_dim": 128,
+  "embedding_norm": 1.0,
+  "cpu_threads": 1,
+  "head_sha256": "3cd1c1637c1f10e2a37f8875764c4289e568f0610e74436043888cb48ed8d3f0",
+  "frozen_config_portable": true,
+  "scope": "training sample and blank input; no independent benchmark rerun"
+}

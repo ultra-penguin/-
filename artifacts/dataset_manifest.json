@@ -1,0 +1,884 @@
+{
+  "schema_version": 1,
+  "generator_version": 1,
+  "seed": 20261218,
+  "description": "Invented procedural pen strokes; no actual photographed or human signature data",
+  "real_capture_count": 0,
+  "files_sha256": {
+    "ref0_blur.png": "09ad21b274eeb4c44789b3da507e78f52d3d9da3f8c5cb125f9a862966c2f6b7",
+    "ref0_different.png": "ab2761773769b5bc7f000f93bee7205abd9a31d298982ca7ed4c57f85dd14c20",
+    "ref0_document.png": "1bc782768e85b5cf6326fb8e9000c54a62077abac448112c9b3abf79430ef7ef",
+    "ref0_handwriting.png": "501d25a660062a4fa8e790c45782d978cf376f0e9fa34766f583570a3e1893f6",
+    "ref0_identity.png": "7db1acdc16cc63d850debac0f4d80a3651160d14b3aaf6779f3106a5fd15fcd2",
+    "ref0_jpeg.png": "500fcc504b63a0339dc75357912f13596c4555109266e5300cd8b63c889e2e38",
+    "ref0_no_signature.png": "631de3d14a67a34e55fcc380c6b0053bcd995286cfefa1a3db5e92383a6a3e71",
+    "ref0_partial.png": "26955427f8e79b4024e7e78d555552314c6663b47eb3674e8fe7b31b7e17dc85",
+    "ref0_partial_distributed.png": "fbc831f63af2a3c2c5cccb3be3e8332df86ec3b21597f05fcdb018964d407d75",
+    "ref0_perspective.png": "fc70cf773d7849353012766f6fdf65b6cd936a46709085c9e2b155638fc0306b",
+    "ref0_rotation.png": "ab7b033240617b99c7e0aef09e5007459d0cafc4767ef5d85cffc2ca68cfd7c4",
+    "ref0_scale_large.png": "1a19db73ff0b12ff890bb8c5211ed8e73f4ed4219d657fd651f87cbebc03f5a3",
+    "ref0_scale_small.png": "3e2332940d7113b68059817b96cabc2b9c28f64d8603ee1447c867e63e24cda3",
+    "ref0_similar.png": "70c587c53613db0082f33eb985fdb819a1ec5764f0acfacd20ef98a33a650f65",
+    "ref1_blur.png": "796096a5f01b8aae47581847ad4295b5e1f3e28529da7d126b4afd41afa4feaf",
+    "ref1_different.png": "7c018db9387c0e0fa57d6883eb188700172d35e34d5e4f6cb380b7a4a143a032",
+    "ref1_document.png": "e62f3e2d76aca04e71791f0ed45b8276e33bfc5b5f4b06086050243ab0606eb7",
+    "ref1_handwriting.png": "47d36fe813d88b68dc3b2457856b35e5bdca840eee0fa6b3fe6be04a5530ac41",
+    "ref1_identity.png": "d4954b2376499abe7e3ba369a6d8e5475a62c8a8ccb23d08ef133a80372cba2f",
+    "ref1_jpeg.png": "0f543eebbbb366141b7e5deab7dc1f56f93abf36ae00295a73c2f9751630dae9",
+    "ref1_no_signature.png": "631de3d14a67a34e55fcc380c6b0053bcd995286cfefa1a3db5e92383a6a3e71",
+    "ref1_partial.png": "077ec0d388bea82b9bf3462045b3a241480908aafbf5de0e511bfb11d0637f2d",
+    "ref1_partial_distributed.png": "fcd4c27e336502237255c1e1e628d553f794eb2ed488aaa6fd0ff2d8be839fe1",
+    "ref1_perspective.png": "c09b5ae2042b8a5007f8a23b043a86aadebeb05bd777635019e9f5b324b7e498",
+    "ref1_rotation.png": "62b704edb6b74805448288db532a8bf2c410c0a2868a1a960212f89e76b8a0a9",
+    "ref1_scale_large.png": "2bfcff364ec21729682ab41143b6a8405d3fc59490818b374fe3fcc96a707979",
+    "ref1_scale_small.png": "e5bdd9eed413d051a9f0adb15ea8571f09742208b0219792709f2fd62c7b8ac8",
+    "ref1_similar.png": "ef27609a66aec35b971b9b1953a82ec9f48e03d041c31e3167610b06421f75df",
+    "ref2_blur.png": "6db86929aea7c03ffe02d627df2f46c5dc75f7c64d06e652b3eb1d38d559dcf0",
+    "ref2_different.png": "1ffe0688e23594650c3210bb126a136bb665cb561817413a9d6f19dc6ea7d068",
+    "ref2_document.png": "45d24c879c2a884a5d61b79ae354255b0a56b55e152952245942a4249246e123",
+    "ref2_handwriting.png": "fbb8741ed650fe8f4730d8560bd7628b2362364fdf67b02c077e5bca29589f22",
+    "ref2_identity.png": "85f0b9336e7f2b120ff6e83f876e62cd6511b6fc93f074fdf1f2512467fc5fbc",
+    "ref2_jpeg.png": "a5d4d9807f19469a12a9459f72583b35616cf67437c82aea1520175501e78c0c",
+    "ref2_no_signature.png": "631de3d14a67a34e55fcc380c6b0053bcd995286cfefa1a3db5e92383a6a3e71",
+    "ref2_partial.png": "b2ee5aa9f00ddafe68f850f1b71074993e8887d8a7a14ad7337e0fadd695e353",
+    "ref2_partial_distributed.png": "70bd50b8c937ff2cc0df0491bf63212d2bc081674d7012b4167d4dba43b9a95a",
+    "ref2_perspective.png": "c9db5c7905a93169bab44fe7b88ee35e7b938484b9f81f4859ecee92e11e5955",
+    "ref2_rotation.png": "1dd69baad9a2d0970785be482f5b2179fd8c3dfd6e8b5cf779a90fee1b1d3071",
+    "ref2_scale_large.png": "851fa758a889912430aca2334fa36e17175ba6e1880d1d59b431d88003e40f15",
+    "ref2_scale_small.png": "7634ed087f62f0493cf65d174ee710ab6c3551815783ece32a1692e9c1b02b3b",
+    "ref2_similar.png": "75b3cd3fdb9356449ec413d3a831518e64076592ba03885703c14a16ee535ce4",
+    "reference_0.png": "7db1acdc16cc63d850debac0f4d80a3651160d14b3aaf6779f3106a5fd15fcd2",
+    "reference_1.png": "d4954b2376499abe7e3ba369a6d8e5475a62c8a8ccb23d08ef133a80372cba2f",
+    "reference_2.png": "85f0b9336e7f2b120ff6e83f876e62cd6511b6fc93f074fdf1f2512467fc5fbc"
+  },
+  "cases": [
+    {
+      "id": "ref0_identity",
+      "reference": "reference_0.png",
+      "target": "ref0_identity.png",
+      "positive": true,
+      "polygon": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          479.0,
+          0.0
+        ],
+        [
+          479.0,
+          199.0
+        ],
+        [
+          0.0,
+          199.0
+        ]
+      ],
+      "category": "identity",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_scale_small",
+      "reference": "reference_0.png",
+      "target": "ref0_scale_small.png",
+      "positive": true,
+      "polygon": [
+        [
+          360.8,
+          442.0
+        ],
+        [
+          638.62,
+          442.0
+        ],
+        [
+          638.62,
+          557.42
+        ],
+        [
+          360.8,
+          557.42
+        ]
+      ],
+      "category": "scale_small",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_scale_large",
+      "reference": "reference_0.png",
+      "target": "ref0_scale_large.png",
+      "positive": true,
+      "polygon": [
+        [
+          176.0,
+          365.0
+        ],
+        [
+          822.6500000000001,
+          365.0
+        ],
+        [
+          822.6500000000001,
+          633.65
+        ],
+        [
+          176.0,
+          633.65
+        ]
+      ],
+      "category": "scale_large",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_rotation",
+      "reference": "reference_0.png",
+      "target": "ref0_rotation.png",
+      "positive": true,
+      "polygon": [
+        [
+          241.14542143526842,
+          524.378415782721
+        ],
+        [
+          664.0773184146944,
+          299.5015372082794
+        ],
+        [
+          757.5021594090867,
+          475.2081081872059
+        ],
+        [
+          334.5702624296607,
+          700.0849867616475
+        ]
+      ],
+      "category": "rotation",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_perspective",
+      "reference": "reference_0.png",
+      "target": "ref0_perspective.png",
+      "positive": true,
+      "polygon": [
+        [
+          245.0,
+          380.0
+        ],
+        [
+          755.0,
+          435.0
+        ],
+        [
+          695.0,
+          625.0
+        ],
+        [
+          295.0,
+          580.0
+        ]
+      ],
+      "category": "perspective",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_blur",
+      "reference": "reference_0.png",
+      "target": "ref0_blur.png",
+      "positive": true,
+      "polygon": [
+        [
+          260.0,
+          400.0
+        ],
+        [
+          739.0,
+          400.0
+        ],
+        [
+          739.0,
+          599.0
+        ],
+        [
+          260.0,
+          599.0
+        ]
+      ],
+      "category": "blur",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_jpeg",
+      "reference": "reference_0.png",
+      "target": "ref0_jpeg.png",
+      "positive": true,
+      "polygon": [
+        [
+          260.0,
+          400.0
+        ],
+        [
+          739.0,
+          400.0
+        ],
+        [
+          739.0,
+          599.0
+        ],
+        [
+          260.0,
+          599.0
+        ]
+      ],
+      "category": "jpeg",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_document",
+      "reference": "reference_0.png",
+      "target": "ref0_document.png",
+      "positive": true,
+      "polygon": [
+        [
+          260.0,
+          400.0
+        ],
+        [
+          739.0,
+          400.0
+        ],
+        [
+          739.0,
+          599.0
+        ],
+        [
+          260.0,
+          599.0
+        ]
+      ],
+      "category": "document",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_different",
+      "reference": "reference_0.png",
+      "target": "ref0_different.png",
+      "positive": false,
+      "polygon": null,
+      "category": "different",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_similar",
+      "reference": "reference_0.png",
+      "target": "ref0_similar.png",
+      "positive": false,
+      "polygon": null,
+      "category": "similar",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_handwriting",
+      "reference": "reference_0.png",
+      "target": "ref0_handwriting.png",
+      "positive": false,
+      "polygon": null,
+      "category": "handwriting",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_no_signature",
+      "reference": "reference_0.png",
+      "target": "ref0_no_signature.png",
+      "positive": false,
+      "polygon": null,
+      "category": "no_signature",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_partial",
+      "reference": "reference_0.png",
+      "target": "ref0_partial.png",
+      "positive": false,
+      "polygon": null,
+      "category": "partial",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref0_partial_distributed",
+      "reference": "reference_0.png",
+      "target": "ref0_partial_distributed.png",
+      "positive": false,
+      "polygon": null,
+      "category": "partial_distributed",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_identity",
+      "reference": "reference_1.png",
+      "target": "ref1_identity.png",
+      "positive": true,
+      "polygon": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          479.0,
+          0.0
+        ],
+        [
+          479.0,
+          199.0
+        ],
+        [
+          0.0,
+          199.0
+        ]
+      ],
+      "category": "identity",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_scale_small",
+      "reference": "reference_1.png",
+      "target": "ref1_scale_small.png",
+      "positive": true,
+      "polygon": [
+        [
+          360.8,
+          442.0
+        ],
+        [
+          638.62,
+          442.0
+        ],
+        [
+          638.62,
+          557.42
+        ],
+        [
+          360.8,
+          557.42
+        ]
+      ],
+      "category": "scale_small",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_scale_large",
+      "reference": "reference_1.png",
+      "target": "ref1_scale_large.png",
+      "positive": true,
+      "polygon": [
+        [
+          176.0,
+          365.0
+        ],
+        [
+          822.6500000000001,
+          365.0
+        ],
+        [
+          822.6500000000001,
+          633.65
+        ],
+        [
+          176.0,
+          633.65
+        ]
+      ],
+      "category": "scale_large",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_rotation",
+      "reference": "reference_1.png",
+      "target": "ref1_rotation.png",
+      "positive": true,
+      "polygon": [
+        [
+          241.14542143526842,
+          524.378415782721
+        ],
+        [
+          664.0773184146944,
+          299.5015372082794
+        ],
+        [
+          757.5021594090867,
+          475.2081081872059
+        ],
+        [
+          334.5702624296607,
+          700.0849867616475
+        ]
+      ],
+      "category": "rotation",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_perspective",
+      "reference": "reference_1.png",
+      "target": "ref1_perspective.png",
+      "positive": true,
+      "polygon": [
+        [
+          245.0,
+          380.0
+        ],
+        [
+          755.0,
+          435.0
+        ],
+        [
+          695.0,
+          625.0
+        ],
+        [
+          295.0,
+          580.0
+        ]
+      ],
+      "category": "perspective",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_blur",
+      "reference": "reference_1.png",
+      "target": "ref1_blur.png",
+      "positive": true,
+      "polygon": [
+        [
+          260.0,
+          400.0
+        ],
+        [
+          739.0,
+          400.0
+        ],
+        [
+          739.0,
+          599.0
+        ],
+        [
+          260.0,
+          599.0
+        ]
+      ],
+      "category": "blur",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_jpeg",
+      "reference": "reference_1.png",
+      "target": "ref1_jpeg.png",
+      "positive": true,
+      "polygon": [
+        [
+          260.0,
+          400.0
+        ],
+        [
+          739.0,
+          400.0
+        ],
+        [
+          739.0,
+          599.0
+        ],
+        [
+          260.0,
+          599.0
+        ]
+      ],
+      "category": "jpeg",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_document",
+      "reference": "reference_1.png",
+      "target": "ref1_document.png",
+      "positive": true,
+      "polygon": [
+        [
+          260.0,
+          400.0
+        ],
+        [
+          739.0,
+          400.0
+        ],
+        [
+          739.0,
+          599.0
+        ],
+        [
+          260.0,
+          599.0
+        ]
+      ],
+      "category": "document",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_different",
+      "reference": "reference_1.png",
+      "target": "ref1_different.png",
+      "positive": false,
+      "polygon": null,
+      "category": "different",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_similar",
+      "reference": "reference_1.png",
+      "target": "ref1_similar.png",
+      "positive": false,
+      "polygon": null,
+      "category": "similar",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_handwriting",
+      "reference": "reference_1.png",
+      "target": "ref1_handwriting.png",
+      "positive": false,
+      "polygon": null,
+      "category": "handwriting",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_no_signature",
+      "reference": "reference_1.png",
+      "target": "ref1_no_signature.png",
+      "positive": false,
+      "polygon": null,
+      "category": "no_signature",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_partial",
+      "reference": "reference_1.png",
+      "target": "ref1_partial.png",
+      "positive": false,
+      "polygon": null,
+      "category": "partial",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref1_partial_distributed",
+      "reference": "reference_1.png",
+      "target": "ref1_partial_distributed.png",
+      "positive": false,
+      "polygon": null,
+      "category": "partial_distributed",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_identity",
+      "reference": "reference_2.png",
+      "target": "ref2_identity.png",
+      "positive": true,
+      "polygon": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          479.0,
+          0.0
+        ],
+        [
+          479.0,
+          199.0
+        ],
+        [
+          0.0,
+          199.0
+        ]
+      ],
+      "category": "identity",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_scale_small",
+      "reference": "reference_2.png",
+      "target": "ref2_scale_small.png",
+      "positive": true,
+      "polygon": [
+        [
+          360.8,
+          442.0
+        ],
+        [
+          638.62,
+          442.0
+        ],
+        [
+          638.62,
+          557.42
+        ],
+        [
+          360.8,
+          557.42
+        ]
+      ],
+      "category": "scale_small",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_scale_large",
+      "reference": "reference_2.png",
+      "target": "ref2_scale_large.png",
+      "positive": true,
+      "polygon": [
+        [
+          176.0,
+          365.0
+        ],
+        [
+          822.6500000000001,
+          365.0
+        ],
+        [
+          822.6500000000001,
+          633.65
+        ],
+        [
+          176.0,
+          633.65
+        ]
+      ],
+      "category": "scale_large",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_rotation",
+      "reference": "reference_2.png",
+      "target": "ref2_rotation.png",
+      "positive": true,
+      "polygon": [
+        [
+          241.14542143526842,
+          524.378415782721
+        ],
+        [
+          664.0773184146944,
+          299.5015372082794
+        ],
+        [
+          757.5021594090867,
+          475.2081081872059
+        ],
+        [
+          334.5702624296607,
+          700.0849867616475
+        ]
+      ],
+      "category": "rotation",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_perspective",
+      "reference": "reference_2.png",
+      "target": "ref2_perspective.png",
+      "positive": true,
+      "polygon": [
+        [
+          245.0,
+          380.0
+        ],
+        [
+          755.0,
+          435.0
+        ],
+        [
+          695.0,
+          625.0
+        ],
+        [
+          295.0,
+          580.0
+        ]
+      ],
+      "category": "perspective",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_blur",
+      "reference": "reference_2.png",
+      "target": "ref2_blur.png",
+      "positive": true,
+      "polygon": [
+        [
+          260.0,
+          400.0
+        ],
+        [
+          739.0,
+          400.0
+        ],
+        [
+          739.0,
+          599.0
+        ],
+        [
+          260.0,
+          599.0
+        ]
+      ],
+      "category": "blur",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_jpeg",
+      "reference": "reference_2.png",
+      "target": "ref2_jpeg.png",
+      "positive": true,
+      "polygon": [
+        [
+          260.0,
+          400.0
+        ],
+        [
+          739.0,
+          400.0
+        ],
+        [
+          739.0,
+          599.0
+        ],
+        [
+          260.0,
+          599.0
+        ]
+      ],
+      "category": "jpeg",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_document",
+      "reference": "reference_2.png",
+      "target": "ref2_document.png",
+      "positive": true,
+      "polygon": [
+        [
+          260.0,
+          400.0
+        ],
+        [
+          739.0,
+          400.0
+        ],
+        [
+          739.0,
+          599.0
+        ],
+        [
+          260.0,
+          599.0
+        ]
+      ],
+      "category": "document",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_different",
+      "reference": "reference_2.png",
+      "target": "ref2_different.png",
+      "positive": false,
+      "polygon": null,
+      "category": "different",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_similar",
+      "reference": "reference_2.png",
+      "target": "ref2_similar.png",
+      "positive": false,
+      "polygon": null,
+      "category": "similar",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_handwriting",
+      "reference": "reference_2.png",
+      "target": "ref2_handwriting.png",
+      "positive": false,
+      "polygon": null,
+      "category": "handwriting",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_no_signature",
+      "reference": "reference_2.png",
+      "target": "ref2_no_signature.png",
+      "positive": false,
+      "polygon": null,
+      "category": "no_signature",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_partial",
+      "reference": "reference_2.png",
+      "target": "ref2_partial.png",
+      "positive": false,
+      "polygon": null,
+      "category": "partial",
+      "source": "synthetic",
+      "split": "evaluation"
+    },
+    {
+      "id": "ref2_partial_distributed",
+      "reference": "reference_2.png",
+      "target": "ref2_partial_distributed.png",
+      "positive": false,
+      "polygon": null,
+      "category": "partial_distributed",
+      "source": "synthetic",
+      "split": "evaluation"
+    }
+  ]
+}

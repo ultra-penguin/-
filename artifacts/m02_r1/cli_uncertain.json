@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "decision": "UNCERTAIN",
+  "backend": "sift",
+  "matched": false,
+  "polygon": null,
+  "bbox_xyxy": null,
+  "candidate_polygon": null,
+  "homography": null,
+  "metrics": {
+    "reference_keypoints": 161,
+    "target_keypoints": 1197,
+    "matches": 5
+  },
+  "rejection_reasons": [
+    "homography_failed"
+  ],
+  "timings_ms": {
+    "target_preparation": 204.95545800076798,
+    "descriptor_matching": 4.70412499998929,
+    "geometry_and_verification": 0.5441249995783437,
+    "total": 210.21058300175355,
+    "reference_preparation": 25.54391699959524,
+    "backend_initialization": 0.015790999896125868
+  },
+  "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+  "decision_reasons": [
+    "homography_failed"
+  ]
+}

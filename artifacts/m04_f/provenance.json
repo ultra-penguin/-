@@ -1,0 +1,11 @@
+{
+  "datasets/m04_a/manifest.json": "38315a8785cdb64de6d067dbb1ef0be4e52232ac1be220e98c8bd342b14e920c",
+  "datasets/m04_b/synthetic.manifest.json": "a9afeaee9c22311b1753c4f723f9dc52546ae0424ee4e0f9e5931101a746a0a1",
+  "artifacts/m04_c_r1/calibration.json": "0ffe17f1b709b45af9df446bd299ab47b16309d61acc4e56bb1d0567a9fd020c",
+  "artifacts/m04_e/calibration.json": "c882e27fe68b749d6452d5ab147b911b43a1f976b2667e7e2b323835d04f1cc3",
+  "artifacts/m04_a/classical-results.json": "8778495011af0f4b125830702fbb8d04e7eeb73f7ed3d26f26398f9a3114efcb",
+  "artifacts/m04_c_r1/transfer-evaluation.json": "a792eb50489d4dc6ce6b56c6a2ab2540416674657ceac63c9770220ae674fb99",
+  "artifacts/m04_e/enhanced-evaluation.json": "26dab572fae459eb9762ebda79d9637e10411922e211e939766fa7b3652d6df8",
+  "artifacts/m04_c_r1/classical-evaluation.json": "f15ed30df7bf36fa803da4d14cff46640e35a7f7b238a6b0865367f358e13ce1",
+  "artifacts/m04_f/policy.json": "0a98066738ec95dc7f8d661de09cbe5d622422a1b6e735d156b9675e79f224ff"
+}

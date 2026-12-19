@@ -1,0 +1,22 @@
+{
+  "src/sigmatch/retrieval/candidates.py": {
+    "unchanged": true,
+    "sha256": "e336470e5d9a9bad904a3883ed72d498e3bfb3acaf58154dbd29e22eb8a1897d"
+  },
+  "src/sigmatch/retrieval/pipeline.py": {
+    "unchanged": true,
+    "sha256": "7817124a56e5ee74463c8692aff821c75af4e3eeb96d08790b4c090098c96a34"
+  },
+  "src/sigmatch/similarity/default.json": {
+    "unchanged": true,
+    "sha256": "67b435ff5435fdbd5b4a98dcf702abcac374265c3d4aa8e2206a6d1180c0a491"
+  },
+  "artifacts/m04_e/projection.safetensors": {
+    "unchanged": true,
+    "sha256": "90aecc921cfe7733f6fa1bd9bc9cb7ac991dd9ab5a545652be16ab728533f3f2"
+  },
+  "artifacts/m04_c_r1/projection.safetensors": {
+    "unchanged": true,
+    "sha256": "3cd1c1637c1f10e2a37f8875764c4289e568f0610e74436043888cb48ed8d3f0"
+  }
+}

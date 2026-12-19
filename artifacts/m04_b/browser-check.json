@@ -1,0 +1,26 @@
+{
+  "reference_drag_roi": true,
+  "target_without_roi": true,
+  "multiple_hits": true,
+  "debug_all_candidates": true,
+  "candidate_selection_preview": true,
+  "cache_reuse": true,
+  "limits_visible": true,
+  "model_switch_invalidates": true,
+  "json_download": true,
+  "mobile_no_overflow": true,
+  "existing_pages": true,
+  "js_errors": [],
+  "models": {
+    "signet": {
+      "request_ms": 544.1558749989781,
+      "decision": "SIMILAR",
+      "loaded_only_when_selected": true
+    },
+    "dinov2": {
+      "request_ms": 1818.4742910016212,
+      "decision": "SIMILAR",
+      "loaded_only_when_selected": true
+    }
+  }
+}

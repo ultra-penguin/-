@@ -1,0 +1,22 @@
+{
+  "seed": 20261219,
+  "encoder": "facebook/dinov2-small",
+  "encoder_frozen": true,
+  "pooling": "CLS plus 2x4 average patch grid",
+  "embedding_dim": 128,
+  "hidden_dim": 256,
+  "views": 3,
+  "epochs": 24,
+  "steps_per_epoch": 20,
+  "writers_per_batch": 8,
+  "repetitions_per_writer": 4,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "temperature": 0.1,
+  "triplet_margin": 0.2,
+  "triplet_weight": 0.25,
+  "validation_fpr_targets": [0.0, 0.01, 0.05],
+  "primary_validation_fpr": 0.05,
+  "checkpoint": "final epoch; no test selection",
+  "max_training_runs": 1
+}

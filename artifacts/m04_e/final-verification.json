@@ -1,0 +1,52 @@
+{
+  "base_commit": "2d2ffff5e8c3a1abbfd379ec7449ac0857e5c17e",
+  "unchanged_baseline_files": 228,
+  "intended_research_integration_changes": {
+    "src/sigmatch/retrieval/pipeline.py": {
+      "before": "d8e94a6aeb849f88397d3c91d00e8863839d5220c09a073d3e67df4aadb50d02",
+      "after": "7817124a56e5ee74463c8692aff821c75af4e3eeb96d08790b4c090098c96a34"
+    },
+    "src/sigmatch/retrieval/web.py": {
+      "before": "d60e6aba73fe6fe050346ef4f9aecf202d9769f2ca1c6d842afab9abad21cf67",
+      "after": "f303c459e89495ca65befa6d25f346c733ea38d586a0ebc6dca4e17338876439"
+    },
+    "src/sigmatch/similarity/adapters.py": {
+      "before": "50f467e1e38dd02fa46db503bde57e766e480a49abd8fff076eaabcadf26295a",
+      "after": "308a780878de35d581e09c46de7f550378d510e952d20e6505e24f0e6b01b4f3"
+    },
+    "src/sigmatch/similarity/engine.py": {
+      "before": "7b541b23891d9a2d21d8632c273ddc4f263055d1dcf77830b1089513d334141f",
+      "after": "1597e77a20987db944d8de7e7e72f5ce788ac4b2bf1d6c84f6ae840f60dc7739"
+    },
+    "src/sigmatch/similarity/web.py": {
+      "before": "168cefb509498c7d78dd1ff678ff9c39af981d0d186c6dd04b6467c47c56d014",
+      "after": "34b462a3b3da5636cbb1403c8484aa0f33d658c78cb5e295a758f0e3abbf6b84"
+    },
+    "src/sigmatch/web/static/retrieval.html": {
+      "before": "60d65bac3098797c81c5aec67f9bcc5b0ee20b68a19c382080c8fa579532967e",
+      "after": "4f227f91ef15ba6215b0db1fadc5fbd7077467ae5c253a486d186a0adf9625e1"
+    },
+    "src/sigmatch/web/static/similarity.html": {
+      "before": "ad977d878b3f6994ec34e5b10a2b02c7d728dbc61013d939e9dd823dbc4dd22f",
+      "after": "c17605eea082995d557b9cb36c102578e938218bf88fab20f506e52aa79c9c41"
+    },
+    "src/sigmatch/web/static/similarity.js": {
+      "before": "68a24fba3e0ab7e8eab22cefeb120f4b3267d40e35769ef10c857e8c30e9e695",
+      "after": "b19cf3c7d730691980eae7a78a9704fb37a5f81254b4fc3f01a2af95268a7924"
+    }
+  },
+  "existing_weights": {
+    "models/signet.safetensors": "c6d3a7dac86a51f6a03004423ca3e2615f9a2c0fc2c317c8f7fe3816a8d9e859",
+    "models/dinov2-small/model.safetensors": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1",
+    "artifacts/m04_c/metric.safetensors": "a54297c034724ec9895266ceb906c18b4f97d375043257cbcfa1c9718be3cb4d",
+    "artifacts/m04_c_r1/projection.safetensors": "3cd1c1637c1f10e2a37f8875764c4289e568f0610e74436043888cb48ed8d3f0"
+  },
+  "new_weights_sha256": "90aecc921cfe7733f6fa1bd9bc9cb7ac991dd9ab5a545652be16ab728533f3f2",
+  "training_runs": 1,
+  "selected_epoch": 5,
+  "same_evaluation_pairs": 353,
+  "baseline_score_cache_hashes_verified": true,
+  "exact_matcher_and_candidate_generator_unchanged": true,
+  "effective_training_policy": "PM-approved weak writer supervision; previous audit gate superseded",
+  "all_checks_passed": true
+}

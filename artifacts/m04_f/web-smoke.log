@@ -1,0 +1,48 @@
+{
+  "url": "http://127.0.0.1:8010",
+  "pages": {
+    "/": 200,
+    "/retrieval": 200,
+    "/similarity": 200
+  },
+  "hybrid-enhanced": [
+    {
+      "complete": true,
+      "decision": "SIMILAR",
+      "cache_hit": false,
+      "reranked_count": 10,
+      "search_ms": 1447.5417080029729,
+      "config_identity": "aee5add6c00520d72ab9c6368f977756310266ba9b06b9baf04ce5826f86e096"
+    },
+    {
+      "complete": true,
+      "decision": "SIMILAR",
+      "cache_hit": true,
+      "reranked_count": 10,
+      "search_ms": 1385.6453330008662,
+      "config_identity": "aee5add6c00520d72ab9c6368f977756310266ba9b06b9baf04ce5826f86e096"
+    }
+  ],
+  "hybrid-classical": [
+    {
+      "complete": true,
+      "decision": "SIMILAR",
+      "cache_hit": false,
+      "reranked_count": 10,
+      "search_ms": 1324.5633340047789,
+      "config_identity": "aee5add6c00520d72ab9c6368f977756310266ba9b06b9baf04ce5826f86e096"
+    },
+    {
+      "complete": true,
+      "decision": "SIMILAR",
+      "cache_hit": true,
+      "reranked_count": 10,
+      "search_ms": 1271.6290839962312,
+      "config_identity": "aee5add6c00520d72ab9c6368f977756310266ba9b06b9baf04ce5826f86e096"
+    }
+  ],
+  "exact": [
+    "MATCH",
+    "NO_MATCH"
+  ]
+}

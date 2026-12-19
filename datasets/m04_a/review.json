@@ -1,0 +1,12 @@
+{
+  "method": "source-only contact review of samples 1, 2 and 10; no model scores used for these flags",
+  "label_scope": "dataset writer labels proxy repeated form; no independent identity validation",
+  "form_change_review_pairs": [
+    {"writer": 35, "sample": 10, "observation": "기준 대비 상단 루프와 끝 획 구조의 변화가 커서 형태 정답 재검토 필요"},
+    {"writer": 80, "sample": 2, "observation": "상단 곡선과 밑줄의 결합 구조 변화가 커서 형태 정답 재검토 필요"},
+    {"writer": 19, "sample": 10, "observation": "주 루프의 방향과 하단 결합 구조 변화가 커서 형태 정답 재검토 필요"}
+  ],
+  "policy": "flagged positives remain in primary metrics; report separately, never relabel or exclude based on model failures",
+  "cross_writer_raster_duplicates": {"labels": [31, 58], "samples": [1,2,3,4,5,6,7,8,9,10], "equal_decoded_pixels": true, "quarantined_label": 58},
+  "limitations": ["완전히 다른 형태인지에 대한 독립 검수자 합의 라벨은 없음", "실제 일반 손글씨·부분 서명·유사 도안의 별도 형태 라벨 데이터는 아직 없음"]
+}

@@ -1,0 +1,13 @@
+{
+  "metric_search": true,
+  "reference_drag": true,
+  "cache_reuse": true,
+  "loaded_models": [
+    "metric"
+  ],
+  "unselected_models_not_loaded": true,
+  "model_change_clears_result": true,
+  "mobile_no_overflow": true,
+  "existing_pages": true,
+  "js_errors": []
+}

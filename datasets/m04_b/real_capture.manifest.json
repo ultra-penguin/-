@@ -1,0 +1,7 @@
+{
+  "schema_version": "m04-b-evaluation/1",
+  "iou_threshold": 0.5,
+  "actual_photo_count": 0,
+  "scope": "PM 실제 촬영 검수 입력용. 현재 실제 촬영 데이터 없음. category는 real_recapture 또는 real_rewritten으로 구분하고, 각 annotations의 similar는 형태 정답으로 검수한다.",
+  "scenes": []
+}

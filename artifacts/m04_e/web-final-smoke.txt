@@ -1,0 +1,58 @@
+{
+  "url": "http://127.0.0.1:8008",
+  "pages": {
+    "/": 200,
+    "/similarity": 200,
+    "/retrieval": 200,
+    "/collection": 200
+  },
+  "research_only": true,
+  "health": {
+    "enabled": true,
+    "loaded_models": [],
+    "models": [
+      "classical",
+      "signet",
+      "dinov2",
+      "metric",
+      "enhanced"
+    ],
+    "external_inference": false,
+    "research_model": "enhanced: 작성자 약지도 연구용; 시각적 형태 정답·신원·진위 보장 없음"
+  },
+  "enhanced_compare": [
+    {
+      "model": "enhanced",
+      "model_identity": "dinov2-weak-writer-m04-e:ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1:90aecc921cfe7733f6fa1bd9bc9cb7ac991dd9ab5a545652be16ab728533f3f2",
+      "similarity": 1.0,
+      "decision": "SIMILAR",
+      "cache_hit": false,
+      "score_semantics": "weak writer-trained similarity; not reviewed visual shape match or identity/authenticity probability"
+    },
+    {
+      "model": "enhanced",
+      "model_identity": "dinov2-weak-writer-m04-e:ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1:90aecc921cfe7733f6fa1bd9bc9cb7ac991dd9ab5a545652be16ab728533f3f2",
+      "similarity": 1.0,
+      "decision": "SIMILAR",
+      "cache_hit": true,
+      "score_semantics": "weak writer-trained similarity; not reviewed visual shape match or identity/authenticity probability"
+    }
+  ],
+  "enhanced_search": {
+    "model": "enhanced",
+    "complete": true,
+    "evaluated_count": 39,
+    "unprocessed_count": 0,
+    "score_semantics": "weak writer-trained similarity; not reviewed visual shape match or identity/authenticity probability"
+  },
+  "exact_regression": [
+    {
+      "fixture": "19301_document.png",
+      "decision": "MATCH"
+    },
+    {
+      "fixture": "19301_added.png",
+      "decision": "NO_MATCH"
+    }
+  ]
+}

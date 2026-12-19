@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "backend": "sift-lightglue",
+  "matched": true,
+  "polygon": [
+    [
+      240.4427032470703,
+      524.7394409179688
+    ],
+    [
+      664.479736328125,
+      298.8783874511719
+    ],
+    [
+      757.1607055664062,
+      475.3345031738281
+    ],
+    [
+      335.3601379394531,
+      699.5751953125
+    ]
+  ],
+  "bbox_xyxy": [
+    240.4427032470703,
+    298.8783874511719,
+    757.1607055664062,
+    699.5751953125
+  ],
+  "candidate_polygon": [
+    [
+      240.4427032470703,
+      524.7394409179688
+    ],
+    [
+      664.479736328125,
+      298.8783874511719
+    ],
+    [
+      757.1607055664062,
+      475.3345031738281
+    ],
+    [
+      335.3601379394531,
+      699.5751953125
+    ]
+  ],
+  "homography": [
+    [
+      0.8826035672227925,
+      0.4866152370672116,
+      240.44269585561995
+    ],
+    [
+      -0.4727187585391589,
+      0.8986876172051127,
+      524.7394578258094
+    ],
+    [
+      -3.9899482170508715e-06,
+      2.875482149455002e-05,
+      1.0
+    ]
+  ],
+  "metrics": {
+    "reference_keypoints": 161,
+    "target_keypoints": 1499,
+    "matches": 43,
+    "inliers": 36,
+    "inlier_ratio": 0.8372093023255814,
+    "hull_coverage": 0.306225339231397,
+    "grid_coverage": 0.5,
+    "reprojection_mean_px": 0.21938665211200714,
+    "reprojection_p90_px": 0.33538517355918884,
+    "projected_area_ratio": 0.12551784264807325,
+    "edge_ratio": 2.4149973392486572,
+    "visible_fraction": 1.0,
+    "stroke_precision": 0.9864978902953586,
+    "stroke_recall": 1.0,
+    "stroke_f1": 0.9932030586236194,
+    "alignment_valid_fraction": 1.0
+  },
+  "rejection_reasons": [],
+  "timings_ms": {
+    "target_preparation": 228.93370800011326,
+    "descriptor_matching": 87.98691599804442,
+    "geometry_and_verification": 5.899249998037703,
+    "total": 322.8255829999398,
+    "reference_preparation": 15.781625003000954,
+    "backend_initialization": 1611.4594589998887
+  },
+  "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability"
+}

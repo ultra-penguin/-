@@ -1,0 +1,90 @@
+{
+  "schema_version": 2,
+  "decision": "NO_MATCH",
+  "backend": "sift",
+  "matched": false,
+  "polygon": null,
+  "bbox_xyxy": null,
+  "candidate_polygon": [
+    [
+      259.82928466796875,
+      399.9412841796875
+    ],
+    [
+      738.9716796875,
+      400.3714294433594
+    ],
+    [
+      738.345947265625,
+      598.8724975585938
+    ],
+    [
+      260.0533752441406,
+      598.7660522460938
+    ]
+  ],
+  "homography": [
+    [
+      1.002811611851643,
+      0.003450630455947801,
+      259.82929111934607
+    ],
+    [
+      0.0022603242370360884,
+      1.0044719742163752,
+      399.94127598454196
+    ],
+    [
+      3.4025195010278855e-06,
+      8.939138728249898e-06,
+      1.0
+    ]
+  ],
+  "metrics": {
+    "reference_keypoints": 161,
+    "target_keypoints": 1387,
+    "matches": 58,
+    "inliers": 47,
+    "inlier_ratio": 0.8103448275862069,
+    "hull_coverage": 0.6414590182863372,
+    "grid_coverage": 0.6875,
+    "reprojection_mean_px": 0.1548592895269394,
+    "reprojection_p90_px": 0.2510654926300049,
+    "projected_area_ratio": 0.12513613960077055,
+    "edge_ratio": 2.4137916564941406,
+    "visible_fraction": 1.0,
+    "stroke_precision": 0.7465384208857415,
+    "stroke_recall": 0.869146722164412,
+    "stroke_f1": 0.8031904288699608,
+    "exact_precision": 0.623824120071874,
+    "exact_recall": 0.7601456815816857,
+    "local_min_agreement": 0.11267605633802817,
+    "chamfer_px": 1.6672443151474,
+    "missing_ink_fraction": 0.23985431841831428,
+    "extra_ink_fraction": 0.37617587992812596,
+    "alignment_valid_fraction": 1.0,
+    "projected_short_side": 198.50205993652344,
+    "ink_contrast": 219.0
+  },
+  "rejection_reasons": [
+    "exact_precision_too_low",
+    "exact_recall_too_low",
+    "local_stroke_mismatch",
+    "chamfer_too_high"
+  ],
+  "timings_ms": {
+    "target_preparation": 202.98866699886275,
+    "descriptor_matching": 5.504000000655651,
+    "geometry_and_verification": 21.332708001864376,
+    "total": 229.83220899914159,
+    "reference_preparation": 19.495917000313057,
+    "backend_initialization": 0.012167001841589808
+  },
+  "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+  "decision_reasons": [
+    "exact_precision_too_low",
+    "exact_recall_too_low",
+    "local_stroke_mismatch",
+    "chamfer_too_high"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PM 승인에 따른 약지도 학습 진행. 이전 감사의 형태 라벨 부족 gate는 학습 중단 조건으로 적용하지 않음.",
+  "supersedes_audit_commit": "5f5dfb8",
+  "base_snapshot": "2d2ffff5e8c3a1abbfd379ec7449ac0857e5c17e",
+  "source_url": "https://data.mendeley.com/datasets/ghvhwcpkbg/1",
+  "doi": "10.17632/ghvhwcpkbg.1",
+  "license": "CC BY 4.0",
+  "collection_confirmation": "공식 설명상 420명에게 작성자별 같은 유형의 서명을 30회 반복하도록 요청하고 파랑·검정 잉크를 사용했다. 종이 격자에서 개별 서명을 잘라 작성자 클래스로 보존했으며 잘림 문제를 수작업으로 검토했다고 설명한다. 두 대학에서 수집된 단일 출처 자료다.",
+  "weak_positive": "동일 작성자의 반복 서명. 형태 일치를 독립 검수한 정답이 아님.",
+  "weak_negative": "다른 작성자의 서명. 실제 시각적 형태가 유사할 수 있음.",
+  "weak_hard_negative": "허용된 학습 배치에서 임베딩이 가장 유사한 다른 작성자. 검수된 형태 음성이 아님.",
+  "noise_management": "기존 형태 재검토 표시 보존, 모델 점수로 라벨을 바꾸지 않음, 작성자 단위 분할·기존/신규 균형·제한 학습·검증 Early Stopping 적용.",
+  "excluded_candidate_crops": 1824,
+  "excluded_shape_pairs": 65,
+  "actual_shape_labels_required_to_train": false,
+  "visual_shape_accuracy_approved": false,
+  "production_approved": false
+}

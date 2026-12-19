@@ -1,0 +1,149 @@
+{
+  "policy": "all cutoffs fixed using validation only, before transfer test scoring",
+  "primary_target": 0.05,
+  "manifest_sha256": "38315a8785cdb64de6d067dbb1ef0be4e52232ac1be220e98c8bd342b14e920c",
+  "training_sha256": "a376e22af9f34f55ddbc9a9064e5a2617819baaa63803b30965f205d810d678d",
+  "score_cache_provenance": {
+    "classical": {
+      "evaluation": "artifacts/m04_c/classical-evaluation.json",
+      "evaluation_sha256": "ecad46b7a715e5db24c459f017d39c6892a16911bb4cc98e60731a7ea04025a5",
+      "calibration": "artifacts/m04_a/classical-results.json",
+      "calibration_sha256": "8778495011af0f4b125830702fbb8d04e7eeb73f7ed3d26f26398f9a3114efcb"
+    },
+    "signet": {
+      "evaluation": "artifacts/m04_c/signet-evaluation.json",
+      "evaluation_sha256": "90b2349e7f221b006623ad40e9fa4f914addc152aa5cdfa54b95f2b549553ccb",
+      "calibration": "artifacts/m04_a/signet-results.json",
+      "calibration_sha256": "f74ebe1600b97e9ef1a8a0a132b43e6a21be533af2c81fd477c0b37b4ca713f0"
+    },
+    "dinov2": {
+      "evaluation": "artifacts/m04_c/dinov2-evaluation.json",
+      "evaluation_sha256": "0ed8db11f57c4c0b1d5bd42c794a4261d3332f5a2406b73a7c022980a74e9f0d",
+      "calibration": "artifacts/m04_a/dinov2-results.json",
+      "calibration_sha256": "f55aa0a91f88ed803996bc00d8fd71c2972c20e902b40521b3afe687e0430c46"
+    },
+    "metric": {
+      "evaluation": "artifacts/m04_c/metric-evaluation.json",
+      "evaluation_sha256": "51df7968aa0182271c8fe00d0fd780e791a4bb69ff9d7c21233b8cc77bd124e6",
+      "calibration": "artifacts/m04_c/calibration.json",
+      "calibration_sha256": "232810f27171fd1e4b5601b4a39c9417efc5938679e21990d1b39fd45f35fc2e"
+    }
+  },
+  "models": {
+    "classical": {
+      "0.0": {
+        "similar_min": 0.6091063426268518,
+        "not_similar_max": 0.3096675186368021,
+        "validation_fpr_target": 0.0,
+        "negative_budget": 0,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.01": {
+        "similar_min": 0.6091063426268518,
+        "not_similar_max": 0.3096675186368021,
+        "validation_fpr_target": 0.01,
+        "negative_budget": 1,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.05": {
+        "similar_min": 0.5371164685477362,
+        "not_similar_max": 0.3096675186368021,
+        "validation_fpr_target": 0.05,
+        "negative_budget": 9,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      }
+    },
+    "signet": {
+      "0.0": {
+        "similar_min": 0.8305090665817262,
+        "not_similar_max": 0.7515670210123062,
+        "validation_fpr_target": 0.0,
+        "negative_budget": 0,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.01": {
+        "similar_min": 0.8260010182857515,
+        "not_similar_max": 0.7515670210123062,
+        "validation_fpr_target": 0.01,
+        "negative_budget": 1,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.05": {
+        "similar_min": 0.8039422631263734,
+        "not_similar_max": 0.7515670210123062,
+        "validation_fpr_target": 0.05,
+        "negative_budget": 9,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      }
+    },
+    "dinov2": {
+      "0.0": {
+        "similar_min": 0.9754795134067537,
+        "not_similar_max": 0.9070959389209747,
+        "validation_fpr_target": 0.0,
+        "negative_budget": 0,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.01": {
+        "similar_min": 0.975217640399933,
+        "not_similar_max": 0.9070959389209747,
+        "validation_fpr_target": 0.01,
+        "negative_budget": 1,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.05": {
+        "similar_min": 0.9528992772102357,
+        "not_similar_max": 0.9070959389209747,
+        "validation_fpr_target": 0.05,
+        "negative_budget": 9,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      }
+    },
+    "metric": {
+      "0.0": {
+        "similar_min": 0.9065500497817994,
+        "not_similar_max": 0.747412659227848,
+        "validation_fpr_target": 0.0,
+        "negative_budget": 0,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.01": {
+        "similar_min": 0.8953890502452851,
+        "not_similar_max": 0.747412659227848,
+        "validation_fpr_target": 0.01,
+        "negative_budget": 1,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.05": {
+        "similar_min": 0.8641969561576844,
+        "not_similar_max": 0.747412659227848,
+        "validation_fpr_target": 0.05,
+        "negative_budget": 9,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      }
+    },
+    "transfer": {
+      "0.0": {
+        "similar_min": 0.8624512851238252,
+        "not_similar_max": 0.8111246675252914,
+        "validation_fpr_target": 0.0,
+        "negative_budget": 0,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.01": {
+        "similar_min": 0.8541254401206971,
+        "not_similar_max": 0.8111246675252914,
+        "validation_fpr_target": 0.01,
+        "negative_budget": 1,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      },
+      "0.05": {
+        "similar_min": 0.8051831424236299,
+        "not_similar_max": 0.8051821424236298,
+        "validation_fpr_target": 0.05,
+        "negative_budget": 9,
+        "policy": "lowest attainable cutoff with validation FPR <= target; ties rejected conservatively"
+      }
+    }
+  }
+}

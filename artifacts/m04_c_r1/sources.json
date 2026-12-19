@@ -1,0 +1,33 @@
+{
+  "verified_date": "2026-12-19",
+  "encoder": {
+    "model": "facebook/dinov2-small",
+    "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+    "license": "Apache-2.0",
+    "model_card": "https://huggingface.co/facebook/dinov2-small",
+    "upstream_license": "https://raw.githubusercontent.com/facebookresearch/dinov2/main/LICENSE",
+    "license_snapshot_sha256": "600cc67cc4cb2f5ea317dcfc687ad1c74dc4bec8782bbe9db0afd83513b935b7",
+    "weight_sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+  },
+  "dataset": {
+    "title": "Offline Handwriting Signature",
+    "doi": "10.17632/ghvhwcpkbg.1",
+    "url": "https://data.mendeley.com/datasets/ghvhwcpkbg/1",
+    "license": "CC-BY-4.0",
+    "authors": [
+      "jafar majidpour",
+      "Fatih \u00d6zyurt",
+      "mohammed Hussein Abdalla",
+      "Tarik A. Rashid"
+    ],
+    "transformations": "deduplication, quarantine, normalization, augmentation and projection learning"
+  },
+  "reuse": {
+    "source_data": "read-only symlinks to existing M04-C data",
+    "weights": "read-only symlink to existing M04-A models",
+    "environment": "existing M04-A virtualenv; PYTHONPATH=src loads this worktree",
+    "original_metric_weights_preserved": true
+  },
+  "path_portability": "frozen-config.json paths normalized to repository-local models after run; numerical thresholds and hashes unchanged",
+  "timing_caveat": "transfer validation/pair CPU used PyTorch default thread count; retrieval used one thread after baseline initialization; no comparative latency claim"
+}

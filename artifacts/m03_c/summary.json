@@ -1,0 +1,84 @@
+{
+  "before": {
+    "cases": 84,
+    "positives": 60,
+    "tp": 52,
+    "fp": 0,
+    "mean_ms": 237.58411067887036,
+    "median_ms": 232.32039550021,
+    "p95_ms": 312.32145900139585
+  },
+  "after": {
+    "cases": 84,
+    "positives": 60,
+    "tp": 60,
+    "fp": 0,
+    "mean_ms": 551.3124102145368,
+    "median_ms": 275.12300000125833,
+    "p95_ms": 1283.9407089995802
+  },
+  "lost_matches": [],
+  "recovered": [
+    {
+      "id": "19301_wide",
+      "before_reasons": [
+        "projected_area_out_of_range",
+        "projection_outside_image"
+      ],
+      "after_rotation": 0
+    },
+    {
+      "id": "19302_wide",
+      "before_reasons": [
+        "projected_area_out_of_range",
+        "projection_outside_image"
+      ],
+      "after_rotation": 0
+    },
+    {
+      "id": "19302_dark_line",
+      "before_reasons": [
+        "local_stroke_mismatch"
+      ],
+      "after_rotation": 180
+    },
+    {
+      "id": "19303_wide",
+      "before_reasons": [
+        "projected_area_out_of_range",
+        "projection_outside_image"
+      ],
+      "after_rotation": 0
+    },
+    {
+      "id": "19303_blur",
+      "before_reasons": [
+        "exact_precision_too_low",
+        "local_stroke_mismatch"
+      ],
+      "after_rotation": 270
+    },
+    {
+      "id": "19303_dark_line",
+      "before_reasons": [
+        "local_stroke_mismatch"
+      ],
+      "after_rotation": 180
+    },
+    {
+      "id": "19304_wide",
+      "before_reasons": [
+        "projected_area_out_of_range",
+        "projection_outside_image"
+      ],
+      "after_rotation": 0
+    },
+    {
+      "id": "19304_dark_line",
+      "before_reasons": [
+        "local_stroke_mismatch"
+      ],
+      "after_rotation": 180
+    }
+  ]
+}

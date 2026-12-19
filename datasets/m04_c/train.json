@@ -1,0 +1,9 @@
+{
+  "seed": 20261219,
+  "device": "cpu",
+  "epochs": 24,
+  "steps_per_epoch": 20,
+  "writers_per_batch": 8,
+  "lr": 0.001,
+  "temperature": 0.1
+}

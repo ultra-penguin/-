@@ -1,0 +1,19 @@
+{
+  "base_commit": "bff7653",
+  "frozen_outputs_byte_identical": {
+    "policy.json": true,
+    "comparison.json": true,
+    "comparison.csv": true,
+    "rankings.json": true
+  },
+  "preserved": {
+    "src/sigmatch/retrieval/candidates.py": true,
+    "src/sigmatch/retrieval/pipeline.py": true,
+    "src/sigmatch/similarity/default.json": true,
+    "artifacts/m04_e/projection.safetensors": true,
+    "artifacts/m04_c_r1/projection.safetensors": true
+  },
+  "source_provenance_verified": true,
+  "training_runs": 0,
+  "threshold_changes": 0
+}

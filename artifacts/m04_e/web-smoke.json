@@ -1,0 +1,58 @@
+{
+  "base_url": "http://127.0.0.1:8008",
+  "routes": {
+    "/": {
+      "status_code": 200
+    },
+    "/similarity": {
+      "status_code": 200
+    },
+    "/retrieval": {
+      "status_code": 200
+    },
+    "/collection": {
+      "status_code": 200
+    },
+    "/api/health": {
+      "status_code": 200,
+      "response": {
+        "status": "ok",
+        "default_backend": "sift",
+        "loaded_backends": [],
+        "busy": false,
+        "limits": {
+          "file_bytes": 15728640,
+          "pixels": 24000000,
+          "side": 12000
+        },
+        "optional_backend": "sift-lightglue: 선택 시 로드; .[lightglue] 및 공식 가중치 필요"
+      }
+    },
+    "/api/similarity/health": {
+      "status_code": 200,
+      "response": {
+        "enabled": true,
+        "loaded_models": [],
+        "models": [
+          "classical",
+          "signet",
+          "dinov2",
+          "metric"
+        ],
+        "external_inference": false
+      }
+    }
+  },
+  "exact_live_checks": [
+    {
+      "fixture": "19301_document.png",
+      "expected": "MATCH",
+      "actual": "MATCH"
+    },
+    {
+      "fixture": "19301_added.png",
+      "expected": "NO_MATCH",
+      "actual": "NO_MATCH"
+    }
+  ]
+}

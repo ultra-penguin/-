@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>서명 매칭 분석 · M03-C</title><link rel="stylesheet" href="/static/style.css"><script src="/static/app.js" defer></script></head>
+<body>
+<a href="/collection">동의 기반 연구 샘플 수집·라벨링</a>
+<header><h1>서명 매칭 분석</h1><a href="/similarity">형태 유사도 비교 →</a><span>M03-C · LOCAL</span><span id="health" role="status">서버 확인 중</span><a href="/retrieval">Similarity Search →</a></header>
+<main>
+<aside aria-label="매칭 입력">
+<form id="match-form">
+<section><h2>기준 서명</h2><label class="upload" for="reference">이미지 선택 · 교체<input id="reference" type="file" accept="image/jpeg,image/png,image/webp" required></label><div class="preview"><img id="reference-preview" alt="기준 서명 미리보기" hidden><span id="reference-empty">기준 서명을 선택하세요</span></div><div id="roi-editor" hidden>
+<p class="hint">드래그로 서명 영역을 선택하세요. 좌표와 크기를 조정할 수 있습니다. 회전은 선택 영역에 적용됩니다.</p>
+<canvas id="roi-canvas" aria-label="기준 이미지 영역 선택"></canvas>
+<div class="roi-fields"><label>X<input id="roi-x" type="number" min="0"></label><label>Y<input id="roi-y" type="number" min="0"></label><label>너비<input id="roi-width" type="number" min="16"></label><label>높이<input id="roi-height" type="number" min="16"></label></div>
+<button type="button" id="roi-rotate">90° 회전</button><button type="button" id="roi-restore">원본 복원</button><p id="roi-info" role="status"></p><p class="hint">위 미리보기의 선택 영역만 추론에 사용됩니다. 원본 파일은 유지됩니다.</p></div><p id="reference-name" class="filename">선택된 파일 없음</p></section>
+<section><h2>검사 대상 사진</h2><label class="upload" for="target">사진 선택 · 교체<input id="target" type="file" accept="image/jpeg,image/png,image/webp" required></label><p id="target-name" class="filename">선택된 파일 없음</p><button type="button" id="clear-target" class="text-button">검사 사진만 지우기</button></section>
+<section><label for="backend">매칭 백엔드</label><select id="backend"><option value="sift">SIFT · 기본</option><option value="sift-lightglue">SIFT + LightGlue · 선택 시 로드</option></select><p class="hint">JPEG / PNG / WebP · 파일당 15 MiB · 24 MP 이하</p><button id="search" class="primary" type="submit" disabled>서명 검색</button><button id="reset" type="button">전체 초기화</button><p id="progress" role="status" aria-live="polite">이미지 두 장을 선택하세요.</p><p id="error" role="alert" hidden></p></section>
+</form>
+<p class="hint">이미지는 추론에만 사용됩니다. 결과 저장은 아래에서 직접 요청하세요.</p>
+</aside>
+<div class="workspace">
+<section class="result-heading"><div><h2>분석 결과</h2><strong id="decision" class="decision">검사 대기</strong></div><span id="time"></span></section>
+<p id="reason">기준 서명과 검사 사진을 선택한 후 검색하세요.</p>
+<figure class="photo"><div class="image-stage" id="image-stage" hidden><img id="target-preview" alt="검사 사진과 검출 영역"><svg id="overlay" aria-label="원본 사진 좌표의 검출 영역" preserveAspectRatio="none"></svg></div><div id="photo-empty" class="empty">검사 사진이 여기에 표시됩니다.</div></figure>
+<p id="location-note" class="hint">검출 위치는 검색 후 표시됩니다.</p>
+<section id="comparison"><div class="section-title"><h2>후보와 획 비교</h2><span class="hint">구조 유사도는 진위 확률이 아닙니다.</span></div><div class="comparison-grid">
+<figure><figcaption>후보 영역 확대</figcaption><div class="compare-image"><img id="candidate" alt="원본 사진의 후보 영역" hidden><span>후보 없음</span></div></figure>
+<figure><figcaption>정렬 기준</figcaption><div class="compare-image"><img id="aligned-reference" alt="엔진 전처리 기준 서명" hidden><span>비교 미실행</span></div></figure>
+<figure><figcaption>정렬 후보</figcaption><div class="compare-image"><img id="aligned-candidate" alt="기준 좌표로 정렬한 후보 서명" hidden><span>비교 미실행</span></div></figure>
+<figure><figcaption>획 차이 <span class="missing">빨강: 누락</span> <span class="extra">파랑: 추가</span></figcaption><div class="compare-image"><img id="stroke-difference" alt="빨강은 누락 획, 파랑은 추가 획, 회색은 나머지 획" hidden><span>비교 미실행</span></div></figure>
+</div></section>
+<details id="diagnostics"><summary>상세 진단 <span id="diagnostic-summary">검색 후 제공</span></summary><div id="diagnostic-content">엔진이 제공한 지표만 표시합니다.</div></details>
+<section class="capture"><h2>테스트 사례 내보내기</h2><div class="capture-fields"><label>예상 판정<select id="expected"><option value="">정답 미지정</option><option value="MATCH">일치해야 함</option><option value="NO_MATCH">불일치해야 함</option></select></label><label class="notes">사용자 메모<textarea id="notes" rows="2" maxlength="5000" placeholder="촬영 조건, 실패 양상 등을 기록하세요"></textarea></label><button id="export" disabled>결과 JSON 저장</button></div><p class="hint">현재 입력의 모델별 결과·설정·파일 해시를 저장합니다. 이미지는 포함하지 않습니다.</p><p id="save-status" role="status"></p></section>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "backend": "sift",
+  "matched": false,
+  "polygon": null,
+  "bbox_xyxy": null,
+  "candidate_polygon": null,
+  "homography": [
+    [
+      -1.5684100925248856,
+      -0.6183721974116614,
+      690.8861564026333
+    ],
+    [
+      -1.077077154718904,
+      -0.18078394565550793,
+      455.08996159412374
+    ],
+    [
+      -0.002154571307697953,
+      -0.0011001502882563797,
+      1.0
+    ]
+  ],
+  "metrics": {
+    "reference_keypoints": 161,
+    "target_keypoints": 1385,
+    "matches": 29,
+    "inliers": 8,
+    "inlier_ratio": 0.27586206896551724,
+    "hull_coverage": 0.22077039729275355,
+    "grid_coverage": 0.25,
+    "reprojection_mean_px": 0.37084048986434937,
+    "reprojection_p90_px": 0.8956642150878906
+  },
+  "rejection_reasons": [
+    "insufficient_inliers",
+    "low_inlier_ratio",
+    "invalid_projection"
+  ],
+  "timings_ms": {
+    "target_preparation": 196.34083299752092,
+    "descriptor_matching": 3.0315000003611203,
+    "geometry_and_verification": 11.738667002646253,
+    "total": 211.11533299699659,
+    "reference_preparation": 18.370124998909887,
+    "backend_initialization": 0.02129199856426567
+  },
+  "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability"
+}

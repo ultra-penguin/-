@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    "drag ROI",
+    "rotation applied in API",
+    "MATCH",
+    "restore",
+    "NO_MATCH",
+    "stale result cleared",
+    "overlay bounds desktop/mobile",
+    "no overflow",
+    "no JS errors"
+  ]
+}

@@ -1,0 +1,5126 @@
+{
+  "manifest_sha256": "94e4988fe9cd47adb7fb55ab73fd9c236c608aa6ab70bcde3261a61c86dd3aaf",
+  "dataset": {
+    "cases": 42,
+    "real_capture_count": 0
+  },
+  "environment": {
+    "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.3-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "versions": {
+      "signature-match-m01": "0.1.0",
+      "numpy": "2.4.6",
+      "opencv-python": "4.14.0.94",
+      "torch": "2.16.0",
+      "lightglue": "0.0"
+    }
+  },
+  "config": {
+    "max_image_side": 1400,
+    "max_keypoints": 2048,
+    "sift_contrast_threshold": 0.0066667,
+    "ratio_threshold": 0.75,
+    "ransac_threshold_px": 3.0,
+    "ransac_max_iters": 5000,
+    "seed": 20261218,
+    "cpu_threads": 1,
+    "lightglue_filter_threshold": 0.1,
+    "verification": {
+      "min_inliers": 10,
+      "min_inlier_ratio": 0.45,
+      "min_hull_coverage": 0.12,
+      "min_grid_coverage": 0.25,
+      "max_reprojection_error": 3.0,
+      "min_area_ratio": 0.0005,
+      "max_area_ratio": 1.0,
+      "max_edge_ratio": 15.0,
+      "min_visible_fraction": 0.95,
+      "min_alignment_valid_fraction": 0.95,
+      "stroke_tolerance_px": 2.5,
+      "min_stroke_precision": 0.68,
+      "min_stroke_recall": 0.72,
+      "min_stroke_f1": 0.72,
+      "exact_tolerance_px": 1.25,
+      "min_exact_precision": 0.9,
+      "min_exact_recall": 0.9,
+      "min_local_agreement": 0.72,
+      "local_grid_size": 6,
+      "min_local_ink": 30,
+      "max_chamfer_px": 0.85,
+      "min_projected_short_side": 65,
+      "min_ink_contrast": 35,
+      "background_ink_contrast_fraction": 0.7,
+      "local_window_overlap": 0.25
+    }
+  },
+  "timing_policy": "One unmeasured warmup per backend; one measured pass; CPU only; reference features cached; excludes I/O, registration and backend initialization",
+  "backends": {
+    "sift": {
+      "status": "executed",
+      "initialization_ms": 0.018917002307716757,
+      "registration_ms": {
+        "reference_0.png": 19.39233400116791,
+        "reference_1.png": 23.008791999018285,
+        "reference_2.png": 21.008540999901015
+      },
+      "summary": {
+        "uncertain_count": 9,
+        "uncertain_rate": 0.21428571428571427,
+        "uncertain_positive_ids": [],
+        "hard_negative_false_positive_rate": 0.0,
+        "cases": 42,
+        "tp": 24,
+        "fp": 0,
+        "fn": 0,
+        "tn": 18,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "mean_iou_all_positives": 0.9958175651337262,
+        "mean_iou_accepted_positives": 0.9958175651337262,
+        "localization": {
+          "iou_threshold": 0.5,
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "cpu_ms_mean": 238.61576783357512,
+        "cpu_ms_median": 244.0457709999464,
+        "cpu_ms_p95": 303.7922544983303
+      },
+      "by_source": {
+        "synthetic": {
+          "uncertain_count": 9,
+          "uncertain_rate": 0.21428571428571427,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": 0.0,
+          "cases": 42,
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou_all_positives": 0.9958175651337262,
+          "mean_iou_accepted_positives": 0.9958175651337262,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 24,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "cpu_ms_mean": 238.61576783357512,
+          "cpu_ms_median": 244.0457709999464,
+          "cpu_ms_p95": 303.7922544983303
+        }
+      },
+      "by_category": {
+        "blur": {
+          "uncertain_count": 0,
+          "uncertain_rate": 0.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": null,
+          "cases": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou_all_positives": 0.982943566168499,
+          "mean_iou_accepted_positives": 0.982943566168499,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "cpu_ms_mean": 294.12426399964414,
+          "cpu_ms_median": 271.7334170010872,
+          "cpu_ms_p95": 359.7801541978697
+        },
+        "different": {
+          "uncertain_count": 3,
+          "uncertain_rate": 1.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": 0.0,
+          "cases": 3,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "mean_iou_all_positives": null,
+          "mean_iou_accepted_positives": null,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "cpu_ms_mean": 264.35218066641636,
+          "cpu_ms_median": 254.28824999835342,
+          "cpu_ms_p95": 281.79570059801335
+        },
+        "document": {
+          "uncertain_count": 0,
+          "uncertain_rate": 0.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": null,
+          "cases": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou_all_positives": 0.9990792718630307,
+          "mean_iou_accepted_positives": 0.9990792718630307,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "cpu_ms_mean": 212.99849966696152,
+          "cpu_ms_median": 204.0812499981257,
+          "cpu_ms_p95": 239.98682470009953
+        },
+        "handwriting": {
+          "uncertain_count": 3,
+          "uncertain_rate": 1.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": 0.0,
+          "cases": 3,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "mean_iou_all_positives": null,
+          "mean_iou_accepted_positives": null,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "cpu_ms_mean": 241.94270833322662,
+          "cpu_ms_median": 239.953708001849,
+          "cpu_ms_p95": 256.07154609861027
+        },
+        "identity": {
+          "uncertain_count": 0,
+          "uncertain_rate": 0.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": null,
+          "cases": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou_all_positives": 0.9999999999999997,
+          "mean_iou_accepted_positives": 0.9999999999999997,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "cpu_ms_mean": 30.448722334161477,
+          "cpu_ms_median": 30.02112499962095,
+          "cpu_ms_p95": 32.43297560002247
+        },
+        "jpeg": {
+          "uncertain_count": 0,
+          "uncertain_rate": 0.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": null,
+          "cases": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou_all_positives": 0.9990632833970565,
+          "mean_iou_accepted_positives": 0.9990632833970565,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "cpu_ms_mean": 253.91499999993053,
+          "cpu_ms_median": 244.01162499998463,
+          "cpu_ms_p95": 276.5380750002805
+        },
+        "no_signature": {
+          "uncertain_count": 3,
+          "uncertain_rate": 1.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": 0.0,
+          "cases": 3,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "mean_iou_all_positives": null,
+          "mean_iou_accepted_positives": null,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "cpu_ms_mean": 245.38302766571482,
+          "cpu_ms_median": 230.67695799909416,
+          "cpu_ms_p95": 284.3509708000056
+        },
+        "partial": {
+          "uncertain_count": 0,
+          "uncertain_rate": 0.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": 0.0,
+          "cases": 3,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "mean_iou_all_positives": null,
+          "mean_iou_accepted_positives": null,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "cpu_ms_mean": 254.61362466739956,
+          "cpu_ms_median": 236.87558300298406,
+          "cpu_ms_p95": 291.84912020100455
+        },
+        "partial_distributed": {
+          "uncertain_count": 0,
+          "uncertain_rate": 0.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": 0.0,
+          "cases": 3,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "mean_iou_all_positives": null,
+          "mean_iou_accepted_positives": null,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "cpu_ms_mean": 271.4079586658045,
+          "cpu_ms_median": 287.83916699831025,
+          "cpu_ms_p95": 302.2830419980892
+        },
+        "perspective": {
+          "uncertain_count": 0,
+          "uncertain_rate": 0.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": null,
+          "cases": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou_all_positives": 0.994979847010309,
+          "mean_iou_accepted_positives": 0.994979847010309,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "cpu_ms_mean": 255.30069433443714,
+          "cpu_ms_median": 252.12312499934342,
+          "cpu_ms_p95": 260.8011122014432
+        },
+        "rotation": {
+          "uncertain_count": 0,
+          "uncertain_rate": 0.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": null,
+          "cases": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou_all_positives": 0.9973241195443024,
+          "mean_iou_accepted_positives": 0.9973241195443024,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "cpu_ms_mean": 294.2228613343711,
+          "cpu_ms_median": 301.9746670033783,
+          "cpu_ms_p95": 333.1500667001819
+        },
+        "scale_large": {
+          "uncertain_count": 0,
+          "uncertain_rate": 0.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": null,
+          "cases": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou_all_positives": 0.9969252021229709,
+          "mean_iou_accepted_positives": 0.9969252021229709,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "cpu_ms_mean": 250.3633473352238,
+          "cpu_ms_median": 262.3801670015382,
+          "cpu_ms_p95": 272.93180390151974
+        },
+        "scale_small": {
+          "uncertain_count": 0,
+          "uncertain_rate": 0.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": null,
+          "cases": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou_all_positives": 0.9962252309636425,
+          "mean_iou_accepted_positives": 0.9962252309636425,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "cpu_ms_mean": 246.63938866554722,
+          "cpu_ms_median": 251.28520799989928,
+          "cpu_ms_p95": 258.90659609831346
+        },
+        "similar": {
+          "uncertain_count": 0,
+          "uncertain_rate": 0.0,
+          "uncertain_positive_ids": [],
+          "hard_negative_false_positive_rate": 0.0,
+          "cases": 3,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "mean_iou_all_positives": null,
+          "mean_iou_accepted_positives": null,
+          "localization": {
+            "iou_threshold": 0.5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "cpu_ms_mean": 224.90847200121303,
+          "cpu_ms_median": 217.8420410018589,
+          "cpu_ms_p95": 240.81806630019855
+        }
+      },
+      "rows": [
+        {
+          "id": "ref0_identity",
+          "reference": "reference_0.png",
+          "target": "ref0_identity.png",
+          "positive": true,
+          "polygon": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              479.0,
+              0.0
+            ],
+            [
+              479.0,
+              199.0
+            ],
+            [
+              0.0,
+              199.0
+            ]
+          ],
+          "category": "identity",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                -4.92723232819927e-14,
+                1.4787489334704314e-14
+              ],
+              [
+                479.0,
+                1.979780949639201e-13
+              ],
+              [
+                479.0,
+                199.0
+              ],
+              [
+                -2.5922834842248554e-13,
+                199.0
+              ]
+            ],
+            "bbox_xyxy": [
+              -2.5922834842248554e-13,
+              1.4787489334704314e-14,
+              479.0,
+              199.0
+            ],
+            "candidate_polygon": [
+              [
+                -4.92723232819927e-14,
+                1.4787489334704314e-14
+              ],
+              [
+                479.0,
+                1.979780949639201e-13
+              ],
+              [
+                479.0,
+                199.0
+              ],
+              [
+                -2.5922834842248554e-13,
+                199.0
+              ]
+            ],
+            "homography": [
+              [
+                1.0000000000000013,
+                -1.055055451759626e-15,
+                -4.927232235654634e-14
+              ],
+              [
+                3.8244384582180567e-16,
+                0.9999999999999993,
+                1.4787488771774866e-14
+              ],
+              [
+                3.817773665613416e-18,
+                -4.327241021090829e-18,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 161,
+              "matches": 161,
+              "inliers": 161,
+              "inlier_ratio": 1.0,
+              "hull_coverage": 0.7567776774786067,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.0,
+              "reprojection_p90_px": 0.0,
+              "projected_area_ratio": 0.992927083333333,
+              "edge_ratio": 2.4070351123809814,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.0,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 199.0,
+              "ink_contrast": 210.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 19.707041999936337,
+              "descriptor_matching": 0.545832997886464,
+              "geometry_and_verification": 8.365000001504086,
+              "total": 28.624083002796397,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 1.0
+        },
+        {
+          "id": "ref0_scale_small",
+          "reference": "reference_0.png",
+          "target": "ref0_scale_small.png",
+          "positive": true,
+          "polygon": [
+            [
+              360.8,
+              442.0
+            ],
+            [
+              638.62,
+              442.0
+            ],
+            [
+              638.62,
+              557.42
+            ],
+            [
+              360.8,
+              557.42
+            ]
+          ],
+          "category": "scale_small",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                361.0006408691406,
+                442.1180419921875
+              ],
+              [
+                639.1025390625,
+                441.887451171875
+              ],
+              [
+                638.7846069335938,
+                557.520263671875
+              ],
+              [
+                361.0164794921875,
+                557.4512939453125
+              ]
+            ],
+            "bbox_xyxy": [
+              361.0006408691406,
+              441.887451171875,
+              639.1025390625,
+              557.520263671875
+            ],
+            "candidate_polygon": [
+              [
+                361.0006408691406,
+                442.1180419921875
+              ],
+              [
+                639.1025390625,
+                441.887451171875
+              ],
+              [
+                638.7846069335938,
+                557.520263671875
+              ],
+              [
+                361.0164794921875,
+                557.4512939453125
+              ]
+            ],
+            "homography": [
+              [
+                0.5771303792831922,
+                0.002253971005843404,
+                361.0006328155805
+              ],
+              [
+                -0.0028724135619319184,
+                0.5829213964331017,
+                442.1180462243117
+              ],
+              [
+                -5.410889991717193e-06,
+                6.022925502341937e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1274,
+              "matches": 47,
+              "inliers": 35,
+              "inlier_ratio": 0.7446808510638298,
+              "hull_coverage": 0.44633167648169114,
+              "grid_coverage": 0.8125,
+              "reprojection_mean_px": 0.14758498966693878,
+              "reprojection_p90_px": 0.2966994345188141,
+              "projected_area_ratio": 0.04223258662619628,
+              "edge_ratio": 2.4112906455993652,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.15758776664733887,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 115.333251953125,
+              "ink_contrast": 158.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 217.8224159979436,
+              "descriptor_matching": 3.3966250011872035,
+              "geometry_and_verification": 7.655333000002429,
+              "total": 228.87954099860508,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9970203254641848
+        },
+        {
+          "id": "ref0_scale_large",
+          "reference": "reference_0.png",
+          "target": "ref0_scale_large.png",
+          "positive": true,
+          "polygon": [
+            [
+              176.0,
+              365.0
+            ],
+            [
+              822.6500000000001,
+              365.0
+            ],
+            [
+              822.6500000000001,
+              633.65
+            ],
+            [
+              176.0,
+              633.65
+            ]
+          ],
+          "category": "scale_large",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                176.33697509765625,
+                365.0630798339844
+              ],
+              [
+                822.2899169921875,
+                364.8481750488281
+              ],
+              [
+                822.838134765625,
+                633.680908203125
+              ],
+              [
+                176.0325469970703,
+                633.52783203125
+              ]
+            ],
+            "bbox_xyxy": [
+              176.0325469970703,
+              364.8481750488281,
+              822.838134765625,
+              633.680908203125
+            ],
+            "candidate_polygon": [
+              [
+                176.33697509765625,
+                365.0630798339844
+              ],
+              [
+                822.2899169921875,
+                364.8481750488281
+              ],
+              [
+                822.838134765625,
+                633.680908203125
+              ],
+              [
+                176.0325469970703,
+                633.52783203125
+              ]
+            ],
+            "homography": [
+              [
+                1.3461962336322872,
+                -0.0026949045831874538,
+                176.33698191692054
+              ],
+              [
+                -0.0014906589443521945,
+                1.3448760669347566,
+                365.0630880548028
+              ],
+              [
+                -2.8560191078998715e-06,
+                -6.618507874818267e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1465,
+              "matches": 84,
+              "inliers": 72,
+              "inlier_ratio": 0.8571428571428571,
+              "hull_coverage": 0.7113988019063391,
+              "grid_coverage": 0.875,
+              "reprojection_mean_px": 0.33242204785346985,
+              "reprojection_p90_px": 0.5447638630867004,
+              "projected_area_ratio": 0.22848550073287394,
+              "edge_ratio": 2.4092743396759033,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.03994490206241608,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 268.4649353027344,
+              "ink_contrast": 188.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 249.13145800019265,
+              "descriptor_matching": 3.9279160009755287,
+              "geometry_and_verification": 9.314000002632383,
+              "total": 262.3801670015382,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9990549437288555
+        },
+        {
+          "id": "ref0_rotation",
+          "reference": "reference_0.png",
+          "target": "ref0_rotation.png",
+          "positive": true,
+          "polygon": [
+            [
+              241.14542143526842,
+              524.378415782721
+            ],
+            [
+              664.0773184146944,
+              299.5015372082794
+            ],
+            [
+              757.5021594090867,
+              475.2081081872059
+            ],
+            [
+              334.5702624296607,
+              700.0849867616475
+            ]
+          ],
+          "category": "rotation",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                240.9425506591797,
+                524.6026000976562
+              ],
+              [
+                663.87744140625,
+                299.6301574707031
+              ],
+              [
+                757.5502319335938,
+                475.32073974609375
+              ],
+              [
+                334.6705322265625,
+                700.2229614257812
+              ]
+            ],
+            "bbox_xyxy": [
+              240.9425506591797,
+              299.6301574707031,
+              757.5502319335938,
+              700.2229614257812
+            ],
+            "candidate_polygon": [
+              [
+                240.9425506591797,
+                524.6026000976562
+              ],
+              [
+                663.87744140625,
+                299.6301574707031
+              ],
+              [
+                757.5502319335938,
+                475.32073974609375
+              ],
+              [
+                334.6705322265625,
+                700.2229614257812
+              ]
+            ],
+            "homography": [
+              [
+                0.8827023629032639,
+                0.4712818947672816,
+                240.94255067974632
+              ],
+              [
+                -0.46978465509160255,
+                0.8831147555330705,
+                524.6026299610182
+              ],
+              [
+                -3.787779488462066e-07,
+                8.57664436920866e-07,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1499,
+              "matches": 81,
+              "inliers": 72,
+              "inlier_ratio": 0.8888888888888888,
+              "hull_coverage": 0.6889640093109263,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.24013464152812958,
+              "reprojection_p90_px": 0.4100555181503296,
+              "projected_area_ratio": 0.12547723069834602,
+              "edge_ratio": 2.40647029876709,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.07628564536571503,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 57,
+              "projected_short_side": 199.06643676757812,
+              "ink_contrast": 181.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 315.3567090012075,
+              "descriptor_matching": 8.1471249977767,
+              "geometry_and_verification": 13.097833001666004,
+              "total": 336.6139999998268,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9984290083457531
+        },
+        {
+          "id": "ref0_perspective",
+          "reference": "reference_0.png",
+          "target": "ref0_perspective.png",
+          "positive": true,
+          "polygon": [
+            [
+              245.0,
+              380.0
+            ],
+            [
+              755.0,
+              435.0
+            ],
+            [
+              695.0,
+              625.0
+            ],
+            [
+              295.0,
+              580.0
+            ]
+          ],
+          "category": "perspective",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                244.88792419433594,
+                379.9014587402344
+              ],
+              [
+                755.6240844726562,
+                434.1151428222656
+              ],
+              [
+                694.9292602539062,
+                624.9262084960938
+              ],
+              [
+                295.74859619140625,
+                580.2438354492188
+              ]
+            ],
+            "bbox_xyxy": [
+              244.88792419433594,
+              379.9014587402344,
+              755.6240844726562,
+              624.9262084960938
+            ],
+            "candidate_polygon": [
+              [
+                244.88792419433594,
+                379.9014587402344
+              ],
+              [
+                755.6240844726562,
+                434.1151428222656
+              ],
+              [
+                694.9292602539062,
+                624.9262084960938
+              ],
+              [
+                295.74859619140625,
+                580.2438354492188
+              ]
+            ],
+            "homography": [
+              [
+                1.0426598251451131,
+                0.6675294014398078,
+                244.88791930223167
+              ],
+              [
+                0.09962517751999726,
+                1.8149670859815292,
+                379.9014657646516
+              ],
+              [
+                -3.1226190491027875e-05,
+                0.0013928994703605187,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1373,
+              "matches": 75,
+              "inliers": 66,
+              "inlier_ratio": 0.88,
+              "hull_coverage": 0.6627462779824664,
+              "grid_coverage": 0.875,
+              "reprojection_mean_px": 0.2634113132953644,
+              "reprojection_p90_px": 0.4320167303085327,
+              "projected_area_ratio": 0.11739791348778894,
+              "edge_ratio": 2.5650556087493896,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.07144592702388763,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 200.231689453125,
+              "ink_contrast": 179.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 238.19270800231607,
+              "descriptor_matching": 3.3637920023465995,
+              "geometry_and_verification": 10.451707999891369,
+              "total": 252.01362500229152,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9957342307703717
+        },
+        {
+          "id": "ref0_blur",
+          "reference": "reference_0.png",
+          "target": "ref0_blur.png",
+          "positive": true,
+          "polygon": [
+            [
+              260.0,
+              400.0
+            ],
+            [
+              739.0,
+              400.0
+            ],
+            [
+              739.0,
+              599.0
+            ],
+            [
+              260.0,
+              599.0
+            ]
+          ],
+          "category": "blur",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                259.7005920410156,
+                401.80718994140625
+              ],
+              [
+                740.199951171875,
+                402.75140380859375
+              ],
+              [
+                735.255126953125,
+                595.7096557617188
+              ],
+              [
+                259.24261474609375,
+                596.74755859375
+              ]
+            ],
+            "bbox_xyxy": [
+              259.24261474609375,
+              401.80718994140625,
+              740.199951171875,
+              596.74755859375
+            ],
+            "candidate_polygon": [
+              [
+                259.7005920410156,
+                401.80718994140625
+              ],
+              [
+                740.199951171875,
+                402.75140380859375
+              ],
+              [
+                735.255126953125,
+                595.7096557617188
+              ],
+              [
+                259.24261474609375,
+                596.74755859375
+              ]
+            ],
+            "homography": [
+              [
+                1.0190832486815313,
+                0.010117511110684263,
+                259.7006072076637
+              ],
+              [
+                0.010651509119524873,
+                1.008186831690672,
+                401.8071923654041
+              ],
+              [
+                2.1552486566547266e-05,
+                4.7904653040283756e-05,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1807,
+              "matches": 39,
+              "inliers": 29,
+              "inlier_ratio": 0.7435897435897436,
+              "hull_coverage": 0.39249214868840193,
+              "grid_coverage": 0.6875,
+              "reprojection_mean_px": 0.5516442060470581,
+              "reprojection_p90_px": 0.8872206211090088,
+              "projected_area_ratio": 0.1220490556913955,
+              "edge_ratio": 2.4893600940704346,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 0.9414790454507126,
+              "exact_recall": 0.9998699271592092,
+              "local_min_agreement": 0.8461538461538461,
+              "chamfer_px": 0.39412379264831543,
+              "missing_ink_fraction": 0.00013007284079080694,
+              "extra_ink_fraction": 0.05852095454928741,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 193.0216064453125,
+              "ink_contrast": 119.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 259.0202089995728,
+              "descriptor_matching": 4.076332999829901,
+              "geometry_and_verification": 8.63112499791896,
+              "total": 271.7334170010872,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9703943839960956
+        },
+        {
+          "id": "ref0_jpeg",
+          "reference": "reference_0.png",
+          "target": "ref0_jpeg.png",
+          "positive": true,
+          "polygon": [
+            [
+              260.0,
+              400.0
+            ],
+            [
+              739.0,
+              400.0
+            ],
+            [
+              739.0,
+              599.0
+            ],
+            [
+              260.0,
+              599.0
+            ]
+          ],
+          "category": "jpeg",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                259.9660339355469,
+                399.928955078125
+              ],
+              [
+                739.0509643554688,
+                400.0868835449219
+              ],
+              [
+                738.938232421875,
+                599.0176391601562
+              ],
+              [
+                259.9203796386719,
+                598.887939453125
+              ]
+            ],
+            "bbox_xyxy": [
+              259.9203796386719,
+              399.928955078125,
+              739.0509643554688,
+              599.0176391601562
+            ],
+            "candidate_polygon": [
+              [
+                259.9660339355469,
+                399.928955078125
+              ],
+              [
+                739.0509643554688,
+                400.0868835449219
+              ],
+              [
+                738.938232421875,
+                599.0176391601562
+              ],
+              [
+                259.9203796386719,
+                598.887939453125
+              ]
+            ],
+            "homography": [
+              [
+                1.000396247259286,
+                -4.655994432238049e-05,
+                259.966043864699
+              ],
+              [
+                0.00044823801268777406,
+                1.0002153235031581,
+                399.9289635452689
+              ],
+              [
+                2.9633270305293206e-07,
+                7.035479188987267e-07,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1722,
+              "matches": 97,
+              "inliers": 91,
+              "inlier_ratio": 0.9381443298969072,
+              "hull_coverage": 0.7537388378498675,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.14489516615867615,
+              "reprojection_p90_px": 0.2903314530849457,
+              "projected_area_ratio": 0.12540108975294523,
+              "edge_ratio": 2.408299684524536,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.024051446467638016,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 198.9307861328125,
+              "ink_contrast": 201.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 228.79162499884842,
+              "descriptor_matching": 5.7859589978761505,
+              "geometry_and_verification": 9.424083000340033,
+              "total": 244.01162499998463,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9993726842632487
+        },
+        {
+          "id": "ref0_document",
+          "reference": "reference_0.png",
+          "target": "ref0_document.png",
+          "positive": true,
+          "polygon": [
+            [
+              260.0,
+              400.0
+            ],
+            [
+              739.0,
+              400.0
+            ],
+            [
+              739.0,
+              599.0
+            ],
+            [
+              260.0,
+              599.0
+            ]
+          ],
+          "category": "document",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                259.8855895996094,
+                399.8545227050781
+              ],
+              [
+                739.01513671875,
+                399.8114013671875
+              ],
+              [
+                739.0175170898438,
+                599.06640625
+              ],
+              [
+                260.11688232421875,
+                599.106201171875
+              ]
+            ],
+            "bbox_xyxy": [
+              259.8855895996094,
+              399.8114013671875,
+              739.0175170898438,
+              599.106201171875
+            ],
+            "candidate_polygon": [
+              [
+                259.8855895996094,
+                399.8545227050781
+              ],
+              [
+                739.01513671875,
+                399.8114013671875
+              ],
+              [
+                739.0175170898438,
+                599.06640625
+              ],
+              [
+                260.11688232421875,
+                599.106201171875
+              ]
+            ],
+            "homography": [
+              [
+                1.0002444088126865,
+                0.0017871405549902016,
+                259.8855854085982
+              ],
+              [
+                -0.00010408552145445608,
+                1.0027036506621168,
+                399.85451495830245
+              ],
+              [
+                -3.5186955760251376e-08,
+                2.4019519840359497e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1421,
+              "matches": 105,
+              "inliers": 100,
+              "inlier_ratio": 0.9523809523809523,
+              "hull_coverage": 0.7365588157103256,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.13798120617866516,
+              "reprojection_p90_px": 0.3219713866710663,
+              "projected_area_ratio": 0.1255860031930987,
+              "edge_ratio": 2.4046432971954346,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.0037721123080700636,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 443,
+              "projected_short_side": 199.25181579589844,
+              "ink_contrast": 201.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 189.57633299942245,
+              "descriptor_matching": 5.23958400299307,
+              "geometry_and_verification": 9.257582998543512,
+              "total": 204.0812499981257,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9985740722594572
+        },
+        {
+          "id": "ref0_different",
+          "reference": "reference_0.png",
+          "target": "ref0_different.png",
+          "positive": false,
+          "polygon": null,
+          "category": "different",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "UNCERTAIN",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": null,
+            "homography": [
+              [
+                -1.5684100925248856,
+                -0.6183721974116614,
+                690.8861564026333
+              ],
+              [
+                -1.077077154718904,
+                -0.18078394565550793,
+                455.08996159412374
+              ],
+              [
+                -0.002154571307697953,
+                -0.0011001502882563797,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1385,
+              "matches": 29,
+              "inliers": 8,
+              "inlier_ratio": 0.27586206896551724,
+              "hull_coverage": 0.22077039729275355,
+              "grid_coverage": 0.25,
+              "reprojection_mean_px": 0.37084048986434937,
+              "reprojection_p90_px": 0.8956642150878906
+            },
+            "rejection_reasons": [
+              "insufficient_inliers",
+              "low_inlier_ratio",
+              "invalid_projection"
+            ],
+            "timings_ms": {
+              "target_preparation": 271.9777919992339,
+              "descriptor_matching": 4.071916999237146,
+              "geometry_and_verification": 8.798082999419421,
+              "total": 284.85208399797557,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "insufficient_inliers",
+              "low_inlier_ratio",
+              "invalid_projection"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref0_similar",
+          "reference": "reference_0.png",
+          "target": "ref0_similar.png",
+          "positive": false,
+          "polygon": null,
+          "category": "similar",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "NO_MATCH",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": [
+              [
+                259.82928466796875,
+                399.9412841796875
+              ],
+              [
+                738.9716796875,
+                400.3714294433594
+              ],
+              [
+                738.345947265625,
+                598.8724975585938
+              ],
+              [
+                260.0533752441406,
+                598.7660522460938
+              ]
+            ],
+            "homography": [
+              [
+                1.002811611851643,
+                0.003450630455947801,
+                259.82929111934607
+              ],
+              [
+                0.0022603242370360884,
+                1.0044719742163752,
+                399.94127598454196
+              ],
+              [
+                3.4025195010278855e-06,
+                8.939138728249898e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1387,
+              "matches": 58,
+              "inliers": 47,
+              "inlier_ratio": 0.8103448275862069,
+              "hull_coverage": 0.6414590182863372,
+              "grid_coverage": 0.6875,
+              "reprojection_mean_px": 0.1548592895269394,
+              "reprojection_p90_px": 0.2510654926300049,
+              "projected_area_ratio": 0.12513613960077055,
+              "edge_ratio": 2.4137916564941406,
+              "visible_fraction": 1.0,
+              "stroke_precision": 0.7637326989619377,
+              "stroke_recall": 0.869146722164412,
+              "stroke_f1": 0.8130370967069519,
+              "exact_precision": 0.6381920415224913,
+              "exact_recall": 0.7601456815816857,
+              "local_min_agreement": 0.13857677902621723,
+              "chamfer_px": 1.5787853002548218,
+              "missing_ink_fraction": 0.23985431841831428,
+              "extra_ink_fraction": 0.3618079584775087,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 213,
+              "projected_short_side": 198.50205993652344,
+              "ink_contrast": 219.0
+            },
+            "rejection_reasons": [
+              "exact_precision_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ],
+            "timings_ms": {
+              "target_preparation": 200.44279099965934,
+              "descriptor_matching": 4.044125002110377,
+              "geometry_and_verification": 13.35020799888298,
+              "total": 217.8420410018589,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "exact_precision_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref0_handwriting",
+          "reference": "reference_0.png",
+          "target": "ref0_handwriting.png",
+          "positive": false,
+          "polygon": null,
+          "category": "handwriting",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "UNCERTAIN",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": null,
+            "homography": null,
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1431,
+              "matches": 6
+            },
+            "rejection_reasons": [
+              "homography_failed"
+            ],
+            "timings_ms": {
+              "target_preparation": 235.37183300140896,
+              "descriptor_matching": 4.022458000690676,
+              "geometry_and_verification": 0.5547920009121299,
+              "total": 239.953708001849,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "homography_failed"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref0_no_signature",
+          "reference": "reference_0.png",
+          "target": "ref0_no_signature.png",
+          "positive": false,
+          "polygon": null,
+          "category": "no_signature",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "UNCERTAIN",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": null,
+            "homography": null,
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1197,
+              "matches": 5
+            },
+            "rejection_reasons": [
+              "homography_failed"
+            ],
+            "timings_ms": {
+              "target_preparation": 211.40433399705216,
+              "descriptor_matching": 3.1409170005645137,
+              "geometry_and_verification": 0.606875000812579,
+              "total": 215.1573749979434,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "homography_failed"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref0_partial",
+          "reference": "reference_0.png",
+          "target": "ref0_partial.png",
+          "positive": false,
+          "polygon": null,
+          "category": "partial",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "NO_MATCH",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": [
+              [
+                260.07830810546875,
+                400.0265197753906
+              ],
+              [
+                739.2548828125,
+                399.9449462890625
+              ],
+              [
+                739.540283203125,
+                599.2254028320312
+              ],
+              [
+                259.9892883300781,
+                599.02294921875
+              ]
+            ],
+            "homography": [
+              [
+                0.998170475742008,
+                -0.0014662403347568632,
+                260.07830045620074
+              ],
+              [
+                -0.0013594755591172728,
+                0.9976344576171794,
+                400.02651608408337
+              ],
+              [
+                -2.973415889542183e-06,
+                -3.919270804510537e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1250,
+              "matches": 43,
+              "inliers": 40,
+              "inlier_ratio": 0.9302325581395349,
+              "hull_coverage": 0.2750047023456698,
+              "grid_coverage": 0.5,
+              "reprojection_mean_px": 0.01671379804611206,
+              "reprojection_p90_px": 0.033587053418159485,
+              "projected_area_ratio": 0.12560493657338176,
+              "edge_ratio": 2.4098472595214844,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 0.45252341311134237,
+              "stroke_f1": 0.6230858780334916,
+              "exact_precision": 1.0,
+              "exact_recall": 0.4490114464099896,
+              "local_min_agreement": 0.0,
+              "chamfer_px": 56.8714714050293,
+              "missing_ink_fraction": 0.5509885535900104,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 198.99644470214844,
+              "ink_contrast": 219.0
+            },
+            "rejection_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ],
+            "timings_ms": {
+              "target_preparation": 216.89395900102681,
+              "descriptor_matching": 3.3427500020479783,
+              "geometry_and_verification": 8.744250000745524,
+              "total": 229.00799999843002,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref0_partial_distributed",
+          "reference": "reference_0.png",
+          "target": "ref0_partial_distributed.png",
+          "positive": false,
+          "polygon": null,
+          "category": "partial_distributed",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "NO_MATCH",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": [
+              [
+                260.0359191894531,
+                400.00933837890625
+              ],
+              [
+                739.0391235351562,
+                399.98828125
+              ],
+              [
+                739.0075073242188,
+                599.0164184570312
+              ],
+              [
+                259.99298095703125,
+                598.9946899414062
+              ]
+            ],
+            "homography": [
+              [
+                0.9996747899503089,
+                -0.0002467796662855079,
+                260.0359118036623
+              ],
+              [
+                -0.0002236074964803902,
+                0.9998549818981921,
+                400.00934701810024
+              ],
+              [
+                -4.4903145647955144e-07,
+                -1.191510368950687e-07,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 161,
+              "target_keypoints": 1257,
+              "matches": 39,
+              "inliers": 35,
+              "inlier_ratio": 0.8974358974358975,
+              "hull_coverage": 0.7004555650103981,
+              "grid_coverage": 0.375,
+              "reprojection_mean_px": 0.028977176174521446,
+              "reprojection_p90_px": 0.052285660058259964,
+              "projected_area_ratio": 0.1254289405770269,
+              "edge_ratio": 2.407285451889038,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 0.3381893860561915,
+              "stroke_f1": 0.505443234836703,
+              "exact_precision": 1.0,
+              "exact_recall": 0.33415712799167535,
+              "local_min_agreement": 0.0,
+              "chamfer_px": 48.66950607299805,
+              "missing_ink_fraction": 0.6658428720083247,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 198.9853515625,
+              "ink_contrast": 225.0
+            },
+            "rejection_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ],
+            "timings_ms": {
+              "target_preparation": 276.20349999779137,
+              "descriptor_matching": 3.579208001610823,
+              "geometry_and_verification": 8.049374999245629,
+              "total": 287.83916699831025,
+              "reference_preparation": 19.39233400116791,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref1_identity",
+          "reference": "reference_1.png",
+          "target": "ref1_identity.png",
+          "positive": true,
+          "polygon": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              479.0,
+              0.0
+            ],
+            [
+              479.0,
+              199.0
+            ],
+            [
+              0.0,
+              199.0
+            ]
+          ],
+          "category": "identity",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                4.483623216623711e-13,
+                2.246922943928767e-13
+              ],
+              [
+                479.0,
+                -2.71097163814793e-13
+              ],
+              [
+                479.0,
+                199.0
+              ],
+              [
+                3.068081270811429e-13,
+                199.0
+              ]
+            ],
+            "bbox_xyxy": [
+              3.068081270811429e-13,
+              -2.71097163814793e-13,
+              479.0,
+              199.0
+            ],
+            "candidate_polygon": [
+              [
+                4.483623216623711e-13,
+                2.246922943928767e-13
+              ],
+              [
+                479.0,
+                -2.71097163814793e-13
+              ],
+              [
+                479.0,
+                199.0
+              ],
+              [
+                3.068081270811429e-13,
+                199.0
+              ]
+            ],
+            "homography": [
+              [
+                0.9999999999999947,
+                -7.113275804173333e-16,
+                4.4836232771136956e-13
+              ],
+              [
+                -1.035051046384326e-15,
+                0.9999999999999971,
+                2.2469229288712346e-13
+              ],
+              [
+                -1.0943915811555657e-17,
+                -3.988350872489706e-18,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 215,
+              "matches": 215,
+              "inliers": 215,
+              "inlier_ratio": 1.0,
+              "hull_coverage": 0.827548608849078,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.0,
+              "reprojection_p90_px": 0.0,
+              "projected_area_ratio": 0.9929270833333327,
+              "edge_ratio": 2.4070351123809814,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.0,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 199.0,
+              "ink_contrast": 220.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 22.28475000083563,
+              "descriptor_matching": 0.8877920008671936,
+              "geometry_and_verification": 9.522917000140296,
+              "total": 32.70095900006709,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9999999999999993
+        },
+        {
+          "id": "ref1_scale_small",
+          "reference": "reference_1.png",
+          "target": "ref1_scale_small.png",
+          "positive": true,
+          "polygon": [
+            [
+              360.8,
+              442.0
+            ],
+            [
+              638.62,
+              442.0
+            ],
+            [
+              638.62,
+              557.42
+            ],
+            [
+              360.8,
+              557.42
+            ]
+          ],
+          "category": "scale_small",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                361.0982971191406,
+                442.1228332519531
+              ],
+              [
+                638.7313842773438,
+                442.07232666015625
+              ],
+              [
+                639.0403442382812,
+                557.714599609375
+              ],
+              [
+                360.9048156738281,
+                557.5245361328125
+              ]
+            ],
+            "bbox_xyxy": [
+              360.9048156738281,
+              442.07232666015625,
+              639.0403442382812,
+              557.714599609375
+            ],
+            "candidate_polygon": [
+              [
+                361.0982971191406,
+                442.1228332519531
+              ],
+              [
+                638.7313842773438,
+                442.07232666015625
+              ],
+              [
+                639.0403442382812,
+                557.714599609375
+              ],
+              [
+                360.9048156738281,
+                557.5245361328125
+              ]
+            ],
+            "homography": [
+              [
+                0.5768400898188996,
+                -0.004244525229793083,
+                361.098300051219
+              ],
+              [
+                -0.00202232349339222,
+                0.574853111987565,
+                442.1228342002168
+              ],
+              [
+                -4.336173326358447e-06,
+                -9.066719985652175e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1329,
+              "matches": 56,
+              "inliers": 52,
+              "inlier_ratio": 0.9285714285714286,
+              "hull_coverage": 0.6405069711234801,
+              "grid_coverage": 0.8125,
+              "reprojection_mean_px": 0.1735823005437851,
+              "reprojection_p90_px": 0.3285665512084961,
+              "projected_area_ratio": 0.0422391363494472,
+              "edge_ratio": 2.4101481437683105,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.11531957983970642,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 115.40186309814453,
+              "ink_contrast": 177.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 235.12779099837644,
+              "descriptor_matching": 6.728125001245644,
+              "geometry_and_verification": 9.424250001757173,
+              "total": 251.28520799989928,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9957544338107281
+        },
+        {
+          "id": "ref1_scale_large",
+          "reference": "reference_1.png",
+          "target": "ref1_scale_large.png",
+          "positive": true,
+          "polygon": [
+            [
+              176.0,
+              365.0
+            ],
+            [
+              822.6500000000001,
+              365.0
+            ],
+            [
+              822.6500000000001,
+              633.65
+            ],
+            [
+              176.0,
+              633.65
+            ]
+          ],
+          "category": "scale_large",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                176.01760864257812,
+                365.4862365722656
+              ],
+              [
+                822.9080200195312,
+                365.8188171386719
+              ],
+              [
+                822.4133911132812,
+                632.9212036132812
+              ],
+              [
+                175.97509765625,
+                632.4091186523438
+              ]
+            ],
+            "bbox_xyxy": [
+              175.97509765625,
+              365.4862365722656,
+              822.9080200195312,
+              632.9212036132812
+            ],
+            "candidate_polygon": [
+              [
+                176.01760864257812,
+                365.4862365722656
+              ],
+              [
+                822.9080200195312,
+                365.8188171386719
+              ],
+              [
+                822.4133911132812,
+                632.9212036132812
+              ],
+              [
+                175.97509765625,
+                632.4091186523438
+              ]
+            ],
+            "homography": [
+              [
+                1.3493451541884873,
+                0.00040433157472945436,
+                176.0176115653072
+              ],
+              [
+                0.00018007330300810008,
+                1.3435420681167374,
+                365.4862399102405
+              ],
+              [
+                -1.405658512698171e-06,
+                3.511888140920027e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1476,
+              "matches": 104,
+              "inliers": 94,
+              "inlier_ratio": 0.9038461538461539,
+              "hull_coverage": 0.6471189079793604,
+              "grid_coverage": 0.9375,
+              "reprojection_mean_px": 0.3458770513534546,
+              "reprojection_p90_px": 0.7100156545639038,
+              "projected_area_ratio": 0.2271942969184228,
+              "edge_ratio": 2.4235105514526367,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.03975087031722069,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 266.9228820800781,
+              "ink_contrast": 202.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 198.29083300282946,
+              "descriptor_matching": 6.652042000496294,
+              "geometry_and_verification": 9.658249997301027,
+              "total": 214.60566700261552,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9936991991897177
+        },
+        {
+          "id": "ref1_rotation",
+          "reference": "reference_1.png",
+          "target": "ref1_rotation.png",
+          "positive": true,
+          "polygon": [
+            [
+              241.14542143526842,
+              524.378415782721
+            ],
+            [
+              664.0773184146944,
+              299.5015372082794
+            ],
+            [
+              757.5021594090867,
+              475.2081081872059
+            ],
+            [
+              334.5702624296607,
+              700.0849867616475
+            ]
+          ],
+          "category": "rotation",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                241.42539978027344,
+                524.7830200195312
+              ],
+              [
+                664.1365966796875,
+                300.1709899902344
+              ],
+              [
+                757.4605102539062,
+                475.1241149902344
+              ],
+              [
+                334.1094665527344,
+                700.0106811523438
+              ]
+            ],
+            "bbox_xyxy": [
+              241.42539978027344,
+              300.1709899902344,
+              757.4605102539062,
+              700.0106811523438
+            ],
+            "candidate_polygon": [
+              [
+                241.42539978027344,
+                524.7830200195312
+              ],
+              [
+                664.1365966796875,
+                300.1709899902344
+              ],
+              [
+                757.4605102539062,
+                475.1241149902344
+              ],
+              [
+                334.1094665527344,
+                700.0106811523438
+              ]
+            ],
+            "homography": [
+              [
+                0.8820833377211779,
+                0.46331924867259255,
+                241.42539907664107
+              ],
+              [
+                -0.4691009867199236,
+                0.8754502741158283,
+                524.7830208508968
+              ],
+              [
+                -6.075217545304065e-07,
+                -7.27249970776676e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1559,
+              "matches": 109,
+              "inliers": 104,
+              "inlier_ratio": 0.9541284403669725,
+              "hull_coverage": 0.6734550914539593,
+              "grid_coverage": 0.9375,
+              "reprojection_mean_px": 0.23011581599712372,
+              "reprojection_p90_px": 0.4856867790222168,
+              "projected_area_ratio": 0.12496219295297142,
+              "edge_ratio": 2.4182770252227783,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.06634172797203064,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 198.22984313964844,
+              "ink_contrast": 197.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 285.2495840015763,
+              "descriptor_matching": 6.979457997658756,
+              "geometry_and_verification": 9.737624997796956,
+              "total": 301.9746670033783,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9956621261821361
+        },
+        {
+          "id": "ref1_perspective",
+          "reference": "reference_1.png",
+          "target": "ref1_perspective.png",
+          "positive": true,
+          "polygon": [
+            [
+              245.0,
+              380.0
+            ],
+            [
+              755.0,
+              435.0
+            ],
+            [
+              695.0,
+              625.0
+            ],
+            [
+              295.0,
+              580.0
+            ]
+          ],
+          "category": "perspective",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                246.7904510498047,
+                380.6661376953125
+              ],
+              [
+                753.4990234375,
+                434.49456787109375
+              ],
+              [
+                696.093994140625,
+                625.6300659179688
+              ],
+              [
+                293.8841552734375,
+                580.8326416015625
+              ]
+            ],
+            "bbox_xyxy": [
+              246.7904510498047,
+              380.6661376953125,
+              753.4990234375,
+              625.6300659179688
+            ],
+            "candidate_polygon": [
+              [
+                246.7904510498047,
+                380.6661376953125
+              ],
+              [
+                753.4990234375,
+                434.49456787109375
+              ],
+              [
+                696.093994140625,
+                625.6300659179688
+              ],
+              [
+                293.8841552734375,
+                580.8326416015625
+              ]
+            ],
+            "homography": [
+              [
+                1.0370781528340924,
+                0.6175596671748244,
+                246.79045730571497
+              ],
+              [
+                0.10040075373626688,
+                1.7586882234496166,
+                380.66612886589843
+              ],
+              [
+                -2.756287900210309e-05,
+                0.0012961160720462257,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1408,
+              "matches": 94,
+              "inliers": 82,
+              "inlier_ratio": 0.8723404255319149,
+              "hull_coverage": 0.6657322858632797,
+              "grid_coverage": 0.875,
+              "reprojection_mean_px": 0.397294819355011,
+              "reprojection_p90_px": 0.8028583526611328,
+              "projected_area_ratio": 0.11732847275736337,
+              "edge_ratio": 2.5532901287078857,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.05853039771318436,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 199.56982421875,
+              "ink_contrast": 195.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 226.49029199965298,
+              "descriptor_matching": 5.2504999985103495,
+              "geometry_and_verification": 30.01833300004364,
+              "total": 261.7653330016765,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.992266158616835
+        },
+        {
+          "id": "ref1_blur",
+          "reference": "reference_1.png",
+          "target": "ref1_blur.png",
+          "positive": true,
+          "polygon": [
+            [
+              260.0,
+              400.0
+            ],
+            [
+              739.0,
+              400.0
+            ],
+            [
+              739.0,
+              599.0
+            ],
+            [
+              260.0,
+              599.0
+            ]
+          ],
+          "category": "blur",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                259.36468505859375,
+                400.0419921875
+              ],
+              [
+                737.9490966796875,
+                400.943359375
+              ],
+              [
+                737.2845458984375,
+                597.6597900390625
+              ],
+              [
+                258.97625732421875,
+                598.4683227539062
+              ]
+            ],
+            "bbox_xyxy": [
+              258.97625732421875,
+              400.0419921875,
+              737.9490966796875,
+              598.4683227539062
+            ],
+            "candidate_polygon": [
+              [
+                259.36468505859375,
+                400.0419921875
+              ],
+              [
+                737.9490966796875,
+                400.943359375
+              ],
+              [
+                737.2845458984375,
+                597.6597900390625
+              ],
+              [
+                258.97625732421875,
+                598.4683227539062
+              ]
+            ],
+            "homography": [
+              [
+                1.0125274634459585,
+                -0.0011849449429367784,
+                259.36468885219665
+              ],
+              [
+                0.009159627301592161,
+                0.9988896308275831,
+                400.0419880444176
+              ],
+              [
+                1.8151792106925556e-05,
+                2.9616261441264287e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1794,
+              "matches": 47,
+              "inliers": 39,
+              "inlier_ratio": 0.8297872340425532,
+              "hull_coverage": 0.5630271903611289,
+              "grid_coverage": 0.8125,
+              "reprojection_mean_px": 0.6503704190254211,
+              "reprojection_p90_px": 1.0665326118469238,
+              "projected_area_ratio": 0.12437806628590793,
+              "edge_ratio": 2.4328548908233643,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 0.9825815405968078,
+              "exact_recall": 1.0,
+              "local_min_agreement": 0.9341176470588235,
+              "chamfer_px": 0.27443432807922363,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0174184594031922,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 196.71755981445312,
+              "ink_contrast": 137.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 225.0573749988689,
+              "descriptor_matching": 7.174083002610132,
+              "geometry_and_verification": 8.839999998599524,
+              "total": 241.07625000033295,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9882404486461147
+        },
+        {
+          "id": "ref1_jpeg",
+          "reference": "reference_1.png",
+          "target": "ref1_jpeg.png",
+          "positive": true,
+          "polygon": [
+            [
+              260.0,
+              400.0
+            ],
+            [
+              739.0,
+              400.0
+            ],
+            [
+              739.0,
+              599.0
+            ],
+            [
+              260.0,
+              599.0
+            ]
+          ],
+          "category": "jpeg",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                260.0844421386719,
+                399.990478515625
+              ],
+              [
+                738.8604736328125,
+                400.1402282714844
+              ],
+              [
+                739.2538452148438,
+                599.1504516601562
+              ],
+              [
+                259.7417907714844,
+                599.03515625
+              ]
+            ],
+            "bbox_xyxy": [
+              259.7417907714844,
+              399.990478515625,
+              739.2538452148438,
+              599.1504516601562
+            ],
+            "candidate_polygon": [
+              [
+                260.0844421386719,
+                399.990478515625
+              ],
+              [
+                738.8604736328125,
+                400.1402282714844
+              ],
+              [
+                739.2538452148438,
+                599.1504516601562
+              ],
+              [
+                259.7417907714844,
+                599.03515625
+              ]
+            ],
+            "homography": [
+              [
+                0.9998004028914407,
+                -0.0037254954605734024,
+                260.084438960303
+              ],
+              [
+                0.0004576708162796906,
+                0.9956036174257094,
+                399.99049168871966
+              ],
+              [
+                3.626121921313776e-07,
+                -7.713706497357515e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1726,
+              "matches": 122,
+              "inliers": 115,
+              "inlier_ratio": 0.9426229508196722,
+              "hull_coverage": 0.7589727016744567,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.17846040427684784,
+              "reprojection_p90_px": 0.3588828444480896,
+              "projected_area_ratio": 0.12547738679345316,
+              "edge_ratio": 2.409479856491089,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.018730098381638527,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 199.0106201171875,
+              "ink_contrast": 211.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 266.6348749989993,
+              "descriptor_matching": 5.050791001849575,
+              "geometry_and_verification": 8.462417001283029,
+              "total": 280.1521250003134,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9987556609799542
+        },
+        {
+          "id": "ref1_document",
+          "reference": "reference_1.png",
+          "target": "ref1_document.png",
+          "positive": true,
+          "polygon": [
+            [
+              260.0,
+              400.0
+            ],
+            [
+              739.0,
+              400.0
+            ],
+            [
+              739.0,
+              599.0
+            ],
+            [
+              260.0,
+              599.0
+            ]
+          ],
+          "category": "document",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                260.08599853515625,
+                399.9923400878906
+              ],
+              [
+                738.84619140625,
+                400.00238037109375
+              ],
+              [
+                739.1204223632812,
+                599.0894775390625
+              ],
+              [
+                259.8064880371094,
+                599.121337890625
+              ]
+            ],
+            "bbox_xyxy": [
+              259.8064880371094,
+              399.9923400878906,
+              739.1204223632812,
+              599.121337890625
+            ],
+            "candidate_polygon": [
+              [
+                260.08599853515625,
+                399.9923400878906
+              ],
+              [
+                738.84619140625,
+                400.00238037109375
+              ],
+              [
+                739.1204223632812,
+                599.0894775390625
+              ],
+              [
+                259.8064880371094,
+                599.121337890625
+              ]
+            ],
+            "homography": [
+              [
+                0.999823682487066,
+                -0.002912926774061236,
+                260.08599246827197
+              ],
+              [
+                0.00019647364001699902,
+                0.9971700449294041,
+                399.9923511704011
+              ],
+              [
+                4.3887419677297907e-07,
+                -5.805545030871687e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1444,
+              "matches": 148,
+              "inliers": 146,
+              "inlier_ratio": 0.9864864864864865,
+              "hull_coverage": 0.7730432977533963,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.11620108783245087,
+              "reprojection_p90_px": 0.35780832171440125,
+              "projected_area_ratio": 0.125500176812421,
+              "edge_ratio": 2.4075567722320557,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.0034912247210741043,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 427,
+              "projected_short_side": 199.0872802734375,
+              "ink_contrast": 215.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 171.05337500106543,
+              "descriptor_matching": 7.001541001955047,
+              "geometry_and_verification": 12.87729199975729,
+              "total": 190.93791600244003,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9991419831418518
+        },
+        {
+          "id": "ref1_different",
+          "reference": "reference_1.png",
+          "target": "ref1_different.png",
+          "positive": false,
+          "polygon": null,
+          "category": "different",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "UNCERTAIN",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": [
+              [
+                282.6469421386719,
+                411.51678466796875
+              ],
+              [
+                713.0280151367188,
+                415.5534362792969
+              ],
+              [
+                777.7080688476562,
+                610.25048828125
+              ],
+              [
+                204.8500213623047,
+                613.7374267578125
+              ]
+            ],
+            "homography": [
+              [
+                0.9492881802366848,
+                -0.6509287654826655,
+                282.64693441244947
+              ],
+              [
+                0.03802717737463513,
+                0.237246901817916,
+                411.51678085827285
+              ],
+              [
+                7.123008979271908e-05,
+                -0.0012691700136082795,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1377,
+              "matches": 39,
+              "inliers": 12,
+              "inlier_ratio": 0.3076923076923077,
+              "hull_coverage": 0.23342160713597251,
+              "grid_coverage": 0.375,
+              "reprojection_mean_px": 1.0659685134887695,
+              "reprojection_p90_px": 1.6224801540374756,
+              "projected_area_ratio": 0.1309903186970611,
+              "edge_ratio": 2.7923076152801514,
+              "visible_fraction": 1.0,
+              "stroke_precision": 0.7918599746942219,
+              "stroke_recall": 0.7331571994715984,
+              "stroke_f1": 0.7613787585546764,
+              "exact_precision": 0.6604808097849009,
+              "exact_recall": 0.6026608794112097,
+              "local_min_agreement": 0.044642857142857144,
+              "chamfer_px": 1.7824602127075195,
+              "missing_ink_fraction": 0.3973391205887903,
+              "extra_ink_fraction": 0.33951919021509913,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 577,
+              "projected_short_side": 205.15957641601562,
+              "ink_contrast": 204.0
+            },
+            "rejection_reasons": [
+              "low_inlier_ratio",
+              "exact_precision_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ],
+            "timings_ms": {
+              "target_preparation": 234.06458300087252,
+              "descriptor_matching": 5.228707999776816,
+              "geometry_and_verification": 14.617291002650745,
+              "total": 253.91620800292003,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "low_inlier_ratio",
+              "exact_precision_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref1_similar",
+          "reference": "reference_1.png",
+          "target": "ref1_similar.png",
+          "positive": false,
+          "polygon": null,
+          "category": "similar",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "NO_MATCH",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": [
+              [
+                259.08465576171875,
+                399.0121154785156
+              ],
+              [
+                756.08740234375,
+                394.9844055175781
+              ],
+              [
+                739.688720703125,
+                598.8679809570312
+              ],
+              [
+                261.957763671875,
+                596.840576171875
+              ]
+            ],
+            "homography": [
+              [
+                0.9900880251398261,
+                0.06618077914716275,
+                259.0846546200586
+              ],
+              [
+                -0.03322074706463726,
+                1.1120035427916286,
+                399.01210334413594
+              ],
+              [
+                -6.281814425557993e-05,
+                0.0001975246652934492,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1392,
+              "matches": 93,
+              "inliers": 80,
+              "inlier_ratio": 0.8602150537634409,
+              "hull_coverage": 0.5067311158631529,
+              "grid_coverage": 0.75,
+              "reprojection_mean_px": 0.4179173409938812,
+              "reprojection_p90_px": 1.0622073411941528,
+              "projected_area_ratio": 0.12879447549033884,
+              "edge_ratio": 2.5121090412139893,
+              "visible_fraction": 1.0,
+              "stroke_precision": 0.9322729091636655,
+              "stroke_recall": 0.890545385921872,
+              "stroke_f1": 0.9109315392697476,
+              "exact_precision": 0.8514405762304922,
+              "exact_recall": 0.7981694659369692,
+              "local_min_agreement": 0.40227703984819735,
+              "chamfer_px": 0.8496251106262207,
+              "missing_ink_fraction": 0.20183053406303075,
+              "extra_ink_fraction": 0.14855942376950781,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 221,
+              "projected_short_side": 197.8493194580078,
+              "ink_contrast": 203.0
+            },
+            "rejection_reasons": [
+              "exact_precision_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch"
+            ],
+            "timings_ms": {
+              "target_preparation": 227.25791600169032,
+              "descriptor_matching": 6.177708000905113,
+              "geometry_and_verification": 9.930124997481471,
+              "total": 243.37095800001407,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "exact_precision_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref1_handwriting",
+          "reference": "reference_1.png",
+          "target": "ref1_handwriting.png",
+          "positive": false,
+          "polygon": null,
+          "category": "handwriting",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "UNCERTAIN",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": null,
+            "homography": null,
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1521,
+              "matches": 5
+            },
+            "rejection_reasons": [
+              "homography_failed"
+            ],
+            "timings_ms": {
+              "target_preparation": 219.78033399864216,
+              "descriptor_matching": 6.789582999772392,
+              "geometry_and_verification": 1.4274579989432823,
+              "total": 228.01199999958044,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "homography_failed"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref1_no_signature",
+          "reference": "reference_1.png",
+          "target": "ref1_no_signature.png",
+          "positive": false,
+          "polygon": null,
+          "category": "no_signature",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "UNCERTAIN",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": null,
+            "homography": null,
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1197,
+              "matches": 4
+            },
+            "rejection_reasons": [
+              "homography_failed"
+            ],
+            "timings_ms": {
+              "target_preparation": 285.5703330023971,
+              "descriptor_matching": 4.658624999137828,
+              "geometry_and_verification": 0.08029099990380928,
+              "total": 290.31475000010687,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "homography_failed"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref1_partial",
+          "reference": "reference_1.png",
+          "target": "ref1_partial.png",
+          "positive": false,
+          "polygon": null,
+          "category": "partial",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "NO_MATCH",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": [
+              [
+                259.96551513671875,
+                399.99261474609375
+              ],
+              [
+                739.2015991210938,
+                399.9906921386719
+              ],
+              [
+                739.0135498046875,
+                599.01904296875
+              ],
+              [
+                260.03533935546875,
+                598.9522705078125
+              ]
+            ],
+            "homography": [
+              [
+                0.9999596527336345,
+                0.0010543117478109632,
+                259.9655045237713
+              ],
+              [
+                -0.00029255427265349103,
+                1.0014173486524105,
+                399.99260366899665
+              ],
+              [
+                -7.213652141237691e-07,
+                2.7049114885889936e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1283,
+              "matches": 67,
+              "inliers": 67,
+              "inlier_ratio": 1.0,
+              "hull_coverage": 0.26622473225048116,
+              "grid_coverage": 0.5,
+              "reprojection_mean_px": 0.029816878959536552,
+              "reprojection_p90_px": 0.0721869096159935,
+              "projected_area_ratio": 0.12544664624877347,
+              "edge_ratio": 2.408709764480591,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 0.4085676542743914,
+              "stroke_f1": 0.580117899249732,
+              "exact_precision": 1.0,
+              "exact_recall": 0.406680505755803,
+              "local_min_agreement": 0.0,
+              "chamfer_px": 64.79361724853516,
+              "missing_ink_fraction": 0.593319494244197,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 198.9596710205078,
+              "ink_contrast": 204.0
+            },
+            "rejection_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ],
+            "timings_ms": {
+              "target_preparation": 279.08587500132853,
+              "descriptor_matching": 7.414083000185201,
+              "geometry_and_verification": 11.451833001046907,
+              "total": 297.9572910007846,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref1_partial_distributed",
+          "reference": "reference_1.png",
+          "target": "ref1_partial_distributed.png",
+          "positive": false,
+          "polygon": null,
+          "category": "partial_distributed",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "NO_MATCH",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": [
+              [
+                259.9889831542969,
+                400.01397705078125
+              ],
+              [
+                738.9942626953125,
+                400.0259704589844
+              ],
+              [
+                739.0264892578125,
+                599.0130004882812
+              ],
+              [
+                260.0104064941406,
+                598.9757690429688
+              ]
+            ],
+            "homography": [
+              [
+                0.999815162398217,
+                7.808096880471363e-05,
+                259.9889798566579
+              ],
+              [
+                -8.099954976098717e-05,
+                0.9997397392121724,
+                400.0139811169923
+              ],
+              [
+                -2.6501657004538236e-07,
+                -1.1371256867566418e-07,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 215,
+              "target_keypoints": 1269,
+              "matches": 57,
+              "inliers": 55,
+              "inlier_ratio": 0.9649122807017544,
+              "hull_coverage": 0.701630296227796,
+              "grid_coverage": 0.4375,
+              "reprojection_mean_px": 0.03747611865401268,
+              "reprojection_p90_px": 0.08411252498626709,
+              "projected_area_ratio": 0.12540903617094062,
+              "edge_ratio": 2.407578229904175,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 0.355538780902057,
+              "stroke_f1": 0.5245719058889043,
+              "exact_precision": 1.0,
+              "exact_recall": 0.3504434799018683,
+              "local_min_agreement": 0.0,
+              "chamfer_px": 45.392250061035156,
+              "missing_ink_fraction": 0.6495565200981317,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 198.9617919921875,
+              "ink_contrast": 204.0
+            },
+            "rejection_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ],
+            "timings_ms": {
+              "target_preparation": 209.88500000021304,
+              "descriptor_matching": 3.8296249986160547,
+              "geometry_and_verification": 8.777333001489751,
+              "total": 222.49679200103856,
+              "reference_preparation": 23.008791999018285,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref2_identity",
+          "reference": "reference_2.png",
+          "target": "ref2_identity.png",
+          "positive": true,
+          "polygon": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              479.0,
+              0.0
+            ],
+            [
+              479.0,
+              199.0
+            ],
+            [
+              0.0,
+              199.0
+            ]
+          ],
+          "category": "identity",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                2.3197879706580993e-13,
+                5.002159846273849e-15
+              ],
+              [
+                479.0,
+                -1.6472654607003166e-14
+              ],
+              [
+                479.0,
+                199.0
+              ],
+              [
+                1.1145517017988049e-13,
+                199.0
+              ]
+            ],
+            "bbox_xyxy": [
+              1.1145517017988049e-13,
+              -1.6472654607003166e-14,
+              479.0,
+              199.0
+            ],
+            "candidate_polygon": [
+              [
+                2.3197879706580993e-13,
+                5.002159846273849e-15
+              ],
+              [
+                479.0,
+                -1.6472654607003166e-14
+              ],
+              [
+                479.0,
+                199.0
+              ],
+              [
+                1.1145517017988049e-13,
+                199.0
+              ]
+            ],
+            "homography": [
+              [
+                0.9999999999999989,
+                -6.056463489116027e-16,
+                2.3197879622501027e-13
+              ],
+              [
+                -4.483259725326421e-17,
+                0.9999999999999997,
+                5.002159766918466e-15
+              ],
+              [
+                -4.869737543825363e-19,
+                -2.1353515209228923e-18,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 196,
+              "matches": 196,
+              "inliers": 196,
+              "inlier_ratio": 1.0,
+              "hull_coverage": 0.7642911029501712,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.0,
+              "reprojection_p90_px": 0.0,
+              "projected_area_ratio": 0.992927083333333,
+              "edge_ratio": 2.4070351123809814,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.0,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 199.0,
+              "ink_contrast": 210.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 18.83987499968498,
+              "descriptor_matching": 0.6318750020000152,
+              "geometry_and_verification": 10.546374996920349,
+              "total": 30.02112499962095,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9999999999999997
+        },
+        {
+          "id": "ref2_scale_small",
+          "reference": "reference_2.png",
+          "target": "ref2_scale_small.png",
+          "positive": true,
+          "polygon": [
+            [
+              360.8,
+              442.0
+            ],
+            [
+              638.62,
+              442.0
+            ],
+            [
+              638.62,
+              557.42
+            ],
+            [
+              360.8,
+              557.42
+            ]
+          ],
+          "category": "scale_small",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                361.0034484863281,
+                442.3454284667969
+              ],
+              [
+                638.8369140625,
+                442.24725341796875
+              ],
+              [
+                638.7769165039062,
+                557.4132080078125
+              ],
+              [
+                360.93731689453125,
+                557.3688354492188
+              ]
+            ],
+            "bbox_xyxy": [
+              360.93731689453125,
+              442.24725341796875,
+              638.8369140625,
+              557.4132080078125
+            ],
+            "candidate_polygon": [
+              [
+                361.0034484863281,
+                442.3454284667969
+              ],
+              [
+                638.8369140625,
+                442.24725341796875
+              ],
+              [
+                638.7769165039062,
+                557.4132080078125
+              ],
+              [
+                360.93731689453125,
+                557.3688354492188
+              ]
+            ],
+            "homography": [
+              [
+                0.5783771246653969,
+                -0.00037305662015943566,
+                361.0034551323479
+              ],
+              [
+                -0.0013478985565912294,
+                0.5779440811203211,
+                442.3454394438762
+              ],
+              [
+                -2.584324461822953e-06,
+                -1.1289229908107057e-07,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1305,
+              "matches": 60,
+              "inliers": 50,
+              "inlier_ratio": 0.8333333333333334,
+              "hull_coverage": 0.5199511085735223,
+              "grid_coverage": 0.8125,
+              "reprojection_mean_px": 0.1568509340286255,
+              "reprojection_p90_px": 0.2727033495903015,
+              "projected_area_ratio": 0.042075664911810064,
+              "edge_ratio": 2.4155044555664062,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.14930523931980133,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 115.02342224121094,
+              "ink_contrast": 166.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 243.59499999991385,
+              "descriptor_matching": 4.754416997457156,
+              "geometry_and_verification": 11.3987909971911,
+              "total": 259.75341699813725,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9959009336160143
+        },
+        {
+          "id": "ref2_scale_large",
+          "reference": "reference_2.png",
+          "target": "ref2_scale_large.png",
+          "positive": true,
+          "polygon": [
+            [
+              176.0,
+              365.0
+            ],
+            [
+              822.6500000000001,
+              365.0
+            ],
+            [
+              822.6500000000001,
+              633.65
+            ],
+            [
+              176.0,
+              633.65
+            ]
+          ],
+          "category": "scale_large",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                176.18826293945312,
+                365.32965087890625
+              ],
+              [
+                822.2376098632812,
+                365.18328857421875
+              ],
+              [
+                822.8878173828125,
+                633.5275268554688
+              ],
+              [
+                176.00045776367188,
+                633.4451904296875
+              ]
+            ],
+            "bbox_xyxy": [
+              176.00045776367188,
+              365.18328857421875,
+              822.8878173828125,
+              633.5275268554688
+            ],
+            "candidate_polygon": [
+              [
+                176.18826293945312,
+                365.32965087890625
+              ],
+              [
+                822.2376098632812,
+                365.18328857421875
+              ],
+              [
+                822.8878173828125,
+                633.5275268554688
+              ],
+              [
+                176.00045776367188,
+                633.4451904296875
+              ]
+            ],
+            "homography": [
+              [
+                1.3472838622511119,
+                -0.00208860768510113,
+                176.18825696947223
+              ],
+              [
+                -0.0009549237784989003,
+                1.343193611798407,
+                365.32964099465767
+              ],
+              [
+                -1.7782982965672613e-06,
+                -6.505199746291736e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1504,
+              "matches": 96,
+              "inliers": 94,
+              "inlier_ratio": 0.9791666666666666,
+              "hull_coverage": 0.7332306072765677,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.3979256749153137,
+              "reprojection_p90_px": 0.7551370859146118,
+              "projected_area_ratio": 0.22816071314099856,
+              "edge_ratio": 2.412717819213867,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.04338906705379486,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 268.1156311035156,
+              "ink_contrast": 196.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 255.36295800338848,
+              "descriptor_matching": 6.4570409995212685,
+              "geometry_and_verification": 12.278834001335781,
+              "total": 274.1042080015177,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9980214634503393
+        },
+        {
+          "id": "ref2_rotation",
+          "reference": "reference_2.png",
+          "target": "ref2_rotation.png",
+          "positive": true,
+          "polygon": [
+            [
+              241.14542143526842,
+              524.378415782721
+            ],
+            [
+              664.0773184146944,
+              299.5015372082794
+            ],
+            [
+              757.5021594090867,
+              475.2081081872059
+            ],
+            [
+              334.5702624296607,
+              700.0849867616475
+            ]
+          ],
+          "category": "rotation",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                241.36761474609375,
+                524.6815795898438
+              ],
+              [
+                664.1090087890625,
+                299.7420349121094
+              ],
+              [
+                757.6024780273438,
+                475.2744445800781
+              ],
+              [
+                334.68505859375,
+                699.8916015625
+              ]
+            ],
+            "bbox_xyxy": [
+              241.36761474609375,
+              299.7420349121094,
+              757.6024780273438,
+              699.8916015625
+            ],
+            "candidate_polygon": [
+              [
+                241.36761474609375,
+                524.6815795898438
+              ],
+              [
+                664.1090087890625,
+                299.7420349121094
+              ],
+              [
+                757.6024780273438,
+                475.2744445800781
+              ],
+              [
+                334.68505859375,
+                699.8916015625
+              ]
+            ],
+            "homography": [
+              [
+                0.8799893127779715,
+                0.4689184669417683,
+                241.36762230679648
+              ],
+              [
+                -0.47075813214847007,
+                0.8804243716949318,
+                524.6815961941428
+              ],
+              [
+                -3.855672403677108e-06,
+                -3.9830400895289653e-08,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1546,
+              "matches": 112,
+              "inliers": 103,
+              "inlier_ratio": 0.9196428571428571,
+              "hull_coverage": 0.6395960969455162,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.2590406537055969,
+              "reprojection_p90_px": 0.5145003795623779,
+              "projected_area_ratio": 0.12519425213754323,
+              "edge_ratio": 2.4122836589813232,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.07145016640424728,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 36,
+              "projected_short_side": 198.51119995117188,
+              "ink_contrast": 190.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 226.10904199973447,
+              "descriptor_matching": 7.3990409982798155,
+              "geometry_and_verification": 10.566124998149462,
+              "total": 244.07991699990816,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9978812241050181
+        },
+        {
+          "id": "ref2_perspective",
+          "reference": "reference_2.png",
+          "target": "ref2_perspective.png",
+          "positive": true,
+          "polygon": [
+            [
+              245.0,
+              380.0
+            ],
+            [
+              755.0,
+              435.0
+            ],
+            [
+              695.0,
+              625.0
+            ],
+            [
+              295.0,
+              580.0
+            ]
+          ],
+          "category": "perspective",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                244.2622833251953,
+                379.7608642578125
+              ],
+              [
+                755.344970703125,
+                434.57904052734375
+              ],
+              [
+                694.8768920898438,
+                624.751708984375
+              ],
+              [
+                295.3507385253906,
+                580.109375
+              ]
+            ],
+            "bbox_xyxy": [
+              244.2622833251953,
+              379.7608642578125,
+              755.344970703125,
+              624.751708984375
+            ],
+            "candidate_polygon": [
+              [
+                244.2622833251953,
+                379.7608642578125
+              ],
+              [
+                755.344970703125,
+                434.57904052734375
+              ],
+              [
+                694.8768920898438,
+                624.751708984375
+              ],
+              [
+                295.3507385253906,
+                580.109375
+              ]
+            ],
+            "homography": [
+              [
+                1.0486469339918179,
+                0.6685289856573576,
+                244.26228547732183
+              ],
+              [
+                0.1038960730664373,
+                1.815614322810192,
+                379.76087302893137
+              ],
+              [
+                -2.4269125391932803e-05,
+                0.0013942852049605734,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1431,
+              "matches": 80,
+              "inliers": 70,
+              "inlier_ratio": 0.875,
+              "hull_coverage": 0.5998148100362614,
+              "grid_coverage": 0.9375,
+              "reprojection_mean_px": 0.25392821431159973,
+              "reprojection_p90_px": 0.4266858398914337,
+              "projected_area_ratio": 0.11728451989628558,
+              "edge_ratio": 2.5758073329925537,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.06448065489530563,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 199.55458068847656,
+              "ink_contrast": 187.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 235.6625829997938,
+              "descriptor_matching": 5.865041999641107,
+              "geometry_and_verification": 10.590124998998363,
+              "total": 252.12312499934342,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9969391516437203
+        },
+        {
+          "id": "ref2_blur",
+          "reference": "reference_2.png",
+          "target": "ref2_blur.png",
+          "positive": true,
+          "polygon": [
+            [
+              260.0,
+              400.0
+            ],
+            [
+              739.0,
+              400.0
+            ],
+            [
+              739.0,
+              599.0
+            ],
+            [
+              260.0,
+              599.0
+            ]
+          ],
+          "category": "blur",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                260.77960205078125,
+                401.2674560546875
+              ],
+              [
+                739.1017456054688,
+                400.5858154296875
+              ],
+              [
+                738.7127075195312,
+                597.9279174804688
+              ],
+              [
+                259.7930603027344,
+                598.39453125
+              ]
+            ],
+            "bbox_xyxy": [
+              259.7930603027344,
+              400.5858154296875,
+              739.1017456054688,
+              598.39453125
+            ],
+            "candidate_polygon": [
+              [
+                260.77960205078125,
+                401.2674560546875
+              ],
+              [
+                739.1017456054688,
+                400.5858154296875
+              ],
+              [
+                738.7127075195312,
+                597.9279174804688
+              ],
+              [
+                259.7930603027344,
+                598.39453125
+              ]
+            ],
+            "homography": [
+              [
+                0.9968986563756632,
+                -0.006587314706819667,
+                260.7795929677571
+              ],
+              [
+                -0.002336985722858846,
+                0.9868339844887299,
+                401.2674632649635
+              ],
+              [
+                -2.281473532007747e-06,
+                -6.273745213962713e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1808,
+              "matches": 50,
+              "inliers": 35,
+              "inlier_ratio": 0.7,
+              "hull_coverage": 0.26358089979921806,
+              "grid_coverage": 0.625,
+              "reprojection_mean_px": 0.3805712163448334,
+              "reprojection_p90_px": 0.8149621486663818,
+              "projected_area_ratio": 0.12421079016961034,
+              "edge_ratio": 2.4294679164886475,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 0.9882044560943644,
+              "exact_recall": 1.0,
+              "local_min_agreement": 0.9479166666666666,
+              "chamfer_px": 0.3215959668159485,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.011795543905635641,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 197.12953186035156,
+              "ink_contrast": 128.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 351.2407499983965,
+              "descriptor_matching": 7.267791999765905,
+              "geometry_and_verification": 11.048291002225596,
+              "total": 369.5631249975122,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9901958658632866
+        },
+        {
+          "id": "ref2_jpeg",
+          "reference": "reference_2.png",
+          "target": "ref2_jpeg.png",
+          "positive": true,
+          "polygon": [
+            [
+              260.0,
+              400.0
+            ],
+            [
+              739.0,
+              400.0
+            ],
+            [
+              739.0,
+              599.0
+            ],
+            [
+              260.0,
+              599.0
+            ]
+          ],
+          "category": "jpeg",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                259.9675598144531,
+                400.019775390625
+              ],
+              [
+                738.9187622070312,
+                400.06500244140625
+              ],
+              [
+                738.9706420898438,
+                598.8699340820312
+              ],
+              [
+                259.81494140625,
+                598.9775390625
+              ]
+            ],
+            "bbox_xyxy": [
+              259.81494140625,
+              400.019775390625,
+              738.9706420898438,
+              598.9775390625
+            ],
+            "candidate_polygon": [
+              [
+                259.9675598144531,
+                400.019775390625
+              ],
+              [
+                738.9187622070312,
+                400.06500244140625
+              ],
+              [
+                738.9706420898438,
+                598.8699340820312
+              ],
+              [
+                259.81494140625,
+                598.9775390625
+              ]
+            ],
+            "homography": [
+              [
+                1.0010837494198686,
+                -0.001324165862973575,
+                259.9675667286747
+              ],
+              [
+                0.0007363501620828594,
+                0.9985030349577448,
+                400.01976524108443
+              ],
+              [
+                1.6045150606958471e-06,
+                -2.1448508590865114e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1756,
+              "matches": 116,
+              "inliers": 108,
+              "inlier_ratio": 0.9310344827586207,
+              "hull_coverage": 0.7304397320689325,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.14032384753227234,
+              "reprojection_p90_px": 0.37282824516296387,
+              "projected_area_ratio": 0.12536157167145712,
+              "edge_ratio": 2.41018009185791,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.023000633344054222,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 198.80494689941406,
+              "ink_contrast": 205.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 221.48387500055833,
+              "descriptor_matching": 6.284375001996523,
+              "geometry_and_verification": 9.804041997995228,
+              "total": 237.5812499994936,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.999061504947967
+        },
+        {
+          "id": "ref2_document",
+          "reference": "reference_2.png",
+          "target": "ref2_document.png",
+          "positive": true,
+          "polygon": [
+            [
+              260.0,
+              400.0
+            ],
+            [
+              739.0,
+              400.0
+            ],
+            [
+              739.0,
+              599.0
+            ],
+            [
+              260.0,
+              599.0
+            ]
+          ],
+          "category": "document",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "MATCH",
+            "backend": "sift",
+            "matched": true,
+            "polygon": [
+              [
+                260.03228759765625,
+                399.9771423339844
+              ],
+              [
+                738.9719848632812,
+                400.0790710449219
+              ],
+              [
+                739.0975341796875,
+                599.0587768554688
+              ],
+              [
+                259.943115234375,
+                598.9216918945312
+              ]
+            ],
+            "bbox_xyxy": [
+              259.943115234375,
+              399.9771423339844,
+              739.0975341796875,
+              599.0587768554688
+            ],
+            "candidate_polygon": [
+              [
+                260.03228759765625,
+                399.9771423339844
+              ],
+              [
+                738.9719848632812,
+                400.0790710449219
+              ],
+              [
+                739.0975341796875,
+                599.0587768554688
+              ],
+              [
+                259.943115234375,
+                598.9216918945312
+              ]
+            ],
+            "homography": [
+              [
+                0.9996020607086396,
+                -0.0010335476869533715,
+                260.03229789292357
+              ],
+              [
+                6.551448512164724e-05,
+                0.9983726287307608,
+                399.9771497251483
+              ],
+              [
+                -3.681470483938621e-07,
+                -2.251733566171388e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1450,
+              "matches": 141,
+              "inliers": 139,
+              "inlier_ratio": 0.9858156028368794,
+              "hull_coverage": 0.6854762837256865,
+              "grid_coverage": 1.0,
+              "reprojection_mean_px": 0.10373037308454514,
+              "reprojection_p90_px": 0.17406271398067474,
+              "projected_area_ratio": 0.12541081548489288,
+              "edge_ratio": 2.408482074737549,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 1.0,
+              "stroke_f1": 1.0,
+              "exact_precision": 1.0,
+              "exact_recall": 1.0,
+              "local_min_agreement": 1.0,
+              "chamfer_px": 0.00436727749183774,
+              "missing_ink_fraction": 0.0,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 443,
+              "projected_short_side": 198.94456481933594,
+              "ink_contrast": 205.0
+            },
+            "rejection_reasons": [],
+            "timings_ms": {
+              "target_preparation": 226.78895799981547,
+              "descriptor_matching": 5.92049999977462,
+              "geometry_and_verification": 11.261957999522565,
+              "total": 243.97633300031885,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "geometry_and_full_stroke_agreement"
+            ]
+          },
+          "iou": 0.9995217601877832
+        },
+        {
+          "id": "ref2_different",
+          "reference": "reference_2.png",
+          "target": "ref2_different.png",
+          "positive": false,
+          "polygon": null,
+          "category": "different",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "UNCERTAIN",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": null,
+            "homography": [
+              [
+                4.95589581500556,
+                -4.25413321454667,
+                81.386836220589
+              ],
+              [
+                3.5749706958801153,
+                -2.7414719950766333,
+                255.3614971040212
+              ],
+              [
+                0.006535042292499709,
+                -0.008717780791025368,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1355,
+              "matches": 38,
+              "inliers": 12,
+              "inlier_ratio": 0.3157894736842105,
+              "hull_coverage": 0.2312192554325107,
+              "grid_coverage": 0.25,
+              "reprojection_mean_px": 1.1326203346252441,
+              "reprojection_p90_px": 1.339861273765564
+            },
+            "rejection_reasons": [
+              "low_inlier_ratio",
+              "invalid_projection"
+            ],
+            "timings_ms": {
+              "target_preparation": 241.8854999996256,
+              "descriptor_matching": 5.863957998371916,
+              "geometry_and_verification": 6.532542000059038,
+              "total": 254.28824999835342,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "low_inlier_ratio",
+              "invalid_projection"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref2_similar",
+          "reference": "reference_2.png",
+          "target": "ref2_similar.png",
+          "positive": false,
+          "polygon": null,
+          "category": "similar",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "NO_MATCH",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": [
+              [
+                259.819091796875,
+                399.8852233886719
+              ],
+              [
+                739.7843017578125,
+                399.9065856933594
+              ],
+              [
+                738.7583618164062,
+                598.8367309570312
+              ],
+              [
+                260.00250244140625,
+                598.8991088867188
+              ]
+            ],
+            "homography": [
+              [
+                1.0026666922925966,
+                0.004223052136074707,
+                259.8190953332506
+              ],
+              [
+                0.00039688398850373443,
+                1.0076744932924788,
+                399.8852122895933
+              ],
+              [
+                8.809374285226654e-07,
+                1.2697551036637148e-05,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1381,
+              "matches": 70,
+              "inliers": 63,
+              "inlier_ratio": 0.9,
+              "hull_coverage": 0.542963393474979,
+              "grid_coverage": 0.6875,
+              "reprojection_mean_px": 0.13202081620693207,
+              "reprojection_p90_px": 0.3027903735637665,
+              "projected_area_ratio": 0.12549910926015215,
+              "edge_ratio": 2.4127004146575928,
+              "visible_fraction": 1.0,
+              "stroke_precision": 0.9087807959570436,
+              "stroke_recall": 0.8175330208777163,
+              "stroke_f1": 0.8607453664440342,
+              "exact_precision": 0.8248894504106128,
+              "exact_recall": 0.7136770345121431,
+              "local_min_agreement": 0.18592964824120603,
+              "chamfer_px": 1.3457809686660767,
+              "missing_ink_fraction": 0.28632296548785685,
+              "extra_ink_fraction": 0.1751105495893872,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 140,
+              "projected_short_side": 198.9327850341797,
+              "ink_contrast": 199.0
+            },
+            "rejection_reasons": [
+              "exact_precision_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ],
+            "timings_ms": {
+              "target_preparation": 197.7293340023607,
+              "descriptor_matching": 6.28304199926788,
+              "geometry_and_verification": 9.494333000475308,
+              "total": 213.51241700176615,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "exact_precision_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref2_handwriting",
+          "reference": "reference_2.png",
+          "target": "ref2_handwriting.png",
+          "positive": false,
+          "polygon": null,
+          "category": "handwriting",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "UNCERTAIN",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": null,
+            "homography": null,
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1509,
+              "matches": 7
+            },
+            "rejection_reasons": [
+              "homography_failed"
+            ],
+            "timings_ms": {
+              "target_preparation": 249.77983400094672,
+              "descriptor_matching": 7.209417002741247,
+              "geometry_and_verification": 0.8653330005472526,
+              "total": 257.8624169982504,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "homography_failed"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref2_no_signature",
+          "reference": "reference_2.png",
+          "target": "ref2_no_signature.png",
+          "positive": false,
+          "polygon": null,
+          "category": "no_signature",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "UNCERTAIN",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": null,
+            "homography": null,
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1197,
+              "matches": 2
+            },
+            "rejection_reasons": [
+              "insufficient_matches"
+            ],
+            "timings_ms": {
+              "target_preparation": 223.42345799916075,
+              "descriptor_matching": 7.226666999486042,
+              "geometry_and_verification": 0.019750001229112968,
+              "total": 230.67695799909416,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "insufficient_matches"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref2_partial",
+          "reference": "reference_2.png",
+          "target": "ref2_partial.png",
+          "positive": false,
+          "polygon": null,
+          "category": "partial",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "NO_MATCH",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": [
+              [
+                260.0006408691406,
+                399.9825134277344
+              ],
+              [
+                738.9214477539062,
+                400.01904296875
+              ],
+              [
+                739.1429443359375,
+                599.0828247070312
+              ],
+              [
+                259.99420166015625,
+                599.0471801757812
+              ]
+            ],
+            "homography": [
+              [
+                0.9998417018410716,
+                -0.000653955813314352,
+                260.0006485501084
+              ],
+              [
+                8.010274254828494e-05,
+                0.99889294390603,
+                399.9825072666513
+              ],
+              [
+                9.538076987739966e-09,
+                -2.3907507645350137e-06,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1265,
+              "matches": 54,
+              "inliers": 53,
+              "inlier_ratio": 0.9814814814814815,
+              "hull_coverage": 0.2718756871005827,
+              "grid_coverage": 0.5,
+              "reprojection_mean_px": 0.02071237750351429,
+              "reprojection_p90_px": 0.0552813783288002,
+              "projected_area_ratio": 0.12547194992992414,
+              "edge_ratio": 2.4070096015930176,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 0.36770345121431613,
+              "stroke_f1": 0.5376947040498442,
+              "exact_precision": 1.0,
+              "exact_recall": 0.36589262888794205,
+              "local_min_agreement": 0.0,
+              "chamfer_px": 69.24535369873047,
+              "missing_ink_fraction": 0.634107371112058,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 199.0639190673828,
+              "ink_contrast": 230.0
+            },
+            "rejection_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ],
+            "timings_ms": {
+              "target_preparation": 222.91000000041095,
+              "descriptor_matching": 5.2266250022512395,
+              "geometry_and_verification": 8.733834001759533,
+              "total": 236.87558300298406,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ]
+          },
+          "iou": 0.0
+        },
+        {
+          "id": "ref2_partial_distributed",
+          "reference": "reference_2.png",
+          "target": "ref2_partial_distributed.png",
+          "positive": false,
+          "polygon": null,
+          "category": "partial_distributed",
+          "source": "synthetic",
+          "split": "evaluation",
+          "result": {
+            "schema_version": 2,
+            "decision": "NO_MATCH",
+            "backend": "sift",
+            "matched": false,
+            "polygon": null,
+            "bbox_xyxy": null,
+            "candidate_polygon": [
+              [
+                260.00091552734375,
+                399.96636962890625
+              ],
+              [
+                739.0015869140625,
+                399.9529724121094
+              ],
+              [
+                739.017578125,
+                599.0584106445312
+              ],
+              [
+                260.0176086425781,
+                599.0297241210938
+              ]
+            ],
+            "homography": [
+              [
+                0.9996749402852626,
+                8.595827482873391e-05,
+                260.0009124005646
+              ],
+              [
+                -0.00020469784011095402,
+                1.0003228930210353,
+                399.9663718812324
+              ],
+              [
+                -4.418397452804138e-07,
+                7.802743013896904e-09,
+                1.0
+              ]
+            ],
+            "metrics": {
+              "reference_keypoints": 196,
+              "target_keypoints": 1256,
+              "matches": 43,
+              "inliers": 39,
+              "inlier_ratio": 0.9069767441860465,
+              "hull_coverage": 0.7286486289384674,
+              "grid_coverage": 0.4375,
+              "reprojection_mean_px": 0.017020486295223236,
+              "reprojection_p90_px": 0.038452401757240295,
+              "projected_area_ratio": 0.12547564411333786,
+              "edge_ratio": 2.4062724113464355,
+              "visible_fraction": 1.0,
+              "stroke_precision": 1.0,
+              "stroke_recall": 0.33574776310183213,
+              "stroke_f1": 0.5027113237639553,
+              "exact_precision": 1.0,
+              "exact_recall": 0.3311674478057094,
+              "local_min_agreement": 0.0,
+              "chamfer_px": 48.0794677734375,
+              "missing_ink_fraction": 0.6688325521942906,
+              "extra_ink_fraction": 0.0,
+              "alignment_valid_fraction": 1.0,
+              "background_ink_pixels_removed": 0,
+              "projected_short_side": 199.0633544921875,
+              "ink_contrast": 222.0
+            },
+            "rejection_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ],
+            "timings_ms": {
+              "target_preparation": 287.55454199927044,
+              "descriptor_matching": 5.4742079992138315,
+              "geometry_and_verification": 10.852332998183556,
+              "total": 303.8879169980646,
+              "reference_preparation": 21.008540999901015,
+              "backend_initialization": 0.018917002307716757
+            },
+            "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+            "decision_reasons": [
+              "stroke_recall_too_low",
+              "stroke_f1_too_low",
+              "exact_recall_too_low",
+              "local_stroke_mismatch",
+              "chamfer_too_high"
+            ]
+          },
+          "iou": 0.0
+        }
+      ]
+    }
+  }
+}

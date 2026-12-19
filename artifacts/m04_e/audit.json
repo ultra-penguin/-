@@ -1,0 +1,78 @@
+{
+  "base_commit": "2d2ffff5e8c3a1abbfd379ec7449ac0857e5c17e",
+  "source_files_verified": 3600,
+  "archives_verified": 2,
+  "decoded_pixel_hash_policy": "SHA-256(grayscale pixels + encoded shape), as in M04-D",
+  "new_source": {
+    "images": 552,
+    "writers": 20,
+    "splits": {
+      "train": {
+        "images": 335,
+        "writers": 12
+      },
+      "validation": {
+        "images": 187,
+        "writers": 7
+      },
+      "test": {
+        "images": 30,
+        "writers": 1
+      }
+    },
+    "review_status": {
+      "proxy_writer_label": 552
+    }
+  },
+  "retained_existing": {
+    "images": 2524,
+    "splits": {
+      "train": {
+        "images": 1463,
+        "writers": 54
+      },
+      "validation": {
+        "images": 571,
+        "writers": 21
+      },
+      "test": {
+        "images": 490,
+        "writers": 17
+      }
+    }
+  },
+  "previously_selected_training_images": 1463,
+  "old_new_retained_pixel_overlap": 0,
+  "cross_split_overlap": {
+    "writer_id": 0,
+    "source_id": 0,
+    "sha256": 0,
+    "pixel_sha256": 0
+  },
+  "excluded": {
+    "candidate_crops": 1824,
+    "unreviewed_shape_pairs": 65
+  },
+  "verified_new_shape_label_images": 0,
+  "new_preprocessing_usable_images": 552,
+  "collection_review_status": {},
+  "source_label_usable_for": "Writer-disjoint grouping, provenance; same-image augmentation positives with quality checks.",
+  "not_established": "Cross-image same-shape positives, verified shape hard negatives, shape evaluation truth.",
+  "training_gate": {
+    "ready": false,
+    "reasons": [
+      "New writer labels are verified, but no reviewed cross-image shape labels exist.",
+      "No verified shape hard negatives outside the excluded 65-pair queue were found.",
+      "No reviewed shape pair ground truth is supplied for validation and independent evaluation."
+    ],
+    "actual_photos_required_for_this_gate": false
+  },
+  "training_runs": 0,
+  "new_evaluation_runs": 0,
+  "limitations": [
+    "Publisher checksums unavailable; archives checked against locally pinned M04-D hashes.",
+    "Grayscale hash preserves M04-D policy; no perceptual near-duplicate certification.",
+    "Public writer-directory labels do not independently authenticate identity or shape.",
+    "New independent-test allocation contains only one writer; robust new-writer FPR coverage is limited."
+  ]
+}

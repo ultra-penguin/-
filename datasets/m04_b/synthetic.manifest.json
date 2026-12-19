@@ -1,0 +1,2033 @@
+{
+  "schema_version": "m04-b-evaluation/1",
+  "iou_threshold": 0.5,
+  "actual_photo_count": 0,
+  "scope": "Synthetic document layouts of real scans; same-label rewritten samples are a shape proxy, not identity ground truth.",
+  "attribution": {
+    "dataset": "Offline Handwriting Signature",
+    "doi": "10.17632/ghvhwcpkbg.1",
+    "license": "CC BY 4.0",
+    "authors": [
+      "jafar majidpour",
+      "Fatih \u00d6zyurt",
+      "mohammed Hussein Abdalla",
+      "Tarik A. Rashid"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "26-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/26-reference.png",
+      "target": "data/m04_b/26-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            148,
+            241,
+            292,
+            108
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            868,
+            622,
+            355,
+            131
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            147,
+            698,
+            306,
+            94
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(26)/1.png",
+          "sha256": "82acd46ff4cf37686d885114ff5a9d6e4c41141115d55ee5df9379af77e6ba13"
+        },
+        {
+          "path": "data/m04_a/source/a_(26)/1.png",
+          "sha256": "82acd46ff4cf37686d885114ff5a9d6e4c41141115d55ee5df9379af77e6ba13"
+        },
+        {
+          "path": "data/m04_a/source/a_(87)/1.png",
+          "sha256": "c5f494a132fed3b5f0c62b9ea3c4064c6e1958e305c80d334d56b067faf390f2"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(26)/1.png",
+        "sha256": "82acd46ff4cf37686d885114ff5a9d6e4c41141115d55ee5df9379af77e6ba13"
+      }
+    },
+    {
+      "id": "26-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/26-reference.png",
+      "target": "data/m04_b/26-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            137,
+            242,
+            305,
+            106
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            626,
+            374,
+            122
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            147,
+            698,
+            306,
+            94
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(26)/2.png",
+          "sha256": "f8e7b009d9d0d13d0f802b65ad14e2037fe04a25b8341d04b1ff4a5769121d30"
+        },
+        {
+          "path": "data/m04_a/source/a_(26)/3.png",
+          "sha256": "75e7233785098d393bdf96ab192fff2bc3d7d5a4f60779de421a8a60c709158f"
+        },
+        {
+          "path": "data/m04_a/source/a_(87)/1.png",
+          "sha256": "c5f494a132fed3b5f0c62b9ea3c4064c6e1958e305c80d334d56b067faf390f2"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(26)/1.png",
+        "sha256": "82acd46ff4cf37686d885114ff5a9d6e4c41141115d55ee5df9379af77e6ba13"
+      }
+    },
+    {
+      "id": "87-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/87-reference.png",
+      "target": "data/m04_b/87-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            137,
+            248,
+            306,
+            94
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            631,
+            374,
+            113
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            164,
+            663,
+            270,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(87)/1.png",
+          "sha256": "c5f494a132fed3b5f0c62b9ea3c4064c6e1958e305c80d334d56b067faf390f2"
+        },
+        {
+          "path": "data/m04_a/source/a_(87)/1.png",
+          "sha256": "c5f494a132fed3b5f0c62b9ea3c4064c6e1958e305c80d334d56b067faf390f2"
+        },
+        {
+          "path": "data/m04_a/source/a_(31)/1.png",
+          "sha256": "ddfb02b5f7e1b103ba2c51237f955902f4a72712e59cae04427aac6cceda3c40"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(87)/1.png",
+        "sha256": "c5f494a132fed3b5f0c62b9ea3c4064c6e1958e305c80d334d56b067faf390f2"
+      }
+    },
+    {
+      "id": "87-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/87-reference.png",
+      "target": "data/m04_b/87-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            237,
+            304,
+            112
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            620,
+            374,
+            135
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            164,
+            663,
+            270,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(87)/2.png",
+          "sha256": "913ca96eed0f58a3b6aee7ccf851827320f488e79190b274c5a3d04917981191"
+        },
+        {
+          "path": "data/m04_a/source/a_(87)/3.png",
+          "sha256": "120362d726361b8d4b783fbab7aaf7bc6b04bfd1095070486326f75287e2943d"
+        },
+        {
+          "path": "data/m04_a/source/a_(31)/1.png",
+          "sha256": "ddfb02b5f7e1b103ba2c51237f955902f4a72712e59cae04427aac6cceda3c40"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(87)/1.png",
+        "sha256": "c5f494a132fed3b5f0c62b9ea3c4064c6e1958e305c80d334d56b067faf390f2"
+      }
+    },
+    {
+      "id": "31-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/31-reference.png",
+      "target": "data/m04_b/31-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            154,
+            213,
+            270,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            874,
+            599,
+            330,
+            188
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            194,
+            663,
+            211,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(31)/1.png",
+          "sha256": "ddfb02b5f7e1b103ba2c51237f955902f4a72712e59cae04427aac6cceda3c40"
+        },
+        {
+          "path": "data/m04_a/source/a_(31)/1.png",
+          "sha256": "ddfb02b5f7e1b103ba2c51237f955902f4a72712e59cae04427aac6cceda3c40"
+        },
+        {
+          "path": "data/m04_a/source/a_(56)/1.png",
+          "sha256": "c6f58c47f1463cf5d9d1d75adba5c8a7fc7074494227228f589301163de26b82"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(31)/1.png",
+        "sha256": "ddfb02b5f7e1b103ba2c51237f955902f4a72712e59cae04427aac6cceda3c40"
+      }
+    },
+    {
+      "id": "31-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/31-reference.png",
+      "target": "data/m04_b/31-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            157,
+            213,
+            266,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            881,
+            587,
+            317,
+            201
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            194,
+            663,
+            211,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(31)/2.png",
+          "sha256": "24de4c6bce6c09755e273e7c41ce72edfa64a73d3a67a9eabac49cb687f72788"
+        },
+        {
+          "path": "data/m04_a/source/a_(31)/3.png",
+          "sha256": "84f6cee07dde775a5f69393575cf202ebb6c4984a0342dcb722c24448409b2c5"
+        },
+        {
+          "path": "data/m04_a/source/a_(56)/1.png",
+          "sha256": "c6f58c47f1463cf5d9d1d75adba5c8a7fc7074494227228f589301163de26b82"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(31)/1.png",
+        "sha256": "ddfb02b5f7e1b103ba2c51237f955902f4a72712e59cae04427aac6cceda3c40"
+      }
+    },
+    {
+      "id": "56-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/56-reference.png",
+      "target": "data/m04_b/56-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            184,
+            213,
+            211,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            911,
+            588,
+            258,
+            200
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            147,
+            668,
+            306,
+            154
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(56)/1.png",
+          "sha256": "c6f58c47f1463cf5d9d1d75adba5c8a7fc7074494227228f589301163de26b82"
+        },
+        {
+          "path": "data/m04_a/source/a_(56)/1.png",
+          "sha256": "c6f58c47f1463cf5d9d1d75adba5c8a7fc7074494227228f589301163de26b82"
+        },
+        {
+          "path": "data/m04_a/source/a_(54)/1.png",
+          "sha256": "359c890f6839e74cb8f614b528be7abcb24031e28ce2389c4b84db048b9f8db4"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(56)/1.png",
+        "sha256": "c6f58c47f1463cf5d9d1d75adba5c8a7fc7074494227228f589301163de26b82"
+      }
+    },
+    {
+      "id": "56-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/56-reference.png",
+      "target": "data/m04_b/56-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            185,
+            213,
+            208,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            889,
+            587,
+            175,
+            201
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            147,
+            668,
+            306,
+            154
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(56)/3.png",
+          "sha256": "77df5035f3a0648c2fb2449ef9f65c863e39b4f479162c1907a506818aed5662"
+        },
+        {
+          "path": "data/m04_a/source/a_(56)/4.png",
+          "sha256": "ce9ca495a054d26cdac8b3f1b51025b6f1d55bd10f526e4ddc846b01a6de5e6f"
+        },
+        {
+          "path": "data/m04_a/source/a_(54)/1.png",
+          "sha256": "359c890f6839e74cb8f614b528be7abcb24031e28ce2389c4b84db048b9f8db4"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(56)/1.png",
+        "sha256": "c6f58c47f1463cf5d9d1d75adba5c8a7fc7074494227228f589301163de26b82"
+      }
+    },
+    {
+      "id": "54-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/54-reference.png",
+      "target": "data/m04_b/54-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            137,
+            218,
+            306,
+            154
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            593,
+            374,
+            188
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            147,
+            700,
+            306,
+            89
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(54)/1.png",
+          "sha256": "359c890f6839e74cb8f614b528be7abcb24031e28ce2389c4b84db048b9f8db4"
+        },
+        {
+          "path": "data/m04_a/source/a_(54)/1.png",
+          "sha256": "359c890f6839e74cb8f614b528be7abcb24031e28ce2389c4b84db048b9f8db4"
+        },
+        {
+          "path": "data/m04_a/source/a_(38)/1.png",
+          "sha256": "598904e05ad9ad8b513cca008b9f87aac169ece754b7432be7bdb4511079dc65"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(54)/1.png",
+        "sha256": "359c890f6839e74cb8f614b528be7abcb24031e28ce2389c4b84db048b9f8db4"
+      }
+    },
+    {
+      "id": "54-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/54-reference.png",
+      "target": "data/m04_b/54-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            137,
+            224,
+            306,
+            141
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            901,
+            587,
+            278,
+            201
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            147,
+            700,
+            306,
+            89
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(54)/2.png",
+          "sha256": "84a02cab628f89cee6e204588f5a02421e8b978cc869ee6b0c4482b26e07f494"
+        },
+        {
+          "path": "data/m04_a/source/a_(54)/3.png",
+          "sha256": "d1cbfe853e922005fd38abb32cbcd54f48c1eb8d22e31955c9ecac9dce2a4eeb"
+        },
+        {
+          "path": "data/m04_a/source/a_(38)/1.png",
+          "sha256": "598904e05ad9ad8b513cca008b9f87aac169ece754b7432be7bdb4511079dc65"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(54)/1.png",
+        "sha256": "359c890f6839e74cb8f614b528be7abcb24031e28ce2389c4b84db048b9f8db4"
+      }
+    },
+    {
+      "id": "38-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/38-reference.png",
+      "target": "data/m04_b/38-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            137,
+            250,
+            306,
+            89
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            633,
+            374,
+            107
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            148,
+            663,
+            304,
+            163
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(38)/1.png",
+          "sha256": "598904e05ad9ad8b513cca008b9f87aac169ece754b7432be7bdb4511079dc65"
+        },
+        {
+          "path": "data/m04_a/source/a_(38)/1.png",
+          "sha256": "598904e05ad9ad8b513cca008b9f87aac169ece754b7432be7bdb4511079dc65"
+        },
+        {
+          "path": "data/m04_a/source/a_(43)/1.png",
+          "sha256": "70afacd39c7cda1038e2be16788dab4120d33c16ceb8b8ca1c81e47d30cd3409"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(38)/1.png",
+        "sha256": "598904e05ad9ad8b513cca008b9f87aac169ece754b7432be7bdb4511079dc65"
+      }
+    },
+    {
+      "id": "38-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/38-reference.png",
+      "target": "data/m04_b/38-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            247,
+            304,
+            95
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            647,
+            374,
+            81
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            148,
+            663,
+            304,
+            163
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(38)/2.png",
+          "sha256": "0550490d09a652345b84b08dee57f4c653dfd30c8b1c3e9c4d551b9aa3344883"
+        },
+        {
+          "path": "data/m04_a/source/a_(38)/3.png",
+          "sha256": "3b6d64b722fd5ab329fcffad4e295fb0e1498f8bb72a54948b140c4ad4208852"
+        },
+        {
+          "path": "data/m04_a/source/a_(43)/1.png",
+          "sha256": "70afacd39c7cda1038e2be16788dab4120d33c16ceb8b8ca1c81e47d30cd3409"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(38)/1.png",
+        "sha256": "598904e05ad9ad8b513cca008b9f87aac169ece754b7432be7bdb4511079dc65"
+      }
+    },
+    {
+      "id": "43-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/43-reference.png",
+      "target": "data/m04_b/43-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            213,
+            304,
+            163
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            587,
+            374,
+            196
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            193,
+            663,
+            214,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(43)/1.png",
+          "sha256": "70afacd39c7cda1038e2be16788dab4120d33c16ceb8b8ca1c81e47d30cd3409"
+        },
+        {
+          "path": "data/m04_a/source/a_(43)/1.png",
+          "sha256": "70afacd39c7cda1038e2be16788dab4120d33c16ceb8b8ca1c81e47d30cd3409"
+        },
+        {
+          "path": "data/m04_a/source/a_(98)/1.png",
+          "sha256": "6ed47afcacfa2c502def312f118f3215c7202b809053d67c42b3efd198590321"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(43)/1.png",
+        "sha256": "70afacd39c7cda1038e2be16788dab4120d33c16ceb8b8ca1c81e47d30cd3409"
+      }
+    },
+    {
+      "id": "43-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/43-reference.png",
+      "target": "data/m04_b/43-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            137,
+            222,
+            306,
+            146
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            590,
+            374,
+            194
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            193,
+            663,
+            214,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(43)/2.png",
+          "sha256": "37aa879ffe998ab6768c2dce61c78ab0483e72c6f07fca8911f0c4ad8cd1684c"
+        },
+        {
+          "path": "data/m04_a/source/a_(43)/3.png",
+          "sha256": "2b18b19ae477b93da3c6d2f09883bb85133c82cfbe572b2965b786aac25ba693"
+        },
+        {
+          "path": "data/m04_a/source/a_(98)/1.png",
+          "sha256": "6ed47afcacfa2c502def312f118f3215c7202b809053d67c42b3efd198590321"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(43)/1.png",
+        "sha256": "70afacd39c7cda1038e2be16788dab4120d33c16ceb8b8ca1c81e47d30cd3409"
+      }
+    },
+    {
+      "id": "98-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/98-reference.png",
+      "target": "data/m04_b/98-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            183,
+            213,
+            214,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            934,
+            596,
+            237,
+            192
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            186,
+            663,
+            227,
+            159
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(98)/1.png",
+          "sha256": "6ed47afcacfa2c502def312f118f3215c7202b809053d67c42b3efd198590321"
+        },
+        {
+          "path": "data/m04_a/source/a_(98)/1.png",
+          "sha256": "6ed47afcacfa2c502def312f118f3215c7202b809053d67c42b3efd198590321"
+        },
+        {
+          "path": "data/m04_a/source/a_(36)/1.png",
+          "sha256": "b4055ef41eebb01a7a938b628242f5795546733763bb4ddfce31001ab51ebaf1"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(98)/1.png",
+        "sha256": "6ed47afcacfa2c502def312f118f3215c7202b809053d67c42b3efd198590321"
+      }
+    },
+    {
+      "id": "98-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/98-reference.png",
+      "target": "data/m04_b/98-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            202,
+            213,
+            175,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            930,
+            587,
+            221,
+            201
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            186,
+            663,
+            227,
+            159
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(98)/2.png",
+          "sha256": "94d19e3b22f3bdb17f2cda5ec70e1f690da2f02c200b46a60184d551012bb3da"
+        },
+        {
+          "path": "data/m04_a/source/a_(98)/3.png",
+          "sha256": "c8413676661f9e15b1a2e161bf0fd17429a9c6e19420b62c41d0b13694deb296"
+        },
+        {
+          "path": "data/m04_a/source/a_(36)/1.png",
+          "sha256": "b4055ef41eebb01a7a938b628242f5795546733763bb4ddfce31001ab51ebaf1"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(98)/1.png",
+        "sha256": "6ed47afcacfa2c502def312f118f3215c7202b809053d67c42b3efd198590321"
+      }
+    },
+    {
+      "id": "36-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/36-reference.png",
+      "target": "data/m04_b/36-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            176,
+            213,
+            227,
+            159
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            901,
+            587,
+            277,
+            171
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            211,
+            663,
+            177,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(36)/1.png",
+          "sha256": "b4055ef41eebb01a7a938b628242f5795546733763bb4ddfce31001ab51ebaf1"
+        },
+        {
+          "path": "data/m04_a/source/a_(36)/1.png",
+          "sha256": "b4055ef41eebb01a7a938b628242f5795546733763bb4ddfce31001ab51ebaf1"
+        },
+        {
+          "path": "data/m04_a/source/a_(73)/1.png",
+          "sha256": "d07355cf5eef9d826ef0bda5290a50f62048f2d37556239706192501983a0f83"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(36)/1.png",
+        "sha256": "b4055ef41eebb01a7a938b628242f5795546733763bb4ddfce31001ab51ebaf1"
+      }
+    },
+    {
+      "id": "36-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/36-reference.png",
+      "target": "data/m04_b/36-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            150,
+            213,
+            278,
+            163
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            915,
+            587,
+            248,
+            186
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            211,
+            663,
+            177,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(36)/2.png",
+          "sha256": "8e47f3e566af906ff36faf560726119dd51da974decc2edba8383975313c0ab4"
+        },
+        {
+          "path": "data/m04_a/source/a_(36)/3.png",
+          "sha256": "c55c6fe79a336361e1645a789bf63f87a4b081e6cb42ae3a3a47f15db671be46"
+        },
+        {
+          "path": "data/m04_a/source/a_(73)/1.png",
+          "sha256": "d07355cf5eef9d826ef0bda5290a50f62048f2d37556239706192501983a0f83"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(36)/1.png",
+        "sha256": "b4055ef41eebb01a7a938b628242f5795546733763bb4ddfce31001ab51ebaf1"
+      }
+    },
+    {
+      "id": "73-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/73-reference.png",
+      "target": "data/m04_b/73-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            201,
+            213,
+            177,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            932,
+            587,
+            215,
+            200
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            147,
+            670,
+            305,
+            149
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(73)/1.png",
+          "sha256": "d07355cf5eef9d826ef0bda5290a50f62048f2d37556239706192501983a0f83"
+        },
+        {
+          "path": "data/m04_a/source/a_(73)/1.png",
+          "sha256": "d07355cf5eef9d826ef0bda5290a50f62048f2d37556239706192501983a0f83"
+        },
+        {
+          "path": "data/m04_a/source/a_(19)/1.png",
+          "sha256": "307dca8ac36de3273ce40415d2ebe87b82cecf3800e882b3a9366c439a1dc93a"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(73)/1.png",
+        "sha256": "d07355cf5eef9d826ef0bda5290a50f62048f2d37556239706192501983a0f83"
+      }
+    },
+    {
+      "id": "73-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/73-reference.png",
+      "target": "data/m04_b/73-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            212,
+            213,
+            155,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            881,
+            587,
+            316,
+            201
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            147,
+            670,
+            305,
+            149
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(73)/2.png",
+          "sha256": "61c42941ca6702e33498384ae7add6c41cb9b6b65a2b5a2fb0ee924da35af1ac"
+        },
+        {
+          "path": "data/m04_a/source/a_(73)/3.png",
+          "sha256": "d81f0a9078a82060d6b1f4ce3e4e2a1ee2227f38239271e886eadbbad9e275c2"
+        },
+        {
+          "path": "data/m04_a/source/a_(19)/1.png",
+          "sha256": "307dca8ac36de3273ce40415d2ebe87b82cecf3800e882b3a9366c439a1dc93a"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(73)/1.png",
+        "sha256": "d07355cf5eef9d826ef0bda5290a50f62048f2d37556239706192501983a0f83"
+      }
+    },
+    {
+      "id": "19-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/19-reference.png",
+      "target": "data/m04_b/19-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            137,
+            220,
+            305,
+            149
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            604,
+            368,
+            172
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            148,
+            695,
+            304,
+            100
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(19)/1.png",
+          "sha256": "307dca8ac36de3273ce40415d2ebe87b82cecf3800e882b3a9366c439a1dc93a"
+        },
+        {
+          "path": "data/m04_a/source/a_(19)/1.png",
+          "sha256": "307dca8ac36de3273ce40415d2ebe87b82cecf3800e882b3a9366c439a1dc93a"
+        },
+        {
+          "path": "data/m04_a/source/a_(66)/1.png",
+          "sha256": "08e76ee90b7b600dd6f63a3153edd76da2adecd7b9cb4bb70123781a54130e7a"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(19)/1.png",
+        "sha256": "307dca8ac36de3273ce40415d2ebe87b82cecf3800e882b3a9366c439a1dc93a"
+      }
+    },
+    {
+      "id": "19-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/19-reference.png",
+      "target": "data/m04_b/19-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            230,
+            304,
+            130
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            634,
+            374,
+            105
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            148,
+            695,
+            304,
+            100
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(19)/2.png",
+          "sha256": "5e227e066752fa4d6b507d0764a31f28b8ea89eb3d3c052573e66be33266e5f8"
+        },
+        {
+          "path": "data/m04_a/source/a_(19)/3.png",
+          "sha256": "fbc01b82550156b5b53b6513987314ea4ff789edf87f7f8b92b8ce08478fb30b"
+        },
+        {
+          "path": "data/m04_a/source/a_(66)/1.png",
+          "sha256": "08e76ee90b7b600dd6f63a3153edd76da2adecd7b9cb4bb70123781a54130e7a"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(19)/1.png",
+        "sha256": "307dca8ac36de3273ce40415d2ebe87b82cecf3800e882b3a9366c439a1dc93a"
+      }
+    },
+    {
+      "id": "66-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/66-reference.png",
+      "target": "data/m04_b/66-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            245,
+            304,
+            100
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            854,
+            628,
+            373,
+            120
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            191,
+            663,
+            225,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(66)/1.png",
+          "sha256": "08e76ee90b7b600dd6f63a3153edd76da2adecd7b9cb4bb70123781a54130e7a"
+        },
+        {
+          "path": "data/m04_a/source/a_(66)/1.png",
+          "sha256": "08e76ee90b7b600dd6f63a3153edd76da2adecd7b9cb4bb70123781a54130e7a"
+        },
+        {
+          "path": "data/m04_a/source/a_(80)/1.png",
+          "sha256": "68510931d1ef64edaf061a57e0bf825b82f49db82807b63bdfed8af58d979c49"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(66)/1.png",
+        "sha256": "08e76ee90b7b600dd6f63a3153edd76da2adecd7b9cb4bb70123781a54130e7a"
+      }
+    },
+    {
+      "id": "66-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/66-reference.png",
+      "target": "data/m04_b/66-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            241,
+            304,
+            108
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            633,
+            374,
+            109
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            191,
+            663,
+            225,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(66)/2.png",
+          "sha256": "bf9b391b37695385902c52ec9429201b7d5d01b88d728e0afb6960182fb02af5"
+        },
+        {
+          "path": "data/m04_a/source/a_(66)/3.png",
+          "sha256": "dcd27842982c0ebc501597d70920def1f79212d0bba80e5ac4959a65e0c5f05c"
+        },
+        {
+          "path": "data/m04_a/source/a_(80)/1.png",
+          "sha256": "68510931d1ef64edaf061a57e0bf825b82f49db82807b63bdfed8af58d979c49"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(66)/1.png",
+        "sha256": "08e76ee90b7b600dd6f63a3153edd76da2adecd7b9cb4bb70123781a54130e7a"
+      }
+    },
+    {
+      "id": "80-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/80-reference.png",
+      "target": "data/m04_b/80-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            181,
+            213,
+            225,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            925,
+            587,
+            257,
+            201
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            168,
+            663,
+            262,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(80)/1.png",
+          "sha256": "68510931d1ef64edaf061a57e0bf825b82f49db82807b63bdfed8af58d979c49"
+        },
+        {
+          "path": "data/m04_a/source/a_(80)/1.png",
+          "sha256": "68510931d1ef64edaf061a57e0bf825b82f49db82807b63bdfed8af58d979c49"
+        },
+        {
+          "path": "data/m04_a/source/a_(39)/1.png",
+          "sha256": "6d250de164e9794254580f1adf4ed1ce6710635434f10f69edaba7df9155bc8e"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(80)/1.png",
+        "sha256": "68510931d1ef64edaf061a57e0bf825b82f49db82807b63bdfed8af58d979c49"
+      }
+    },
+    {
+      "id": "80-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/80-reference.png",
+      "target": "data/m04_b/80-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            158,
+            213,
+            264,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            877,
+            587,
+            324,
+            201
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            168,
+            663,
+            262,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(80)/2.png",
+          "sha256": "5b08cb7c29b7332919cd0f9acdc382e27dbd2966ad170b39ad821ded75bc4975"
+        },
+        {
+          "path": "data/m04_a/source/a_(80)/3.png",
+          "sha256": "f7d69ce05989480a422c57251486d59a17fce83bc4da526d8e3c5cb0b7cb0d38"
+        },
+        {
+          "path": "data/m04_a/source/a_(39)/1.png",
+          "sha256": "6d250de164e9794254580f1adf4ed1ce6710635434f10f69edaba7df9155bc8e"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(80)/1.png",
+        "sha256": "68510931d1ef64edaf061a57e0bf825b82f49db82807b63bdfed8af58d979c49"
+      }
+    },
+    {
+      "id": "39-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/39-reference.png",
+      "target": "data/m04_b/39-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            158,
+            213,
+            262,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            879,
+            587,
+            320,
+            201
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            150,
+            663,
+            300,
+            162
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(39)/1.png",
+          "sha256": "6d250de164e9794254580f1adf4ed1ce6710635434f10f69edaba7df9155bc8e"
+        },
+        {
+          "path": "data/m04_a/source/a_(39)/1.png",
+          "sha256": "6d250de164e9794254580f1adf4ed1ce6710635434f10f69edaba7df9155bc8e"
+        },
+        {
+          "path": "data/m04_a/source/a_(35)/1.png",
+          "sha256": "c0e054c2e7e4f0521fc08f20c2484067b20822ac0a1bacf4239ad525b26e5ee1"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(39)/1.png",
+        "sha256": "6d250de164e9794254580f1adf4ed1ce6710635434f10f69edaba7df9155bc8e"
+      }
+    },
+    {
+      "id": "39-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/39-reference.png",
+      "target": "data/m04_b/39-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            170,
+            213,
+            236,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            867,
+            587,
+            346,
+            201
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            150,
+            663,
+            300,
+            162
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(39)/2.png",
+          "sha256": "bb0504d372740329d2c658f770bef0dd2c658fb9c615a3f74199e192133e2eb9"
+        },
+        {
+          "path": "data/m04_a/source/a_(39)/3.png",
+          "sha256": "2e405f666e791e49f023b906e98d1a4c6503eac28fee8d4a4501fe43eefd7ef8"
+        },
+        {
+          "path": "data/m04_a/source/a_(35)/1.png",
+          "sha256": "c0e054c2e7e4f0521fc08f20c2484067b20822ac0a1bacf4239ad525b26e5ee1"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(39)/1.png",
+        "sha256": "6d250de164e9794254580f1adf4ed1ce6710635434f10f69edaba7df9155bc8e"
+      }
+    },
+    {
+      "id": "35-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/35-reference.png",
+      "target": "data/m04_b/35-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            140,
+            213,
+            300,
+            162
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            856,
+            587,
+            367,
+            198
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            148,
+            688,
+            305,
+            114
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(35)/1.png",
+          "sha256": "c0e054c2e7e4f0521fc08f20c2484067b20822ac0a1bacf4239ad525b26e5ee1"
+        },
+        {
+          "path": "data/m04_a/source/a_(35)/1.png",
+          "sha256": "c0e054c2e7e4f0521fc08f20c2484067b20822ac0a1bacf4239ad525b26e5ee1"
+        },
+        {
+          "path": "data/m04_a/source/a_(28)/1.png",
+          "sha256": "fef1f0ac183c798f5c89b857eaa305a7ee28a9821d06550dd6db373fff095761"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(35)/1.png",
+        "sha256": "c0e054c2e7e4f0521fc08f20c2484067b20822ac0a1bacf4239ad525b26e5ee1"
+      }
+    },
+    {
+      "id": "35-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/35-reference.png",
+      "target": "data/m04_b/35-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            146,
+            213,
+            286,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            852,
+            608,
+            376,
+            158
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            148,
+            688,
+            305,
+            114
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(35)/2.png",
+          "sha256": "6e454eb4082768aec899a0036557990bef6361304b1dc4bd63a5e6b8e1ca6986"
+        },
+        {
+          "path": "data/m04_a/source/a_(35)/3.png",
+          "sha256": "f174ce3814d0527b19a675339c0f3e06a4ee546fbd7424076138c4201fe49f71"
+        },
+        {
+          "path": "data/m04_a/source/a_(28)/1.png",
+          "sha256": "fef1f0ac183c798f5c89b857eaa305a7ee28a9821d06550dd6db373fff095761"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(35)/1.png",
+        "sha256": "c0e054c2e7e4f0521fc08f20c2484067b20822ac0a1bacf4239ad525b26e5ee1"
+      }
+    },
+    {
+      "id": "28-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/28-reference.png",
+      "target": "data/m04_b/28-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            238,
+            305,
+            114
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            853,
+            618,
+            374,
+            136
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            163,
+            663,
+            273,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(28)/1.png",
+          "sha256": "fef1f0ac183c798f5c89b857eaa305a7ee28a9821d06550dd6db373fff095761"
+        },
+        {
+          "path": "data/m04_a/source/a_(28)/1.png",
+          "sha256": "fef1f0ac183c798f5c89b857eaa305a7ee28a9821d06550dd6db373fff095761"
+        },
+        {
+          "path": "data/m04_a/source/a_(27)/1.png",
+          "sha256": "e36d162e2ff5c4782faad429245d9f1b2908ff22401eebc4eed58a4f25c12e3f"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(28)/1.png",
+        "sha256": "fef1f0ac183c798f5c89b857eaa305a7ee28a9821d06550dd6db373fff095761"
+      }
+    },
+    {
+      "id": "28-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/28-reference.png",
+      "target": "data/m04_b/28-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            137,
+            228,
+            305,
+            133
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            877,
+            645,
+            350,
+            134
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            163,
+            663,
+            273,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(28)/2.png",
+          "sha256": "c3c3f486508af76241642d256824bf5f5eae0fa2de9059b20dcba42245788593"
+        },
+        {
+          "path": "data/m04_a/source/a_(28)/3.png",
+          "sha256": "e6895a6662359b2a4af422e7a9a1061d6bdaf4beb4fbc582473d8a4830cb3403"
+        },
+        {
+          "path": "data/m04_a/source/a_(27)/1.png",
+          "sha256": "e36d162e2ff5c4782faad429245d9f1b2908ff22401eebc4eed58a4f25c12e3f"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(28)/1.png",
+        "sha256": "fef1f0ac183c798f5c89b857eaa305a7ee28a9821d06550dd6db373fff095761"
+      }
+    },
+    {
+      "id": "27-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/27-reference.png",
+      "target": "data/m04_b/27-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            153,
+            213,
+            273,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            872,
+            587,
+            334,
+            200
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            188,
+            663,
+            216,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(27)/1.png",
+          "sha256": "e36d162e2ff5c4782faad429245d9f1b2908ff22401eebc4eed58a4f25c12e3f"
+        },
+        {
+          "path": "data/m04_a/source/a_(27)/1.png",
+          "sha256": "e36d162e2ff5c4782faad429245d9f1b2908ff22401eebc4eed58a4f25c12e3f"
+        },
+        {
+          "path": "data/m04_a/source/a_(78)/1.png",
+          "sha256": "f8e8ea50941dceaae5fe8adb4531fcb89fa962ea3ff6d68fbe7efb85cc34b16d"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(27)/1.png",
+        "sha256": "e36d162e2ff5c4782faad429245d9f1b2908ff22401eebc4eed58a4f25c12e3f"
+      }
+    },
+    {
+      "id": "27-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/27-reference.png",
+      "target": "data/m04_b/27-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            213,
+            305,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            872,
+            587,
+            335,
+            201
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            188,
+            663,
+            216,
+            164
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(27)/2.png",
+          "sha256": "4b001a74db648972354af53d7c1ceb5d9548476ef2dc6b9c163524652bdd8e26"
+        },
+        {
+          "path": "data/m04_a/source/a_(27)/3.png",
+          "sha256": "21d53285d2c180ec5519419793251f2354cb5eeca5bc739f0d8327a8569f8d76"
+        },
+        {
+          "path": "data/m04_a/source/a_(78)/1.png",
+          "sha256": "f8e8ea50941dceaae5fe8adb4531fcb89fa962ea3ff6d68fbe7efb85cc34b16d"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(27)/1.png",
+        "sha256": "e36d162e2ff5c4782faad429245d9f1b2908ff22401eebc4eed58a4f25c12e3f"
+      }
+    },
+    {
+      "id": "78-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/78-reference.png",
+      "target": "data/m04_b/78-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            178,
+            213,
+            216,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            903,
+            589,
+            261,
+            196
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            148,
+            699,
+            303,
+            92
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(78)/1.png",
+          "sha256": "f8e8ea50941dceaae5fe8adb4531fcb89fa962ea3ff6d68fbe7efb85cc34b16d"
+        },
+        {
+          "path": "data/m04_a/source/a_(78)/1.png",
+          "sha256": "f8e8ea50941dceaae5fe8adb4531fcb89fa962ea3ff6d68fbe7efb85cc34b16d"
+        },
+        {
+          "path": "data/m04_a/source/a_(52)/1.png",
+          "sha256": "61d472b1aa531a5144ad254f6777fb13fdb767ee20767a477507d8d3cb75e5bd"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(78)/1.png",
+        "sha256": "f8e8ea50941dceaae5fe8adb4531fcb89fa962ea3ff6d68fbe7efb85cc34b16d"
+      }
+    },
+    {
+      "id": "78-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/78-reference.png",
+      "target": "data/m04_b/78-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            188,
+            213,
+            201,
+            164
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            884,
+            588,
+            312,
+            198
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            148,
+            699,
+            303,
+            92
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(78)/3.png",
+          "sha256": "bce27ef56c32aae5153cf49a58b624a6fcb3985f39d5e0c496622c7e97559c80"
+        },
+        {
+          "path": "data/m04_a/source/a_(78)/5.png",
+          "sha256": "20ea2937e746df5d274d142a3f575160d43b90c11d2f952fa85fc29775787e3c"
+        },
+        {
+          "path": "data/m04_a/source/a_(52)/1.png",
+          "sha256": "61d472b1aa531a5144ad254f6777fb13fdb767ee20767a477507d8d3cb75e5bd"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(78)/1.png",
+        "sha256": "f8e8ea50941dceaae5fe8adb4531fcb89fa962ea3ff6d68fbe7efb85cc34b16d"
+      }
+    },
+    {
+      "id": "52-synthetic_same_signature_layout",
+      "category": "synthetic_same_signature_layout",
+      "reference": "data/m04_b/52-reference.png",
+      "target": "data/m04_b/52-synthetic_same_signature_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            249,
+            303,
+            92
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            854,
+            632,
+            371,
+            112
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            158,
+            691,
+            292,
+            108
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(52)/1.png",
+          "sha256": "61d472b1aa531a5144ad254f6777fb13fdb767ee20767a477507d8d3cb75e5bd"
+        },
+        {
+          "path": "data/m04_a/source/a_(52)/1.png",
+          "sha256": "61d472b1aa531a5144ad254f6777fb13fdb767ee20767a477507d8d3cb75e5bd"
+        },
+        {
+          "path": "data/m04_a/source/a_(26)/1.png",
+          "sha256": "82acd46ff4cf37686d885114ff5a9d6e4c41141115d55ee5df9379af77e6ba13"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(52)/1.png",
+        "sha256": "61d472b1aa531a5144ad254f6777fb13fdb767ee20767a477507d8d3cb75e5bd"
+      }
+    },
+    {
+      "id": "52-synthetic_rewritten_scan_layout",
+      "category": "synthetic_rewritten_scan_layout",
+      "reference": "data/m04_b/52-reference.png",
+      "target": "data/m04_b/52-synthetic_rewritten_scan_layout.png",
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            249,
+            304,
+            101
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            863,
+            626,
+            364,
+            129
+          ],
+          "similar": true
+        },
+        {
+          "bbox": [
+            158,
+            691,
+            292,
+            108
+          ],
+          "similar": false
+        }
+      ],
+      "sources": [
+        {
+          "path": "data/m04_a/source/a_(52)/2.png",
+          "sha256": "2e9e88e5a1769d589b0a3c959a1115a5f72ab6fb28ff00107771c08b2339d15c"
+        },
+        {
+          "path": "data/m04_a/source/a_(52)/3.png",
+          "sha256": "fdd2bb61c19bde5da25c6d9b8b555cff12c5561af7482c5039fb4df8d2207011"
+        },
+        {
+          "path": "data/m04_a/source/a_(26)/1.png",
+          "sha256": "82acd46ff4cf37686d885114ff5a9d6e4c41141115d55ee5df9379af77e6ba13"
+        }
+      ],
+      "reference_source": {
+        "path": "data/m04_a/source/a_(52)/1.png",
+        "sha256": "61d472b1aa531a5144ad254f6777fb13fdb767ee20767a477507d8d3cb75e5bd"
+      }
+    }
+  ]
+}

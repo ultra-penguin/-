@@ -1,0 +1,46 @@
+[
+  {
+    "route": "similarity",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "default": "classical",
+    "research_selection": "enhanced",
+    "page_errors": [],
+    "horizontal_overflow": false
+  },
+  {
+    "route": "retrieval",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "default": "classical",
+    "research_selection": "enhanced",
+    "page_errors": [],
+    "horizontal_overflow": false
+  },
+  {
+    "route": "similarity",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "default": "classical",
+    "research_selection": "enhanced",
+    "page_errors": [],
+    "horizontal_overflow": false
+  },
+  {
+    "route": "retrieval",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "default": "classical",
+    "research_selection": "enhanced",
+    "page_errors": [],
+    "horizontal_overflow": false
+  }
+]

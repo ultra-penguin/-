@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 12775.81it/s]
+{"feature_view": 0, "images": 1798, "seconds": 14.854477916000178}
+{"feature_view": 1, "images": 1798, "seconds": 26.09673908300465}
+{"feature_view": 2, "images": 1798, "seconds": 37.68706312500581}
+{"epoch": 1, "loss": 1.6633502781391143, "contrastive": 1.6284583389759064, "weak_batch_hard_triplet": 0.13956775479018688, "validation_weak_writer_loss": 3.95561146736145, "best_epoch": 1, "patience_used": 0}
+{"epoch": 2, "loss": 1.496572870016098, "contrastive": 1.4704245984554292, "weak_batch_hard_triplet": 0.1045931126922369, "validation_weak_writer_loss": 3.934253692626953, "best_epoch": 2, "patience_used": 0}
+{"epoch": 3, "loss": 1.4974818348884582, "contrastive": 1.4717305898666382, "weak_batch_hard_triplet": 0.10300498753786087, "validation_weak_writer_loss": 3.9070065021514893, "best_epoch": 3, "patience_used": 0}
+{"epoch": 4, "loss": 1.4385198533535004, "contrastive": 1.4167818069458007, "weak_batch_hard_triplet": 0.08695215098559857, "validation_weak_writer_loss": 3.8806400299072266, "best_epoch": 4, "patience_used": 0}
+{"epoch": 5, "loss": 1.416911768913269, "contrastive": 1.3975032329559327, "weak_batch_hard_triplet": 0.07763409726321698, "validation_weak_writer_loss": 3.8604748249053955, "best_epoch": 5, "patience_used": 0}
+{"epoch": 6, "loss": 1.3722505688667297, "contrastive": 1.3571954548358918, "weak_batch_hard_triplet": 0.06022042753174901, "validation_weak_writer_loss": 3.886366844177246, "best_epoch": 5, "patience_used": 1}
+{"epoch": 7, "loss": 1.3638387978076936, "contrastive": 1.3490769624710084, "weak_batch_hard_triplet": 0.05904732767958194, "validation_weak_writer_loss": 3.901721954345703, "best_epoch": 5, "patience_used": 2}
+{"epoch": 8, "loss": 1.3349402487277984, "contrastive": 1.3224579334259032, "weak_batch_hard_triplet": 0.04992925813421607, "validation_weak_writer_loss": 3.9042463302612305, "best_epoch": 5, "patience_used": 3}
+{"epoch": 9, "loss": 1.3403945684432983, "contrastive": 1.3272591054439544, "weak_batch_hard_triplet": 0.05254183644428849, "validation_weak_writer_loss": 3.9190633296966553, "best_epoch": 5, "patience_used": 4}

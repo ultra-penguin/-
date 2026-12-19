@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 23738.73it/s]
+{"stage": "pair_evaluation_complete", "pairs": 353}
+[ WARN:0@35.717] global loadsave.cpp:278 findDecoder imread_('/Users/minjun/emdash/worktrees/국밥먹고치킨먹고피자먹고싶다-4370bfd4/emdash-m04-e-data-enhanced-retraining-z15wi/data/m04_b/26-reference.png'): can't open/read file: check file path/integrity
+Traceback (most recent call last):
+  File "/Users/minjun/emdash/worktrees/국밥먹고치킨먹고피자먹고싶다-4370bfd4/emdash-m04-e-data-enhanced-retraining-z15wi/scripts/m04_e_evaluate.py", line 181, in <module>
+    main()
+  File "/Users/minjun/emdash/worktrees/국밥먹고치킨먹고피자먹고싶다-4370bfd4/emdash-m04-e-data-enhanced-retraining-z15wi/scripts/m04_e_evaluate.py", line 112, in main
+    ref, _ = matcher.register(read(scene['reference']))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/minjun/emdash/worktrees/국밥먹고치킨먹고피자먹고싶다-4370bfd4/emdash-m04-e-data-enhanced-retraining-z15wi/scripts/m04_c_r1_evaluate.py", line 80, in read
+    raise ValueError('missing image: '+str(path))
+ValueError: missing image: data/m04_b/26-reference.png

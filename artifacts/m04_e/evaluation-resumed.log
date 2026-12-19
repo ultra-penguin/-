@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 37240.40it/s]
+{"stage": "pair_evaluation_complete", "pairs": 353}
+{"scene": "26-synthetic_rewritten_scan_layout", "tp": 1, "fp": 0, "fn": 1, "complete": true}
+{"scene": "87-synthetic_rewritten_scan_layout", "tp": 2, "fp": 0, "fn": 0, "complete": true}
+{"scene": "31-synthetic_rewritten_scan_layout", "tp": 2, "fp": 0, "fn": 0, "complete": true}
+{"scene": "56-synthetic_rewritten_scan_layout", "tp": 1, "fp": 0, "fn": 1, "complete": true}
+{"scene": "54-synthetic_rewritten_scan_layout", "tp": 2, "fp": 0, "fn": 0, "complete": true}
+{"scene": "38-synthetic_rewritten_scan_layout", "tp": 2, "fp": 0, "fn": 0, "complete": true}
+{"scene": "43-synthetic_rewritten_scan_layout", "tp": 2, "fp": 1, "fn": 0, "complete": true}
+{"scene": "98-synthetic_rewritten_scan_layout", "tp": 1, "fp": 0, "fn": 1, "complete": true}
+{"scene": "36-synthetic_rewritten_scan_layout", "tp": 2, "fp": 0, "fn": 0, "complete": true}
+{"scene": "73-synthetic_rewritten_scan_layout", "tp": 0, "fp": 0, "fn": 2, "complete": true}
+{"scene": "19-synthetic_rewritten_scan_layout", "tp": 2, "fp": 0, "fn": 0, "complete": true}
+{"scene": "66-synthetic_rewritten_scan_layout", "tp": 2, "fp": 0, "fn": 0, "complete": true}
+{"scene": "80-synthetic_rewritten_scan_layout", "tp": 1, "fp": 0, "fn": 1, "complete": true}
+{"scene": "39-synthetic_rewritten_scan_layout", "tp": 2, "fp": 1, "fn": 0, "complete": true}
+{"scene": "35-synthetic_rewritten_scan_layout", "tp": 2, "fp": 0, "fn": 0, "complete": true}
+{"scene": "28-synthetic_rewritten_scan_layout", "tp": 0, "fp": 0, "fn": 2, "complete": true}
+{"scene": "27-synthetic_rewritten_scan_layout", "tp": 2, "fp": 0, "fn": 0, "complete": true}
+{"scene": "78-synthetic_rewritten_scan_layout", "tp": 2, "fp": 0, "fn": 0, "complete": true}
+{"scene": "52-synthetic_rewritten_scan_layout", "tp": 2, "fp": 2, "fn": 0, "complete": true}
+{"gates": {"independent_pair_fpr_le_5_percent": false, "pair_recall_exceeds_r1": false, "f1_exceeds_best_baseline": false, "retrieval_recall_ge_75_percent": true, "f1_bootstrap_lower_bound_positive": false, "research_demo_authorized": true, "production_approved": false}, "paired_writer_bootstrap": {"delta_f1": -0.016759130836800695, "percentile_95": [-0.08141294343748012, 0.03821981694969866], "samples": 2000, "unit": "reference writer block; negative candidate writers can recur across blocks; exploratory only"}}

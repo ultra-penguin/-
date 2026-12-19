@@ -1,0 +1,24 @@
+{
+  "/": {
+    "status": 200
+  },
+  "/similarity": {
+    "status": 200
+  },
+  "/retrieval": {
+    "status": 200
+  },
+  "/api/similarity/health": {
+    "status": 200,
+    "body": {
+      "enabled": true,
+      "loaded_models": [],
+      "models": [
+        "classical",
+        "signet",
+        "dinov2"
+      ],
+      "external_inference": false
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "config": {
+    "seed": 20261219,
+    "max_training_runs": 1,
+    "encoder": "facebook/dinov2-small",
+    "encoder_frozen": true,
+    "architecture": "dinov2-small-frozen-grid-projection-v1",
+    "initial_checkpoint": "artifacts/m04_c_r1/projection.safetensors",
+    "initial_sha256": "3cd1c1637c1f10e2a37f8875764c4289e568f0610e74436043888cb48ed8d3f0",
+    "views": 3,
+    "max_epochs": 24,
+    "steps_per_epoch": 20,
+    "old_writers_per_batch": 4,
+    "new_writers_per_batch": 4,
+    "repetitions_per_writer": 4,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "temperature": 0.1,
+    "triplet_margin": 0.2,
+    "triplet_weight": 0.25,
+    "early_stopping": {
+      "monitor": "weak writer contrastive plus triplet loss on the 187 new validation scans",
+      "patience": 4,
+      "min_delta": 0.0001,
+      "restore_best": true
+    },
+    "validation_fpr_targets": [
+      0.0,
+      0.01,
+      0.05
+    ],
+    "primary_validation_fpr": 0.05,
+    "evaluation": "same historical writer-based calibration 372 pairs and evaluation 353 pairs for all six models",
+    "label_policy": "PM-approved weak writer labels, never reviewed visual shape truth",
+    "negative_policy": "batch-hard embedding mining under weak different-writer labels; excluded 65 writer-pair relations never co-occur in a training batch",
+    "crop_policy": "all 1824 M04-D unreviewed crops excluded; only original scans and seeded camera-like augmentations",
+    "noise_policy": "different forms within a writer and similar forms across writers are weak-label noise; preserve flags, never relabel using scores",
+    "demo_policy": "optional research-only selection irrespective of improvement; no default promotion or production approval"
+  },
+  "config_sha256": "44c86f2913e38f0f8cc1134d58e16f591a714aa476c58fb0246b9ebb29b9abf0",
+  "training_runs": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.6633502781391143,
+      "contrastive": 1.6284583389759064,
+      "weak_batch_hard_triplet": 0.13956775479018688,
+      "validation_weak_writer_loss": 3.95561146736145,
+      "best_epoch": 1,
+      "patience_used": 0
+    },
+    {
+      "epoch": 2,
+      "loss": 1.496572870016098,
+      "contrastive": 1.4704245984554292,
+      "weak_batch_hard_triplet": 0.1045931126922369,
+      "validation_weak_writer_loss": 3.934253692626953,
+      "best_epoch": 2,
+      "patience_used": 0
+    },
+    {
+      "epoch": 3,
+      "loss": 1.4974818348884582,
+      "contrastive": 1.4717305898666382,
+      "weak_batch_hard_triplet": 0.10300498753786087,
+      "validation_weak_writer_loss": 3.9070065021514893,
+      "best_epoch": 3,
+      "patience_used": 0
+    },
+    {
+      "epoch": 4,
+      "loss": 1.4385198533535004,
+      "contrastive": 1.4167818069458007,
+      "weak_batch_hard_triplet": 0.08695215098559857,
+      "validation_weak_writer_loss": 3.8806400299072266,
+      "best_epoch": 4,
+      "patience_used": 0
+    },
+    {
+      "epoch": 5,
+      "loss": 1.416911768913269,
+      "contrastive": 1.3975032329559327,
+      "weak_batch_hard_triplet": 0.07763409726321698,
+      "validation_weak_writer_loss": 3.8604748249053955,
+      "best_epoch": 5,
+      "patience_used": 0
+    },
+    {
+      "epoch": 6,
+      "loss": 1.3722505688667297,
+      "contrastive": 1.3571954548358918,
+      "weak_batch_hard_triplet": 0.06022042753174901,
+      "validation_weak_writer_loss": 3.886366844177246,
+      "best_epoch": 5,
+      "patience_used": 1
+    },
+    {
+      "epoch": 7,
+      "loss": 1.3638387978076936,
+      "contrastive": 1.3490769624710084,
+      "weak_batch_hard_triplet": 0.05904732767958194,
+      "validation_weak_writer_loss": 3.901721954345703,
+      "best_epoch": 5,
+      "patience_used": 2
+    },
+    {
+      "epoch": 8,
+      "loss": 1.3349402487277984,
+      "contrastive": 1.3224579334259032,
+      "weak_batch_hard_triplet": 0.04992925813421607,
+      "validation_weak_writer_loss": 3.9042463302612305,
+      "best_epoch": 5,
+      "patience_used": 3
+    },
+    {
+      "epoch": 9,
+      "loss": 1.3403945684432983,
+      "contrastive": 1.3272591054439544,
+      "weak_batch_hard_triplet": 0.05254183644428849,
+      "validation_weak_writer_loss": 3.9190633296966553,
+      "best_epoch": 5,
+      "patience_used": 4
+    }
+  ],
+  "selected_epoch": 5,
+  "selected_validation_loss": 3.8604748249053955,
+  "stopped_early": true,
+  "feature_seconds": 38.791723250004,
+  "total_seconds": 39.56329508300405,
+  "feature_device": "mps",
+  "training_device": "cpu",
+  "encoder_trainable_parameters": 0,
+  "head_parameters": 924800,
+  "encoder_sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1",
+  "weights_sha256": "90aecc921cfe7733f6fa1bd9bc9cb7ac991dd9ab5a545652be16ab728533f3f2",
+  "manifest_sha256": "6dccc4873d0df37351e09f7a698fa34b906d551d641314fd8f91a2fc51e9c70f",
+  "counts": {
+    "existing": 1463,
+    "new": 335,
+    "total": 1798,
+    "validation": 187
+  },
+  "weak_negative_mining": "batch-hard, permitted training writers only",
+  "excluded_writer_relations": 65,
+  "balanced_source_samples_per_step": {
+    "existing": 16,
+    "new": 16
+  },
+  "no_test_scores_used": true,
+  "environment": {
+    "python": "3.11.15",
+    "torch": "2.16.0",
+    "platform": "macOS-26.3-arm64-arm-64bit"
+  }
+}

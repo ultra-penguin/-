@@ -1,0 +1,6 @@
+{
+  "covered": 38,
+  "total": 38,
+  "recall_upper_bound": 1.0,
+  "semantics": "R1 Top-10 proposal coverage at IoU>=0.5, before verification and NMS; not accepted retrieval recall"
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "decision": "MATCH",
+  "backend": "sift",
+  "matched": true,
+  "polygon": [
+    [
+      259.7005920410156,
+      401.80718994140625
+    ],
+    [
+      740.199951171875,
+      402.75140380859375
+    ],
+    [
+      735.255126953125,
+      595.7096557617188
+    ],
+    [
+      259.24261474609375,
+      596.74755859375
+    ]
+  ],
+  "bbox_xyxy": [
+    259.24261474609375,
+    401.80718994140625,
+    740.199951171875,
+    596.74755859375
+  ],
+  "candidate_polygon": [
+    [
+      259.7005920410156,
+      401.80718994140625
+    ],
+    [
+      740.199951171875,
+      402.75140380859375
+    ],
+    [
+      735.255126953125,
+      595.7096557617188
+    ],
+    [
+      259.24261474609375,
+      596.74755859375
+    ]
+  ],
+  "homography": [
+    [
+      1.0190832486815313,
+      0.010117511110684263,
+      259.7006072076637
+    ],
+    [
+      0.010651509119524873,
+      1.008186831690672,
+      401.8071923654041
+    ],
+    [
+      2.1552486566547266e-05,
+      4.7904653040283756e-05,
+      1.0
+    ]
+  ],
+  "metrics": {
+    "reference_keypoints": 161,
+    "target_keypoints": 1807,
+    "matches": 39,
+    "inliers": 29,
+    "inlier_ratio": 0.7435897435897436,
+    "hull_coverage": 0.39249214868840193,
+    "grid_coverage": 0.6875,
+    "reprojection_mean_px": 0.5516442060470581,
+    "reprojection_p90_px": 0.8872206211090088,
+    "projected_area_ratio": 0.1220490556913955,
+    "edge_ratio": 2.4893600940704346,
+    "visible_fraction": 1.0,
+    "stroke_precision": 1.0,
+    "stroke_recall": 1.0,
+    "stroke_f1": 1.0,
+    "exact_precision": 0.9414790454507126,
+    "exact_recall": 0.9998699271592092,
+    "local_min_agreement": 0.8461538461538461,
+    "chamfer_px": 0.39412379264831543,
+    "missing_ink_fraction": 0.00013007284079080694,
+    "extra_ink_fraction": 0.05852095454928741,
+    "alignment_valid_fraction": 1.0,
+    "background_ink_pixels_removed": 0,
+    "projected_short_side": 193.0216064453125,
+    "ink_contrast": 119.0
+  },
+  "rejection_reasons": [],
+  "timings_ms": {
+    "target_preparation": 220.22820799975307,
+    "descriptor_matching": 8.276083000964718,
+    "geometry_and_verification": 14.863125001284061,
+    "total": 243.37300000115647,
+    "reference_preparation": 19.562166999094188,
+    "backend_initialization": 0.32087500221678056
+  },
+  "score_semantics": "stroke_f1 is an uncalibrated structural similarity, not a probability",
+  "decision_reasons": [
+    "geometry_and_full_stroke_agreement"
+  ]
+}

@@ -1,0 +1,522 @@
+[
+  {
+    "reference": "data/m04_d/source/a_(420)/1.png",
+    "candidate": "data/m04_d/source/a_(408)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_d/source/a_(416)/1.png",
+    "candidate": "data/m04_a/source/a_(22)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_d/source/a_(414)/1.png",
+    "candidate": "data/m04_a/source/a_(93)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_d/source/a_(413)/1.png",
+    "candidate": "data/m04_a/source/a_(45)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_d/source/a_(411)/1.png",
+    "candidate": "data/m04_a/source/a_(97)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_d/source/a_(408)/1.png",
+    "candidate": "data/m04_d/source/a_(406)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_d/source/a_(407)/1.png",
+    "candidate": "data/m04_a/source/a_(86)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_d/source/a_(406)/1.png",
+    "candidate": "data/m04_a/source/a_(81)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_d/source/a_(405)/1.png",
+    "candidate": "data/m04_a/source/a_(59)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_d/source/a_(403)/1.png",
+    "candidate": "data/m04_a/source/a_(71)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_d/source/a_(402)/1.png",
+    "candidate": "data/m04_a/source/a_(47)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_d/source/a_(401)/1.png",
+    "candidate": "data/m04_a/source/a_(14)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(99)/1.png",
+    "candidate": "data/m04_a/source/a_(61)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(97)/1.png",
+    "candidate": "data/m04_a/source/a_(75)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(96)/1.png",
+    "candidate": "data/m04_a/source/a_(93)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(95)/1.png",
+    "candidate": "data/m04_a/source/a_(65)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(94)/1.png",
+    "candidate": "data/m04_a/source/a_(63)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(93)/1.png",
+    "candidate": "data/m04_a/source/a_(61)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(92)/1.png",
+    "candidate": "data/m04_a/source/a_(46)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(91)/1.png",
+    "candidate": "data/m04_a/source/a_(10)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(9)/1.png",
+    "candidate": "data/m04_a/source/a_(8)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(89)/1.png",
+    "candidate": "data/m04_a/source/a_(47)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(88)/1.png",
+    "candidate": "data/m04_a/source/a_(77)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(86)/1.png",
+    "candidate": "data/m04_a/source/a_(15)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(83)/1.png",
+    "candidate": "data/m04_a/source/a_(69)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(82)/1.png",
+    "candidate": "data/m04_a/source/a_(63)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(81)/1.png",
+    "candidate": "data/m04_a/source/a_(49)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(8)/1.png",
+    "candidate": "data/m04_a/source/a_(33)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(79)/1.png",
+    "candidate": "data/m04_a/source/a_(76)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(77)/1.png",
+    "candidate": "data/m04_a/source/a_(57)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(76)/1.png",
+    "candidate": "data/m04_a/source/a_(48)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(75)/1.png",
+    "candidate": "data/m04_a/source/a_(53)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(72)/1.png",
+    "candidate": "data/m04_a/source/a_(34)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(71)/1.png",
+    "candidate": "data/m04_a/source/a_(57)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(70)/1.png",
+    "candidate": "data/m04_a/source/a_(67)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(7)/1.png",
+    "candidate": "data/m04_a/source/a_(23)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(69)/1.png",
+    "candidate": "data/m04_a/source/a_(67)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(67)/1.png",
+    "candidate": "data/m04_a/source/a_(59)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(65)/1.png",
+    "candidate": "data/m04_a/source/a_(2)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(64)/1.png",
+    "candidate": "data/m04_a/source/a_(48)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(63)/1.png",
+    "candidate": "data/m04_a/source/a_(10)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(62)/1.png",
+    "candidate": "data/m04_a/source/a_(45)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(61)/1.png",
+    "candidate": "data/m04_a/source/a_(22)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(59)/1.png",
+    "candidate": "data/m04_a/source/a_(15)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(57)/1.png",
+    "candidate": "data/m04_a/source/a_(55)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(55)/1.png",
+    "candidate": "data/m04_a/source/a_(48)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(53)/1.png",
+    "candidate": "data/m04_a/source/a_(14)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(49)/1.png",
+    "candidate": "data/m04_a/source/a_(29)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(48)/1.png",
+    "candidate": "data/m04_a/source/a_(16)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(47)/1.png",
+    "candidate": "data/m04_a/source/a_(11)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(46)/1.png",
+    "candidate": "data/m04_a/source/a_(34)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(45)/1.png",
+    "candidate": "data/m04_a/source/a_(100)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(34)/1.png",
+    "candidate": "data/m04_a/source/a_(20)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(33)/1.png",
+    "candidate": "data/m04_a/source/a_(16)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(29)/1.png",
+    "candidate": "data/m04_a/source/a_(2)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(24)/1.png",
+    "candidate": "data/m04_a/source/a_(16)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(23)/1.png",
+    "candidate": "data/m04_a/source/a_(15)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(22)/1.png",
+    "candidate": "data/m04_a/source/a_(100)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(20)/1.png",
+    "candidate": "data/m04_a/source/a_(14)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(2)/1.png",
+    "candidate": "data/m04_a/source/a_(15)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(16)/1.png",
+    "candidate": "data/m04_a/source/a_(15)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(15)/1.png",
+    "candidate": "data/m04_a/source/a_(14)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(14)/1.png",
+    "candidate": "data/m04_a/source/a_(10)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(11)/1.png",
+    "candidate": "data/m04_a/source/a_(10)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  },
+  {
+    "reference": "data/m04_a/source/a_(100)/1.png",
+    "candidate": "data/m04_a/source/a_(10)/1.png",
+    "split": "train",
+    "review_status": "pending",
+    "label": null,
+    "reason": "similar aspect and ink density; independent shape review required"
+  }
+]

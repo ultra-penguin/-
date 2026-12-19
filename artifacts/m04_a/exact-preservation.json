@@ -1,0 +1,62 @@
+{
+  "base_commit": "390e4eea92679c07fa6eef8121039f9fa7379c22",
+  "unchanged": true,
+  "files": [
+    {
+      "path": "configs/sift-lightglue.json",
+      "sha256": "6dee012fd66502a9d9ad275a40f2aaccc9f831874048eec27eb8a22f525c23f7"
+    },
+    {
+      "path": "configs/sift.json",
+      "sha256": "6dee012fd66502a9d9ad275a40f2aaccc9f831874048eec27eb8a22f525c23f7"
+    },
+    {
+      "path": "src/sigmatch/backends/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/sigmatch/backends/base.py",
+      "sha256": "1776a7cce17398e75c40fe671df90b2238fa4d94bd8e55a0529ee51b6cbab876"
+    },
+    {
+      "path": "src/sigmatch/backends/lightglue.py",
+      "sha256": "dc11a404d35a3f2c0c0b1f7580cccb390b4bb7600753fc43788f19ab5dca2c43"
+    },
+    {
+      "path": "src/sigmatch/backends/sift.py",
+      "sha256": "6097b50ab85812bd8ecdeee088de9d24f15684deb664324f80f68257db9b2367"
+    },
+    {
+      "path": "src/sigmatch/core/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/sigmatch/core/config.py",
+      "sha256": "2378d4bae1f8dff209f88b5985b9855fa5f170b8ff9859d7e2c42952fe8a61d7"
+    },
+    {
+      "path": "src/sigmatch/core/geometry.py",
+      "sha256": "660762b1c268c716e89a8dabd548facb95538176f8753dfc739a6e0b64c9373e"
+    },
+    {
+      "path": "src/sigmatch/core/image.py",
+      "sha256": "b7754928db59853afe546ef07f86862b7b6ffad98921eea22989ee665457a10e"
+    },
+    {
+      "path": "src/sigmatch/core/pipeline.py",
+      "sha256": "e44e8f6e0c790214b0be186a49e744b3ebfd08fbce44c97115200752f0285fd2"
+    },
+    {
+      "path": "src/sigmatch/verification/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/sigmatch/verification/policy.py",
+      "sha256": "588ba07ca56ae1fbd5a0657384819314f2670fecff9b986c66964a29ccd35a9e"
+    },
+    {
+      "path": "src/sigmatch/verification/strokes.py",
+      "sha256": "5b2a664ea06d7ae8003c65c80b86f208a3e3cf563f3cfb66bfa6f364b8a70a56"
+    }
+  ]
+}

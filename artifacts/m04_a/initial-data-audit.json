@@ -1,0 +1,153 @@
+{
+  "status": "INVALIDATED_DATA_QUALITY_DIAGNOSTIC_ONLY",
+  "reason": "labels 31 and 58 contain identical decoded images; not the final evaluation",
+  "initial_metrics": {
+    "classical": {
+      "manifest_sha256": "40bec3ef5ecc04c801645b87a29321e23b45ae19136ddb9ef275b8cf99c21ac7",
+      "thresholds": {
+        "not_similar_max": 0.3096675186368021,
+        "similar_min": 0.6091063426268518,
+        "calibration": "mendeley-ghvhwcpkbg-v1/seed-20261219/20-writers",
+        "policy": "upper: above max calibration negative; lower: positive score 10th percentile"
+      },
+      "real_evaluation": {
+        "n": 372,
+        "positive": 176,
+        "negative": 196,
+        "tp": 39,
+        "fp": 5,
+        "fn": 137,
+        "tn": 191,
+        "precision": 0.8863636363636364,
+        "recall": 0.2215909090909091,
+        "f1": 0.35454545454545455,
+        "fpr": 0.025510204081632654,
+        "fnr": 0.7784090909090909,
+        "roc_auc": 0.8480693413729128,
+        "roc_auc_valid_scores": 372,
+        "uncertain": 209,
+        "coverage": 0.4381720430107527,
+        "cpu_ms_mean": 8.602763118287058,
+        "cpu_ms_p95": 15.665250000893133
+      },
+      "hard_negatives": {
+        "n": 20,
+        "positive": 0,
+        "negative": 20,
+        "tp": 0,
+        "fp": 4,
+        "fn": 0,
+        "tn": 16,
+        "precision": 0.0,
+        "recall": 0,
+        "f1": 0,
+        "fpr": 0.2,
+        "fnr": null,
+        "roc_auc": null,
+        "roc_auc_valid_scores": 20,
+        "uncertain": 16,
+        "coverage": 0.2,
+        "cpu_ms_mean": 8.298906299569353,
+        "cpu_ms_p95": 12.551337849981797
+      }
+    },
+    "signet": {
+      "manifest_sha256": "40bec3ef5ecc04c801645b87a29321e23b45ae19136ddb9ef275b8cf99c21ac7",
+      "thresholds": {
+        "not_similar_max": 0.7515670210123062,
+        "similar_min": 0.8305090665817262,
+        "calibration": "mendeley-ghvhwcpkbg-v1/seed-20261219/20-writers",
+        "policy": "upper: above max calibration negative; lower: positive score 10th percentile"
+      },
+      "real_evaluation": {
+        "n": 372,
+        "positive": 176,
+        "negative": 196,
+        "tp": 103,
+        "fp": 4,
+        "fn": 73,
+        "tn": 192,
+        "precision": 0.9626168224299065,
+        "recall": 0.5852272727272727,
+        "f1": 0.7279151943462898,
+        "fpr": 0.02040816326530612,
+        "fnr": 0.4147727272727273,
+        "roc_auc": 0.9418193413729128,
+        "roc_auc_valid_scores": 372,
+        "uncertain": 118,
+        "coverage": 0.6827956989247311,
+        "cpu_ms_mean": 11.038337596791505,
+        "cpu_ms_p95": 18.07451004951872
+      },
+      "hard_negatives": {
+        "n": 20,
+        "positive": 0,
+        "negative": 20,
+        "tp": 0,
+        "fp": 4,
+        "fn": 0,
+        "tn": 16,
+        "precision": 0.0,
+        "recall": 0,
+        "f1": 0,
+        "fpr": 0.2,
+        "fnr": null,
+        "roc_auc": null,
+        "roc_auc_valid_scores": 20,
+        "uncertain": 11,
+        "coverage": 0.45,
+        "cpu_ms_mean": 10.548091699638462,
+        "cpu_ms_p95": 13.927012499152633
+      }
+    },
+    "dinov2": {
+      "manifest_sha256": "40bec3ef5ecc04c801645b87a29321e23b45ae19136ddb9ef275b8cf99c21ac7",
+      "thresholds": {
+        "not_similar_max": 0.9070959389209747,
+        "similar_min": 0.9754795134067537,
+        "calibration": "mendeley-ghvhwcpkbg-v1/seed-20261219/20-writers",
+        "policy": "upper: above max calibration negative; lower: positive score 10th percentile"
+      },
+      "real_evaluation": {
+        "n": 372,
+        "positive": 176,
+        "negative": 196,
+        "tp": 20,
+        "fp": 2,
+        "fn": 156,
+        "tn": 194,
+        "precision": 0.9090909090909091,
+        "recall": 0.11363636363636363,
+        "f1": 0.202020202020202,
+        "fpr": 0.01020408163265306,
+        "fnr": 0.8863636363636364,
+        "roc_auc": 0.8894654452690168,
+        "roc_auc_valid_scores": 372,
+        "uncertain": 176,
+        "coverage": 0.5268817204301075,
+        "cpu_ms_mean": 42.3656169409843,
+        "cpu_ms_p95": 58.07956699991335
+      },
+      "hard_negatives": {
+        "n": 20,
+        "positive": 0,
+        "negative": 20,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "tn": 18,
+        "precision": 0.0,
+        "recall": 0,
+        "f1": 0,
+        "fpr": 0.1,
+        "fnr": null,
+        "roc_auc": null,
+        "roc_auc_valid_scores": 20,
+        "uncertain": 8,
+        "coverage": 0.6,
+        "cpu_ms_mean": 39.69560624991573,
+        "cpu_ms_p95": 47.05515270015895
+      }
+    }
+  }
+}

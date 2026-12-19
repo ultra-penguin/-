@@ -1,0 +1,24 @@
+{
+  "schema_version": "m03-a/1",
+  "dataset_id": "m03-a-real-capture",
+  "status": "awaiting_inputs",
+  "description": "실제 촬영 데이터 미확보. 입력 가이드에 따라 로컬에서 추가하세요.",
+  "references": [],
+  "cases": [],
+  "files_sha256": {},
+  "collection_plan": {
+    "reference_count": 4,
+    "positive_count": 24,
+    "negative_count": 24,
+    "conditions": [
+      "frontal",
+      "tilted",
+      "distant",
+      "lighting_shadow",
+      "printed_background",
+      "low_resolution_blur",
+      "multiple_signatures"
+    ],
+    "positive_definition": "기준 도안 자체의 인쇄/동일 이미지 재현을 실제 촬영. 동일인 재작성 제외."
+  }
+}
